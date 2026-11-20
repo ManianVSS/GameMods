@@ -1149,7 +1149,7 @@
           auDisparar
           [ 
             .CARISMA 200
-            .ARMAS [ PISTOLA PIEDRA ]
+            .ARMAS [ PISTOLA PIEDRA ARPON ]
             .PIEDRAS 50
           ]
         ]
@@ -3267,6 +3267,7 @@
             [ .TOKEN IT_TABACO .DISPONIBLE NO ]
             [ .TOKEN IT_CONTROLALEMAN ]
             [ .TOKEN IT_GOLPEAR ]
+            [ .TOKEN IT_ARPON ]
           ]
         ]
       ]

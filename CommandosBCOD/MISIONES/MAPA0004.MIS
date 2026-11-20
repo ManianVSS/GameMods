@@ -217,7 +217,8 @@
           auDisparar
           [
             .CARISMA 200
-            .ARMAS [ PISTOLA ARPON PIEDRA ]
+            .ARMAS [ PISTOLA ARPON PIEDRA MIRILLA ]
+            .MUNMIRILLA 100
             .PIEDRAS 100
           ]
         ]
@@ -500,6 +501,54 @@
         [
           .CLASS MACRO
           .TOKEN BOMBA1
+          .MACRO BOMBAACT
+          .XYZ [ 813 3497 0 ]
+        ]
+        [
+          .CLASS MACRO
+          .TOKEN BOMBA2
+          .MACRO BOMBAACT
+          .XYZ [ 813 3497 0 ]
+        ]
+        [
+          .CLASS MACRO
+          .TOKEN BOMBA3
+          .MACRO BOMBAACT
+          .XYZ [ 813 3497 0 ]
+        ]
+        [
+          .CLASS MACRO
+          .TOKEN BOMBA4
+          .MACRO BOMBAACT
+          .XYZ [ 813 3497 0 ]
+        ]
+        [
+          .CLASS MACRO
+          .TOKEN BOMBA5
+          .MACRO BOMBAACT
+          .XYZ [ 813 3497 0 ]
+        ]
+        [
+          .CLASS MACRO
+          .TOKEN BOMBA6
+          .MACRO BOMBAACT
+          .XYZ [ 813 3497 0 ]
+        ]
+        [
+          .CLASS MACRO
+          .TOKEN BOMBA7
+          .MACRO BOMBAACT
+          .XYZ [ 813 3497 0 ]
+        ]
+        [
+          .CLASS MACRO
+          .TOKEN BOMBA8
+          .MACRO BOMBAACT
+          .XYZ [ 813 3497 0 ]
+        ]
+        [
+          .CLASS MACRO
+          .TOKEN BOMBA9
           .MACRO BOMBAACT
           .XYZ [ 813 3497 0 ]
         ]
@@ -2955,6 +3004,7 @@
             [ .TOKEN IT_PIEDRA ]
             [ .TOKEN IT_TABACO .DISPONIBLE NO ]
             [ .TOKEN IT_CONTROLALEMAN ]
+            [ .TOKEN IT_MIRILLA ]
           ]
         ]
       ]
