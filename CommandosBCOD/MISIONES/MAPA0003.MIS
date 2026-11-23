@@ -1034,7 +1034,7 @@
             .CARISMA 200
             .ARMAS [ PISTOLA PIEDRA GRANADA ]
             .PIEDRAS 100
-            .GRANADAS 50
+            .GRANADAS 100
           ]
         ]
         [ 
@@ -1149,9 +1149,10 @@
           auDisparar
           [ 
             .CARISMA 200
-            .ARMAS [ PISTOLA PIEDRA MIRILLA ARPON ]
+            .ARMAS [ PISTOLA PIEDRA MIRILLA ARPON GRANADA ]
             .MUNMIRILLA 25
             .PIEDRAS 100
+            .GRANADAS 100
           ]
         ]
         [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
@@ -3185,6 +3186,7 @@
             [ .TOKEN IT_MIRILLA ]
             [ .TOKEN IT_ARPON ]
             [ .TOKEN IT_ALICATE ]
+            [ .TOKEN IT_GRANADA ]
           ]
         ]
       ]
