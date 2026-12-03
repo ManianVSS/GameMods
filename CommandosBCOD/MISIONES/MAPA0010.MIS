@@ -130,12 +130,18 @@
       .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
       .ACCIONES [ 
         [ AcMuerte [ .CARISMA 999 ] ]
-        [ AcUsaHab [ .CARISMA 300 ] ]
+        [
+          acUsaHab
+          [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+        ]
         [ AcDetenido [ .CARISMA 100 ] ]
         [ AuUsar [ .CARISMA 200 ] ]
         [ AuCoger [ .CARISMA 200 ] ]
         [ AuBeHome [ .CARISMA 200 ] ]
-        [ AuUsarVehiculo [ .CARISMA 200 ] ]
+        [
+          auUsarVehiculo
+          [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+        ]
         [ AuEscalar [ .CARISMA 200 .ESCALAMUROS NO ] ]
         [ AuQuitaUniforme [ .CARISMA 200 ] ]
         [ AuGoTo [ .CARISMA 200 ] ]
@@ -169,7 +175,8 @@
         [ AuQuieto [ .CARISMA 200 ] ]
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
         [ AuTabaco [ .CARISMA 200 ] ]
-        [ AuTomarControlAleman [ .CARISMA 200 ] ]
+        [ AutomarControlAleman [ .CARISMA 200 ] ]
+        [ AuEsposas [ .CARISMA 200 ] ]
         [ AuCachiporra [ .CARISMA 200 ] ]
       ]
       .SEHUNDE 1
@@ -191,13 +198,19 @@
       .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
       .ACCIONES [ 
         [ AcMuerte [ .CARISMA 999 ] ]
-        [ AcUsaHab [ .CARISMA 300 ] ]
+        [
+          acUsaHab
+          [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+        ]
         [ AcDetenido [ .CARISMA 100 ] ]
         [ AuUsar [ .CARISMA 200 ] ]
         [ AuCoger [ .CARISMA 200 ] ]
         [ AuBeHome [ .CARISMA 200 ] ]
-        [ AuUsarVehiculo [ .CARISMA 200 ] ]
-        [ AuEscalar [ .CARISMA 200 ] ]
+        [
+          auUsarVehiculo
+          [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+        ]
+        [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
         [ AuGoTo [ .CARISMA 200 ] ]
         [ 
           AuDisparar
@@ -210,6 +223,7 @@
         ]
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
         [ AutomarControlAleman [ .CARISMA 200 ] ]
+        [ AuEsposas [ .CARISMA 200 ] ]
         [ 
           AuManejaBomba
           [ 
@@ -268,7 +282,7 @@
         [ AuCoger [ .CARISMA 200 ] ]
         [ AuBeHome [ .CARISMA 200 ] ]
         [ AuUsarVehiculo [ .CARISMA 200 .VEHICULOS BALSA ] ]
-        [ AuEscalar [ .CARISMA 200 ] ]
+        [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
         [ AuGoTo [ .CARISMA 200 ] ]
         [ 
           AuDisparar
@@ -280,6 +294,7 @@
         ]
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
         [ AutomarControlAleman [ .CARISMA 200 ] ]
+        [ AuEsposas [ .CARISMA 200 ] ]
         [ AuAcuchillar [ .CARISMA 200 ] ]
         [ AuBucear [ .CARISMA 200 ] ]
         [ 
@@ -732,7 +747,7 @@
             [ .TOKEN IT_JERINGUILLALETAL ]
             [ .TOKEN IT_QUITAUNIFORME ]
             [ .TOKEN IT_ESPOSAS ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_TABACO ]
             [ .TOKEN IT_CONTROLALEMAN ]
             [ .TOKEN IT_PIEDRA ]
             [ .TOKEN IT_LUGER .DISPONIBLE NO ]

@@ -1713,21 +1713,28 @@
       .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
       .ACCIONES [ 
         [ AcMuerte [ .CARISMA 999 ] ]
-        [ AcUsaHab [ .CARISMA 300 ] ]
+        [
+              acUsaHab
+              [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+            ]
         [ AcDetenido [ .CARISMA 100 ] ]
         [ AuUsar [ .CARISMA 200 ] ]
         [ AuCoger [ .CARISMA 200 ] ]
         [ AuBeHome [ .CARISMA 200 ] ]
-        [ AuUsarVehiculo [ .CARISMA 200 ] ]
-        [ AuEscalar [ .CARISMA 200 ] ]
+        [
+          auUsarVehiculo
+          [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+        ]
+        [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
         [ AuGoTo [ .CARISMA 200 ] ]
         [ 
           AuDisparar
           [ 
             .CARISMA 200
-            .ARMAS [ PISTOLA GRANADA PIEDRA ]
-            .GRANADAS 50
+            .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
             .PIEDRAS 50
+            .MUNMIRILLA 35
+            .GRANADAS 100
           ]
         ]
         [ 
@@ -1750,7 +1757,8 @@
         [ AuManejacepo [ .CARISMA 200 .TOKENCEPO CEPO ] ]
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
         [ AuTabaco [ .CARISMA 200 ] ]
-        [ AuTomarControlAleman [ .CARISMA 200 ] ]
+        [ AutomarControlAleman [ .CARISMA 200 ] ]
+        [ AuEsposas [ .CARISMA 200 ] ]
       ]
       .SEHUNDE 1
       .CONTENEDOR 1
@@ -1800,20 +1808,27 @@
       .LISTAS [ EJEC CHOC VISI SELE ]
       .ACCIONES [ 
         [ acMuerte [ .CARISMA 999 ] ]
-        [ acUsaHab [ .CARISMA 300 ] ]
+        [
+              acUsaHab
+              [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+            ]
         [ auAcuchillar [ .CARISMA 200 ] ]
         [ auUsar [ .CARISMA 200 ] ]
         [ auCoger [ .CARISMA 200 ] ]
-        [ auUsarVehiculo [ .CARISMA 200 ] ]
+        [
+          auUsarVehiculo
+          [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+        ]
         [ auBeHome [ .CARISMA 200 ] ]
         [ auCogeBarril [ .CARISMA 200 ] ]
         [ 
           auDisparar
           [ 
             .CARISMA 200
-            .ARMAS [ PISTOLA PIEDRA MIRILLA ]
-            .MUNMIRILLA 100
+            .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
             .PIEDRAS 50
+            .MUNMIRILLA 35
+            .GRANADAS 100
           ]
         ]
         [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
@@ -1830,7 +1845,7 @@
         [ AuEsposas [ .CARISMA 200 ] ]
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
         [ AuTabaco [ .CARISMA 200 ] ]
-        [ AuTomarControlAleman [ .CARISMA 200 ] ]
+        [ AutomarControlAleman [ .CARISMA 200 ] ]        
         [ AuCachiporra [ .CARISMA 200 ] ]
         [ AuEmpujar [ .CARISMA 200 ] ]
       ]
@@ -1862,21 +1877,29 @@
       .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
       .ACCIONES [
         [ AcMuerte [ .CARISMA 999 ] ]
-        [ AcUsaHab [ .CARISMA 300 ] ]
+        [
+              acUsaHab
+              [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+            ]
         [ AcDetenido [ .CARISMA 100 ] ]
         [ AuUsar [ .CARISMA 200 ] ]
         [ AuCoger [ .CARISMA 200 ] ]
         [ AuBeHome [ .CARISMA 200 ] ]
-        [ AuUsarVehiculo [ .CARISMA 200 ] ]
+        [
+          auUsarVehiculo
+          [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+        ]
         [ AuEscalar [ .CARISMA 200 .ESCALAMUROS NO ] ]
         [ AuQuitaUniforme [ .CARISMA 200 ] ]
         [ AuGoTo [ .CARISMA 200 ] ]
         [
           AuDisparar
           [
-            .CARISMA 200
-            .ARMAS [ PISTOLA PIEDRA ESCOPETA METRALLETA ]
+            .CARISMA 200            
+            .ARMAS [ PISTOLA PIEDRA ESCOPETA METRALLETA MIRILLA GRANADA ARPON ]
             .PIEDRAS 50
+            .MUNMIRILLA 35
+            .GRANADAS 100            
             .MUNMETRA 50
           ]
         ]
@@ -1901,7 +1924,7 @@
         [ AuQuieto [ .CARISMA 200 ] ]
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
         [ AuTabaco [ .CARISMA 200 ] ]
-        [ AuTomarControlAleman [ .CARISMA 200 ] ]
+        [ AutomarControlAleman [ .CARISMA 200 ] ]        
         [ AuCachiporra [ .CARISMA 200 ] ]
       ]
       .SEHUNDE 1
@@ -1921,14 +1944,22 @@
       .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
       .ACCIONES [ 
         [ acMuerte [ .CARISMA 999 ] ]
-        [ acUsaHab [ .CARISMA 300 ] ]
-        [ auEscalar [ .CARISMA 200 ] ]
-        [ auUsarVehiculo [ .CARISMA 200 ] ]
+        [
+              acUsaHab
+              [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+            ]
+        [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
+        [
+          auUsarVehiculo
+          [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+        ]
         [ 
           auDisparar
           [ 
             .CARISMA 200
-            .ARMAS [ MIRILLA PISTOLA PIEDRA ]
+            .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
+            .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
+            .GRANADAS 100
             .MUNMIRILLA 100
             .MUNFUSIL 10
             .PIEDRAS 50
@@ -1941,7 +1972,8 @@
         [ AcDetenido [ .CARISMA 100 ] ]
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
         [ AuTabaco [ .CARISMA 200 ] ]
-        [ AuTomarControlAleman [ .CARISMA 200 ] ]
+        [ AutomarControlAleman [ .CARISMA 200 ] ]
+        [ AuEsposas [ .CARISMA 200 ] ]
         [ AuBotiquin [ .CARISMA 200 .USOS 5 ] ]
       ]
       .SEHUNDE 1
@@ -2055,7 +2087,7 @@
       .XYZ [ 719 2913 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2065,7 +2097,7 @@
       .XYZ [ 2100 1953 22 ]
       .Angulo 140
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2102,7 +2134,7 @@
           .ESPERAEVENTO 0
         ]
       ]
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2144,7 +2176,7 @@
           .ESPERAEVENTO 0
         ]
       ]
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2154,7 +2186,7 @@
       .XYZ [ 1591 2234 0 ]
       .Angulo 65
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2164,7 +2196,7 @@
       .XYZ [ 2082 1708 0 ]
       .Angulo 200
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2174,7 +2206,7 @@
       .XYZ [ 2309 2426 94 ]
       .Angulo 120
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2212,7 +2244,7 @@
       .XYZ [ 2687 2808 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2239,7 +2271,7 @@
       .XYZ [ 3131 2619 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2279,7 +2311,7 @@
       .XYZ [ 2263 1456 120 ]
       .Angulo 90
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2310,7 +2342,7 @@
       .XYZ [ 2515 1009 150 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2403,7 +2435,7 @@
       .XYZ [ 163 2311 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2440,7 +2472,7 @@
       .XYZ [ 920 1756 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2467,7 +2499,7 @@
       .XYZ [ 504 1678 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL DIFICIL
     ]
     [ 
@@ -2496,7 +2528,7 @@
       .XYZ [ 1169 2621 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2534,7 +2566,7 @@
       .XYZ [ 3680 1835 0 ]
       .Angulo 150
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL DIFICIL
     ]
     [ 
@@ -2588,7 +2620,7 @@
       .XYZ [ 3784 2162 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2598,7 +2630,7 @@
       .XYZ [ 3123 2803 0 ]
       .Angulo 50
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL DIFICIL
     ]
     [ 
@@ -2664,7 +2696,7 @@
       .XYZ [ 3411 895 22 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2674,7 +2706,7 @@
       .XYZ [ 3935 873 105 ]
       .Angulo 140
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2684,7 +2716,7 @@
       .XYZ [ 2911 1392 22 ]
       .Angulo 50
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2704,7 +2736,7 @@
       .XYZ [ 2943 824 22 ]
       .Angulo 50
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2731,7 +2763,7 @@
       .XYZ [ 2761 989 22 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2768,7 +2800,7 @@
       .XYZ [ 1766 1353 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2796,7 +2828,7 @@
       .XYZ [ 1342 1709 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2836,7 +2868,7 @@
       .XYZ [ 708 1106 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2870,7 +2902,7 @@
       .XYZ [ 1287 1453 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2898,7 +2930,7 @@
       .XYZ [ 1346 896 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2908,7 +2940,7 @@
       .XYZ [ 841 432 0 ]
       .Angulo 30
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2918,7 +2950,7 @@
       .XYZ [ 1364 656 0 ]
       .Angulo 150
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -2963,7 +2995,7 @@
       .XYZ [ 2206 2755 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .PosMaquina1 [ 1944 2719 0 ]
       .PosMaquina2 [ 2168 2618 0 ]
       .PosMaquina3 [ 2115 2465 0 ]
@@ -3039,7 +3071,7 @@
       .XYZ [ 3507 2083 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -3089,7 +3121,7 @@
       .XYZ [ 3814 818 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -3209,7 +3241,7 @@
       .XYZ [ 145 902 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -3261,7 +3293,7 @@
       .XYZ [ 1731 703 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -3314,7 +3346,7 @@
       .Angulo 0
       .Grafico ALEMAN2
       .AngBarrido 45
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL DIFICIL
     ]
     [ 
@@ -3324,7 +3356,7 @@
       .XYZ [ 2181 499 0 ]
       .Angulo 235
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -3355,7 +3387,7 @@
       .XYZ [ 1239 552 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL DIFICIL
     ]
     [ 
@@ -3545,7 +3577,7 @@
       .Angulo 0
       .Grafico ALEMAN2
       .Reactividades CAMP
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -3674,7 +3706,7 @@
       .XYZ [ 305 381 0 ]
       .Angulo 30
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -3684,7 +3716,7 @@
       .XYZ [ 1845 827 0 ]
       .Angulo 240
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -3786,7 +3818,7 @@
       .XYZ [ 1962 171 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -3796,7 +3828,7 @@
       .XYZ [ 2479 544 0 ]
       .Angulo 240
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -3806,7 +3838,7 @@
       .XYZ [ 1493 1418 0 ]
       .Angulo 43
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -3816,7 +3848,7 @@
       .XYZ [ 1917 1432 0 ]
       .Angulo 140
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -3826,7 +3858,7 @@
       .XYZ [ 3102 2034 31 ]
       .Angulo 90
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -3865,7 +3897,7 @@
       .XYZ [ 3485 252 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [ 
@@ -4155,7 +4187,7 @@
       .XYZ [ 3445 1869 32 ]
       .Angulo 32
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL FACIL
     ]
     [ 
@@ -4299,8 +4331,7 @@
           .TOKEN COMANDO
           .CARETO CARA0001.RLE
           .ITEMS [ 
-            [ .TOKEN IT_PISTOLA ]
-            [ .TOKEN IT_MIRILLA ]
+            [ .TOKEN IT_PISTOLA ]            
             [ .TOKEN IT_CUCHILLO ]
             [ .TOKEN IT_MANO ]
             [ .TOKEN IT_SEGNUELO ]
@@ -4308,9 +4339,12 @@
             [ .TOKEN IT_ACTSENUELOON .DISPONIBLE NO ]
             [ .TOKEN IT_PIEDRA ]
             [ .TOKEN IT_ESPOSAS ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_TABACO ]
             [ .TOKEN IT_CONTROLALEMAN ]
             [ .TOKEN IT_GOLPEAR ]
+            [ .TOKEN IT_MIRILLA ]
+            [ .TOKEN IT_ARPON ]
+            [ .TOKEN IT_GRANADA .DISPONIBLE SI ]            
           ]
         ]
       ]
@@ -4323,9 +4357,12 @@
             [ .TOKEN IT_PISTOLA ]
             [ .TOKEN IT_MANO ]
             [ .TOKEN IT_PIEDRA ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_TABACO ]
             [ .TOKEN IT_CONTROLALEMAN ]
-            [ .TOKEN IT_BOTIQUIN ]
+            [ .TOKEN IT_BOTIQUIN ]              
+            [ .TOKEN IT_ARPON ]
+            [ .TOKEN IT_GRANADA .DISPONIBLE SI ]
+            [ .TOKEN IT_ESPOSAS ]
           ]
         ]
       ]
@@ -4336,13 +4373,16 @@
           .ITEMS [ 
             [ .TOKEN IT_MANO ]
             [ .TOKEN IT_PISTOLA ]
-            [ .TOKEN IT_CEPO ]
-            [ .TOKEN IT_GRANADA ]
+            [ .TOKEN IT_CEPO ]            
             [ .TOKEN IT_CARTUCHO ]
             [ .TOKEN IT_ACTIVADOR ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_TABACO ]
             [ .TOKEN IT_PIEDRA ]
             [ .TOKEN IT_CONTROLALEMAN ]
+            [ .TOKEN IT_MIRILLA ]
+            [ .TOKEN IT_ARPON ]
+            [ .TOKEN IT_GRANADA .DISPONIBLE SI ]
+            [ .TOKEN IT_ESPOSAS ]
           ]
         ]
       ]
@@ -4357,7 +4397,7 @@
             [ .TOKEN IT_JERINGUILLALETAL ]
             [ .TOKEN IT_QUITAUNIFORME ]
             [ .TOKEN IT_ESPOSAS ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_TABACO ]
             [ .TOKEN IT_CONTROLALEMAN ]
             [ .TOKEN IT_CLOROFORMO ]
             [ .TOKEN IT_PIEDRA ]
@@ -4368,6 +4408,9 @@
             [ .TOKEN IT_ESPIAA3 .DISPONIBLE NO .IDGRUPO 1 ]
             [ .TOKEN IT_ESPIAA5 .DISPONIBLE NO .IDGRUPO 1 ]
             [ .TOKEN IT_ESPIAA7 .DISPONIBLE NO .IDGRUPO 1 ]
+            [ .TOKEN IT_MIRILLA ]
+            [ .TOKEN IT_ARPON ]
+            [ .TOKEN IT_GRANADA .DISPONIBLE SI ]
           ]
         ]
       ]

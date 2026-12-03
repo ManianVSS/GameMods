@@ -179,20 +179,26 @@
       .LISTAS [ EJEC CHOC VISI SELE ]
       .ACCIONES [
         [ acMuerte [ .CARISMA 999 ] ]
-        [ acUsaHab [ .CARISMA 300 ] ]
+        [
+          acUsaHab
+          [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+        ]
         [ auAcuchillar [ .CARISMA 200 ] ]
         [ auUsar [ .CARISMA 200 ] ]
         [ auCoger [ .CARISMA 200 ] ]
-        [ auUsarVehiculo [ .CARISMA 200 ] ]
+        [
+          auUsarVehiculo
+          [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+        ]
         [ auBeHome [ .CARISMA 200 ] ]
         [
           auDisparar
           [
             .CARISMA 200
-            .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ]
+            .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
             .PIEDRAS 100
-            .MUNMIRILLA 28
-            .GRANADAS 10
+            .MUNMIRILLA 35
+            .GRANADAS 100
           ]
         ]
         [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
@@ -209,7 +215,7 @@
         [ AuEsposas [ .CARISMA 200 ] ]
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
         [ AuTabaco [ .CARISMA 200 ] ]
-        [ AuTomarControlAleman [ .CARISMA 200 ] ]
+        [ AutomarControlAleman [ .CARISMA 200 ] ]        
         [ AuCachiporra [ .CARISMA 200 ] ]
         [ AuEmpujar [ .CARISMA 200 ] ]
       ]
@@ -229,47 +235,6 @@
         ]
       ]
       .NOAGACHA 0
-    ]
-    [
-      .CLASS BICHOALIADO
-      .BANDO ALIADO
-      .TOKEN FRANCOT
-      .LISTAS [ EJEC CHOC VISI SELE ]
-      .VOLCOLISION [ CILINDRO [ .R 10 .H 40 ] ]
-      .MASA 100
-      .GRAPH [
-        .RENDERVOL [ CILINDRO [ .R 10 .H 40 ] ]
-        .ANIM FRANCO
-      ]
-      .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
-      .ACCIONES [
-        [ AcMuerte [ .CARISMA 999 ] ]
-        [ AcUsaHab [ .CARISMA 300 ] ]
-        [ AcDetenido [ .CARISMA 100 ] ]
-        [ AuUsar [ .CARISMA 200 ] ]
-        [ AuCoger [ .CARISMA 200 ] ]
-        [ AuBeHome [ .CARISMA 200 ] ]
-        [ AuUsarVehiculo [ .CARISMA 200 ] ]
-        [ AuEscalar [ .CARISMA 200 ] ]
-        [ AuGoTo [ .CARISMA 200 ] ]
-        [
-          AuDisparar
-          [
-            .CARISMA 200
-            .MUNMIRILLA 100
-            .ARMAS [ MIRILLA PISTOLA PIEDRA ]
-            .PIEDRAS 100
-          ]
-        ]
-        [ AuBotiquin [ .CARISMA 200 .USOS 5 ] ]
-        [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
-        [ AuTabaco [ .CARISMA 200 ] ]
-        [ AutomarControlAleman [ .CARISMA 200 ] ]
-      ]
-      .SEHUNDE 1
-      .CONTENEDOR 1
-      .NOAGACHA 0
-      .XYZ [ 2042 1221 0 ]
     ]
     [
       .CLASS MACRO
@@ -307,12 +272,18 @@
       .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
       .ACCIONES [
         [ AcMuerte [ .CARISMA 999 ] ]
-        [ AcUsaHab [ .CARISMA 300 ] ]
+        [
+          acUsaHab
+          [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+        ]
         [ AcDetenido [ .CARISMA 100 ] ]
         [ AuUsar [ .CARISMA 200 ] ]
         [ AuCoger [ .CARISMA 200 ] ]
         [ AuBeHome [ .CARISMA 200 ] ]
-        [ AuUsarVehiculo [ .CARISMA 200 ] ]
+        [
+          auUsarVehiculo
+          [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+        ]
         [ AuEscalar [ .CARISMA 200 .ESCALAMUROS NO ] ]
         [ AuQuitaUniforme [ .CARISMA 200 ] ]
         [ AuGoTo [ .CARISMA 200 ] ]
@@ -346,7 +317,7 @@
         [ AuQuieto [ .CARISMA 200 ] ]
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
         [ AuTabaco [ .CARISMA 200 ] ]
-        [ AuTomarControlAleman [ .CARISMA 200 ] ]
+        [ AutomarControlAleman [ .CARISMA 200 ] ]        
         [ AuCachiporra [ .CARISMA 200 ] ]
       ]
       .SEHUNDE 1
@@ -373,7 +344,7 @@
           acUsaHab
           [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
         ]
-        [ auEscalar [ .CARISMA 200 ] ]
+        [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
         [
           auUsarVehiculo
           [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
@@ -382,10 +353,12 @@
           auDisparar
           [
             .CARISMA 200
-            .ARMAS [ PISTOLA METRALLETA PIEDRA ESCOPETA ]
+            .ARMAS [ PISTOLA METRALLETA PIEDRA ESCOPETA MIRILLA GRANADA ARPON ]
             .MUNMETRA 100
-            .PIEDRAS 50
-            .MUNESCOPETA 50
+            .PIEDRAS 100
+            .MUNESCOPETA 50                        
+            .MUNMIRILLA 35
+            .GRANADAS 100
           ]
         ]
         [ auBeHome [ .CARISMA 200 ] ]
@@ -397,7 +370,8 @@
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
         [ AuTabaco [ .CARISMA 200 ] ]
         [ AuCachiporra [ .CARISMA 200 ] ]
-        [ AuTomarControlAleman [ .CARISMA 200 ] ]
+        [ AutomarControlAleman [ .CARISMA 200 ] ]
+        [ AuEsposas [ .CARISMA 200 ] ]
       ]
       .SEHUNDE 1
       .CONTENEDOR 0
@@ -482,7 +456,7 @@
       .XYZ [ 2071 2537 0 ]
       .Angulo 50
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [
@@ -590,7 +564,7 @@
       .XYZ [ 241 2420 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [
@@ -1104,7 +1078,7 @@
       .XYZ [ 1704 1426 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [
@@ -1156,7 +1130,7 @@
       .XYZ [ 1539 1344 0 ]
       .Angulo 33
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [
@@ -1166,7 +1140,7 @@
       .XYZ [ 1539 622 0 ]
       .Angulo 95
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [
@@ -1363,7 +1337,7 @@
       .XYZ [ 1838 1176 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [
@@ -1401,7 +1375,7 @@
       .XYZ [ 1376 844 0 ]
       .Angulo 0
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [
@@ -1412,7 +1386,7 @@
       .Angulo 194
       .AngBarrido 40
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
       .NIVEL TODOS
     ]
     [
@@ -1481,20 +1455,33 @@
       .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
       .ACCIONES [
         [ AcMuerte [ .CARISMA 999 ] ]
-        [ AcUsaHab [ .CARISMA 300 ] ]
+        [
+          acUsaHab
+          [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+        ]
         [ AcDetenido [ .CARISMA 100 ] ]
         [ AuUsar [ .CARISMA 200 ] ]
         [ AuCoger [ .CARISMA 200 ] ]
         [ AuBeHome [ .CARISMA 200 ] ]
-        [ AuUsarVehiculo [ .CARISMA 200 ] ]
-        [ AuEscalar [ .CARISMA 200 ] ]
+        [
+          auUsarVehiculo
+          [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+        ]
+        [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
         [ AuGoTo [ .CARISMA 200 ] ]
         [
-          AuDisparar
-          [ .CARISMA 200 .ARMAS PIEDRA .PIEDRAS 50 ]
+          auDisparar
+          [
+            .CARISMA 200
+            .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
+            .PIEDRAS 100
+            .MUNMIRILLA 35
+            .GRANADAS 100
+          ]
         ]
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
         [ AutomarControlAleman [ .CARISMA 200 ] ]
+        [ AuEsposas [ .CARISMA 200 ] ]
         [ AuTabaco [ .CARISMA 200 ] ]
       ]
       .SEHUNDE 1
@@ -3283,24 +3270,12 @@
             [ .TOKEN IT_ACTSENUELOON .DISPONIBLE NO ]
             [ .TOKEN IT_PIEDRA ]
             [ .TOKEN IT_ESPOSAS ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_TABACO ]
             [ .TOKEN IT_CONTROLALEMAN ]
             [ .TOKEN IT_GOLPEAR ]
-          ]
-        ]
-      ]
-      [
-        SUBINTERFACEALIADO
-        [
-          .TOKEN FRANCOT
-          .CARETO CARA0005.RLE
-          .ITEMS [
             [ .TOKEN IT_MIRILLA ]
-            [ .TOKEN IT_PISTOLA ]
-            [ .TOKEN IT_MANO ]
-            [ .TOKEN IT_PIEDRA ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
-            [ .TOKEN IT_CONTROLALEMAN ]
+            [ .TOKEN IT_ARPON ]
+            [ .TOKEN IT_GRANADA .DISPONIBLE SI ]
           ]
         ]
       ]
@@ -3315,7 +3290,7 @@
             [ .TOKEN IT_JERINGUILLALETAL ]
             [ .TOKEN IT_QUITAUNIFORME ]
             [ .TOKEN IT_ESPOSAS ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_TABACO ]
             [ .TOKEN IT_CONTROLALEMAN ]
             [ .TOKEN IT_CLOROFORMO ]
             [ .TOKEN IT_PIEDRA ]
@@ -3340,9 +3315,13 @@
             [ .TOKEN IT_METRALLETA ]
             [ .TOKEN IT_PIEDRA ]
             [ .TOKEN IT_ESCOPETA ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_TABACO ]
             [ .TOKEN IT_CACHIPORRA ]
             [ .TOKEN IT_CONTROLALEMAN ]
+            [ .TOKEN IT_MIRILLA ]
+            [ .TOKEN IT_ARPON ]
+            [ .TOKEN IT_GRANADA .DISPONIBLE SI ]
+            [ .TOKEN IT_ESPOSAS ]
           ]
         ]
       ]
@@ -3352,16 +3331,19 @@
           .TOKEN FUSILADO
           .ITEMS [
             [ .TOKEN IT_MANO ]
-            [ .TOKEN IT_PISTOLA .DISPONIBLE NO ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_PISTOLA ]
+            [ .TOKEN IT_TABACO ]
             [ .TOKEN IT_PIEDRA ]
+            [ .TOKEN IT_MIRILLA ]
+            [ .TOKEN IT_ARPON ]
+            [ .TOKEN IT_GRANADA .DISPONIBLE SI ]
+            [ .TOKEN IT_ESPOSAS ]
           ]
         ]
       ]
     ]
     .INFOCARAS [
-      [ CARA [ .TOKEN COMANDO .ACCESIBLE 1 ] ]
-      [ CARA [ .TOKEN FRANCOT .ACCESIBLE 1 ] ]
+      [ CARA [ .TOKEN COMANDO .ACCESIBLE 1 ] ]      
       [ CARA [ .TOKEN CONDUC .ACCESIBLE 1 ] ]
       [ CARA [ .TOKEN ESPIA .ACCESIBLE 1 ] ]
       [ CARA [ .TOKEN FUSILADO .ACCESIBLE 1 ] ]

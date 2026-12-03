@@ -133,7 +133,7 @@
         [ AuCoger [ .CARISMA 200 ] ]
         [ AuBeHome [ .CARISMA 200 ] ]
         [ AuUsarVehiculo [ .CARISMA 200 .VEHICULOS BALSA ] ]
-        [ AuEscalar [ .CARISMA 200 ] ]
+        [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
         [ AuGoTo [ .CARISMA 200 ] ]
         [
           AuDisparar
@@ -141,6 +141,7 @@
         ]
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
         [ AutomarControlAleman [ .CARISMA 200 ] ]
+        [ AuEsposas [ .CARISMA 200 ] ]
         [ AuAcuchillar [ .CARISMA 200 ] ]
         [ AuBucear [ .CARISMA 200 ] ]
         [

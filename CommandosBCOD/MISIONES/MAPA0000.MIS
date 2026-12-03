@@ -848,7 +848,7 @@
     [
       .CLASS MACRO
       .TOKEN MINA_1
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 1167 2941 -70 ]
       .StartFrame 1
     ]
@@ -1041,21 +1041,29 @@
           .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
           .ACCIONES [
             [ AcMuerte [ .CARISMA 999 ] ]
-            [ AcUsaHab [ .CARISMA 300 ] ]
+            [
+              acUsaHab
+              [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+            ]
             [ AcDetenido [ .CARISMA 100 ] ]
+            [ AuEsposas [ .CARISMA 200 ] ]
             [ AuUsar [ .CARISMA 200 ] ]
             [ AuCoger [ .CARISMA 200 ] ]
             [ AuBeHome [ .CARISMA 200 ] ]
-            [ AuUsarVehiculo [ .CARISMA 200 ] ]
-            [ AuEscalar [ .CARISMA 200 ] ]
+            [
+              auUsarVehiculo
+              [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+            ]
+            [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
             [ AuGoTo [ .CARISMA 200 ] ]
             [
-              AuDisparar
+              auDisparar
               [
                 .CARISMA 200
+                .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
+                .PIEDRAS 50
                 .MUNMIRILLA 100
-                .ARMAS [ MIRILLA PISTOLA PIEDRA ]
-                .PIEDRAS 100
+                .GRANADAS 100
               ]
             ]
             [ AuBotiquin [ .CARISMA 200 .USOS 5 ] ]
@@ -1088,7 +1096,7 @@
             [ acUsaHab [ .CARISMA 300 .HABILIDAD BALSA ] ]
             [ auAcuchillar [ .CARISMA 200 ] ]
             [ AuBucear [ .CARISMA 200 ] ]
-            [ auEscalar [ .CARISMA 200 ] ]
+            [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
             [
               auUsarVehiculo
               [ .CARISMA 200 .VEHICULOS BALSA ]
@@ -1097,8 +1105,10 @@
               auDisparar
               [
                 .CARISMA 200
-                .ARMAS [ PISTOLA ARPON PIEDRA ]
-                .PIEDRAS 100
+                .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
+                .PIEDRAS 50
+                .MUNMIRILLA 35
+                .GRANADAS 100
               ]
             ]
             [
@@ -1115,6 +1125,7 @@
             [ auCoger [ .CARISMA 200 ] ]
             [ auGoto [ .CARISMA 200 ] ]
             [ AcDetenido [ .CARISMA 100 ] ]
+            [ AuEsposas [ .CARISMA 200 ] ]
             [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
             [ AuTabaco [ .CARISMA 200 ] ]
             [ AutomarControlAleman [ .CARISMA 200 ] ]
@@ -1134,18 +1145,26 @@
           .LISTAS [ EJEC CHOC VISI SELE ]
           .ACCIONES [
             [ acMuerte [ .CARISMA 999 ] ]
-            [ acUsaHab [ .CARISMA 300 ] ]
+            [
+              acUsaHab
+              [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+            ]
             [ auAcuchillar [ .CARISMA 200 ] ]
             [ auUsar [ .CARISMA 200 ] ]
             [ auCoger [ .CARISMA 200 ] ]
-            [ auUsarVehiculo [ .CARISMA 200 ] ]
+            [
+              auUsarVehiculo
+              [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+            ]
             [ auBeHome [ .CARISMA 200 ] ]
             [
               auDisparar
               [
                 .CARISMA 200
-                .ARMAS [ PISTOLA PIEDRA ESCOPETA ]
-                .PIEDRAS 100
+                .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
+                .PIEDRAS 50
+                .MUNMIRILLA 35
+                .GRANADAS 100
               ]
             ]
             [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
@@ -1200,21 +1219,29 @@
           .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
           .ACCIONES [
             [ AcMuerte [ .CARISMA 999 ] ]
-            [ AcUsaHab [ .CARISMA 300 ] ]
+            [
+              acUsaHab
+              [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+            ]
             [ AcDetenido [ .CARISMA 100 ] ]
+            [ AuEsposas [ .CARISMA 200 ] ]
             [ AuUsar [ .CARISMA 200 ] ]
             [ AuCoger [ .CARISMA 200 ] ]
             [ AuBeHome [ .CARISMA 200 ] ]
-            [ AuUsarVehiculo [ .CARISMA 200 ] ]
-            [ AuEscalar [ .CARISMA 200 ] ]
+            [
+              auUsarVehiculo
+              [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+            ]
+            [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
             [ AuGoTo [ .CARISMA 200 ] ]
             [
-              AuDisparar
+              auDisparar
               [
                 .CARISMA 200
-                .ARMAS [ PISTOLA PIEDRA ]
-                .PIEDRAS 100
-                .GRANADAS 10
+                .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
+                .PIEDRAS 50
+                .MUNMIRILLA 35
+                .GRANADAS 100
               ]
             ]
             [
@@ -1274,6 +1301,36 @@
               .MACRO BOMBAACT
               .XYZ [ 754 1956 165 ]
             ]
+            [
+              .CLASS MACRO
+              .TOKEN BOMBA5
+              .MACRO BOMBAACT
+              .XYZ [ 754 1956 165 ]
+            ]
+            [
+              .CLASS MACRO
+              .TOKEN BOMBA6
+              .MACRO BOMBAACT
+              .XYZ [ 754 1956 165 ]
+            ]
+            [
+              .CLASS MACRO
+              .TOKEN BOMBA7
+              .MACRO BOMBAACT
+              .XYZ [ 754 1956 165 ]
+            ]
+            [
+              .CLASS MACRO
+              .TOKEN BOMBA8
+              .MACRO BOMBAACT
+              .XYZ [ 754 1956 165 ]
+            ]
+            [
+              .CLASS MACRO
+              .TOKEN BOMBA9
+              .MACRO BOMBAACT
+              .XYZ [ 754 1956 165 ]
+            ]
           ]
         ]
       ]
@@ -1299,6 +1356,19 @@
       .TOKEN BARRIL02
       .MACRO BARRIL
       .XYZ [ 672 1461 255 ]
+    ]
+    [
+      .CLASS MACRO
+      .TOKEN PERRO01
+      .MACRO BARRIL
+      .XYZ [ 880 1459 255 ]
+    ]
+    [
+      .CLASS MACRO
+      .TOKEN PERRO02
+      .MACRO BARRIL
+      .ANGULO 180
+      .XYZ [ 875 1461 255 ]
     ]
     [
       .CLASS MACRO
@@ -1397,70 +1467,70 @@
     [
       .CLASS MACRO
       .TOKEN MINA_5
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 1153 2882 -70 ]
       .StartFrame 9
     ]
     [
       .CLASS MACRO
       .TOKEN MINA_7
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 2266 309 -70 ]
       .StartFrame 3
     ]
     [
       .CLASS MACRO
       .TOKEN MINA_6
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 2261 233 -70 ]
       .StartFrame 5
     ]
     [
       .CLASS MACRO
       .TOKEN MINA_8
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 2332 74 -70 ]
       .StartFrame 7
     ]
     [
       .CLASS MACRO
       .TOKEN MINA_9
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 2220 336 -70 ]
       .StartFrame 4
     ]
     [
       .CLASS MACRO
       .TOKEN MINA_10
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 2185 399 -70 ]
       .StartFrame 3
     ]
     [
       .CLASS MACRO
       .TOKEN MINA_11
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 2157 451 -70 ]
       .StartFrame 8
     ]
     [
       .CLASS MACRO
       .TOKEN MINA_12
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 2319 140 -70 ]
       .StartFrame 4
     ]
     [
       .CLASS MACRO
       .TOKEN MINA_13
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 2297 192 -70 ]
       .StartFrame 1
     ]
     [
       .CLASS MACRO
       .TOKEN MINA_14
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 2372 38 -70 ]
       .StartFrame 6
     ]
@@ -1687,7 +1757,7 @@
     [
       .CLASS MACRO
       .TOKEN MINA_18
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 1281 3103 -70 ]
       .StartFrame 2
       .BOXSELECCIONREL [ -15 -63 35 30 ]
@@ -1695,7 +1765,7 @@
     [
       .CLASS MACRO
       .TOKEN MINA_19
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 1219 2944 -70 ]
       .StartFrame 5
     ]
@@ -1713,7 +1783,7 @@
     [
       .CLASS MACRO
       .TOKEN MINA_20
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 1105 2885 -70 ]
       .StartFrame 4
     ]
@@ -1807,28 +1877,28 @@
     [
       .CLASS MACRO
       .TOKEN MINA_22
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 1324 3150 -70 ]
       .StartFrame 2
     ]
     [
       .CLASS MACRO
       .TOKEN MINA_24
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 1280 3039 -70 ]
       .StartFrame 7
     ]
     [
       .CLASS MACRO
       .TOKEN MINA_26
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 1232 3010 -70 ]
       .StartFrame 3
     ]
     [
       .CLASS MACRO
       .TOKEN MINA_27
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 1084 2831 -70 ]
       .StartFrame 0
     ]
@@ -1851,28 +1921,28 @@
     [
       .CLASS MACRO
       .TOKEN MINA_30
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 1350 3083 -70 ]
       .StartFrame 7
     ]
     [
       .CLASS MACRO
       .TOKEN MINA_31
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 1382 3145 -70 ]
       .StartFrame 7
     ]
     [
       .CLASS MACRO
       .TOKEN MINA_32
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 1381 3194 -70 ]
       .StartFrame 7
     ]
     [
       .CLASS MACRO
       .TOKEN MINA_33
-      .MACRO MINASUB
+      .MACRO BARRIL
       .XYZ [ 1337 3235 -70 ]
       .StartFrame 2
     ]
@@ -1881,6 +1951,24 @@
       .TOKEN BARRIL03
       .MACRO BARRIL
       .XYZ [ 788 1290 310 ]
+    ]
+    [
+      .CLASS MACRO
+      .TOKEN BARRIL04
+      .MACRO BARRIL
+      .XYZ [ 793 1290 310 ]
+    ]
+    [
+      .CLASS MACRO
+      .TOKEN BARRIL05
+      .MACRO BARRIL
+      .XYZ [ 798 1290 310 ]
+    ]
+    [
+      .CLASS MACRO
+      .TOKEN BARRIL06
+      .MACRO BARRIL
+      .XYZ [ 803 1290 310 ]
     ]
     [
       .CLASS MACRO
@@ -1949,10 +2037,13 @@
             [ .TOKEN IT_ACTSENUELOON .DISPONIBLE NO ]
             [ .TOKEN IT_PIEDRA ]
             [ .TOKEN IT_ESPOSAS ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_TABACO ]
             [ .TOKEN IT_CONTROLALEMAN ]
             [ .TOKEN IT_INTERRUPTOR_ASCENSOR ]
             [ .TOKEN IT_GOLPEAR ]
+            [ .TOKEN IT_MIRILLA ]
+            [ .TOKEN IT_ARPON ]
+            [ .TOKEN IT_GRANADA .DISPONIBLE SI ]
           ]
         ]
       ]
@@ -1969,9 +2060,12 @@
             [ .TOKEN IT_TRAJEBUZO ]
             [ .TOKEN IT_ARPON ]
             [ .TOKEN IT_PIEDRA ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_TABACO ]
             [ .TOKEN IT_CONTROLALEMAN ]
             [ .TOKEN IT_INTERRUPTOR_ASCENSOR ]
+            [ .TOKEN IT_MIRILLA ]            
+            [ .TOKEN IT_GRANADA .DISPONIBLE SI ]
+            [ .TOKEN IT_ESPOSAS ]
           ]
         ]
       ]
@@ -1985,9 +2079,12 @@
             [ .TOKEN IT_MIRILLA ]
             [ .TOKEN IT_BOTIQUIN ]
             [ .TOKEN IT_PIEDRA ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_TABACO ]
             [ .TOKEN IT_CONTROLALEMAN ]
-            [ .TOKEN IT_INTERRUPTOR_ASCENSOR ]
+            [ .TOKEN IT_INTERRUPTOR_ASCENSOR ]            
+            [ .TOKEN IT_ARPON ]
+            [ .TOKEN IT_GRANADA .DISPONIBLE SI ]
+            [ .TOKEN IT_ESPOSAS ]
           ]
         ]
       ]
@@ -2002,9 +2099,13 @@
             [ .TOKEN IT_CARTUCHO ]
             [ .TOKEN IT_ACTIVADOR ]
             [ .TOKEN IT_PIEDRA ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_TABACO ]
             [ .TOKEN IT_CONTROLALEMAN ]
             [ .TOKEN IT_INTERRUPTOR_ASCENSOR ]
+            [ .TOKEN IT_MIRILLA ]
+            [ .TOKEN IT_ARPON ]
+            [ .TOKEN IT_GRANADA .DISPONIBLE SI ]
+            [ .TOKEN IT_ESPOSAS ]
           ]
         ]
       ]

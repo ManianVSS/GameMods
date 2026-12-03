@@ -647,11 +647,17 @@
       .LISTAS [ EJEC CHOC VISI SELE ]
       .ACCIONES [ 
         [ acMuerte [ .CARISMA 999 ] ]
-        [ acUsaHab [ .CARISMA 300 ] ]
+        [
+          acUsaHab
+          [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+        ]
         [ auAcuchillar [ .CARISMA 200 ] ]
         [ auUsar [ .CARISMA 200 ] ]
         [ auCoger [ .CARISMA 200 ] ]
-        [ auUsarVehiculo [ .CARISMA 200 ] ]
+        [
+          auUsarVehiculo
+          [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+        ]
         [ auBeHome [ .CARISMA 200 ] ]
         [ 
           auDisparar
@@ -698,17 +704,24 @@
       .LISTAS [ EJEC CHOC VISI SELE ]
       .ACCIONES [ 
         [ acMuerte [ .CARISMA 999 ] ]
-        [ acUsaHab [ .CARISMA 300 ] ]
-        [ auEscalar [ .CARISMA 200 ] ]
-        [ auUsarVehiculo [ .CARISMA 200 ] ]
+        [
+          acUsaHab
+          [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+        ]
+        [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
+        [
+          auUsarVehiculo
+          [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+        ]
         [ 
           auDisparar
           [ 
             .CARISMA 200
-            .ARMAS [ MIRILLA PISTOLA PIEDRA ]
+            .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
             .MUNMIRILLA 100
             .MUNFUSIL 10
             .PIEDRAS 50
+            .GRANADAS 100
           ]
         ]
         [ auBeHome [ .CARISMA 200 ] ]
@@ -1278,7 +1291,7 @@
           acUsaHab
           [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
         ]
-        [ auEscalar [ .CARISMA 200 ] ]
+        [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
         [ 
           auUsarVehiculo
           [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
@@ -1472,12 +1485,18 @@
           .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
           .ACCIONES [ 
             [ AcMuerte [ .CARISMA 999 ] ]
-            [ AcUsaHab [ .CARISMA 300 ] ]
+            [
+          acUsaHab
+          [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+        ]
             [ AcDetenido [ .CARISMA 100 ] ]
             [ AuUsar [ .CARISMA 200 ] ]
             [ AuCoger [ .CARISMA 200 ] ]
             [ AuBeHome [ .CARISMA 200 ] ]
-            [ AuUsarVehiculo [ .CARISMA 200 ] ]
+            [
+          auUsarVehiculo
+          [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+        ]
             [ AuEscalar [ .CARISMA 200 .ESCALAMUROS NO ] ]
             [ AuGoTo [ .CARISMA 200 ] ]
             [ 
@@ -2660,7 +2679,7 @@
       .XYZ [ 1421 1459 0 ]
       .Angulo 90
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
     ]
     [ 
       .CLASS MACRO
@@ -2669,7 +2688,7 @@
       .XYZ [ 1418 1622 0 ]
       .Angulo 220
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
     ]
     [ 
       .CLASS MACRO
@@ -2692,7 +2711,7 @@
       .Angulo 58
       .AngBarrido 40
       .Grafico ALEMAN2
-      .TENGOTABACO 0
+      .TENGOTABACO 1
     ]
     [ 
       .CLASS MACRO
@@ -2762,7 +2781,7 @@
             [ .TOKEN IT_ACTSENUELOON .DISPONIBLE NO ]
             [ .TOKEN IT_PIEDRA ]
             [ .TOKEN IT_ESPOSAS ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_TABACO ]
             [ .TOKEN IT_CONTROLALEMAN .DISPONIBLE NO ]
           ]
         ]
@@ -2777,7 +2796,7 @@
             [ .TOKEN IT_PISTOLA ]
             [ .TOKEN IT_MANO ]
             [ .TOKEN IT_PIEDRA ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_TABACO ]
           ]
         ]
       ]
@@ -2793,7 +2812,7 @@
             [ .TOKEN IT_METRALLETA ]
             [ .TOKEN IT_PIEDRA ]
             [ .TOKEN IT_ESCOPETA ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_TABACO ]
           ]
         ]
       ]
@@ -2808,7 +2827,7 @@
             [ .TOKEN IT_JERINGUILLALETAL ]
             [ .TOKEN IT_UNIFORME ]
             [ .TOKEN IT_ESPOSAS ]
-            [ .TOKEN IT_TABACO .DISPONIBLE NO ]
+            [ .TOKEN IT_TABACO ]
           ]
         ]
       ]

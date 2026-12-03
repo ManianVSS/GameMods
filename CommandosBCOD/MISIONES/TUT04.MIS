@@ -122,13 +122,19 @@
       .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
       .ACCIONES [
         [ AcMuerte [ .CARISMA 999 ] ]
-        [ AcUsaHab [ .CARISMA 300 ] ]
+        [
+          acUsaHab
+          [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+        ]
         [ AcDetenido [ .CARISMA 100 ] ]
         [ AuUsar [ .CARISMA 200 ] ]
         [ AuCoger [ .CARISMA 200 ] ]
         [ AuBeHome [ .CARISMA 200 ] ]
-        [ AuUsarVehiculo [ .CARISMA 200 ] ]
-        [ AuEscalar [ .CARISMA 200 ] ]
+        [
+          auUsarVehiculo
+          [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+        ]
+        [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
         [ AuGoTo [ .CARISMA 200 ] ]
         [
           AuDisparar
@@ -141,6 +147,7 @@
         ]
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
         [ AutomarControlAleman [ .CARISMA 200 ] ]
+        [ AuEsposas [ .CARISMA 200 ] ]
         [
           AuManejaBomba
           [

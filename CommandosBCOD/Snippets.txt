@@ -1,0 +1,67 @@
+        [
+          auDisparar
+          [
+            .CARISMA 200
+            .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
+            .PIEDRAS 100
+            .MUNMIRILLA 35
+            .GRANADAS 100
+          ]
+        ]
+
+        [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
+
+Add for 
+        [ AuEsposas [ .CARISMA 200 ] ]
+
+        [ AuGarfio [ .CARISMA 200 ] ]
+
+        [ acMuerte [ .CARISMA 999 ] ]
+
+Replace 
+        [ AuEscalar [ .CARISMA 200 ] ]
+ with
+        [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
+
+
+Replace
+        [ AcUsaHab [ .CARISMA 300 ] ]
+With
+        [
+          acUsaHab
+          [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+        ]
+
+
+Replace  
+        [ AuUsarVehiculo [ .CARISMA 200 ] ]
+with        
+        [
+          auUsarVehiculo
+          [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+        ]
+
+
+
+            [ .TOKEN IT_MIRILLA ]
+            [ .TOKEN IT_ARPON ]
+            [ .TOKEN IT_GRANADA .DISPONIBLE SI ]
+
+            [ .TOKEN IT_MIRILLA ]
+            [ .TOKEN IT_ARPON ]
+            [ .TOKEN IT_GRANADA .DISPONIBLE SI ]
+            [ .TOKEN IT_ESPOSAS ]
+            
+            [ .TOKEN IT_TRAJEBUZO ]
+
+
+\.ANGULO [0-9]+
+.ANGULO 250
+
+\.ESPERA [0-9]+
+.ESPERA 1000
+
+
+[ .FICHEROMISION MAPA0008.MIS .HTIT 3N08 ]
+[ .FICHEROMISION MAPA0009.MIS .HTIT 3N09 ]
+[ .FICHEROMISION MAPA0010.MIS .HTIT 3N10 ]
