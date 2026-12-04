@@ -1,0 +1,225 @@
+.FASE0024 [
+  .DATOSFICHEROSMISION [
+    .VOLUMENES MAPA0024.VOL
+    .SECTORES MAPA0024.SEC
+    .ESTATICODINAMICOS CHOQ0024.VOL
+    .TEXTOSMISSION MAPA0024.STR
+    .INTROSCRIPT BRIE0026.SCR
+  ]
+  .MAP [ .SCALE 0.176884422 .XY [ 9 29 ] .BITMAP LIBR0024.RLE ]
+  .WATER [ 
+    .BMP MAR01.BMP
+    .BMPSRC MAR0SRC.BMP
+    .BMPDST MAR0DST.BMP
+    .VELINC 0
+    .ANGINC 220
+    .SININC 1
+  ]
+  .INTENDENCIA 24
+  .INTENDENCIAINFO [ 
+    .EXITPOINTS [ [ 434 -65 0 ] [ 645 1146 0 ] ]
+    .OBJETIVOS [ 
+      [ .OBJETIVO BANPE2_INICIO ]
+      [ .OBJETIVO BAP2_CAMP2 ]
+      [ .OBJETIVO BANPE2_CAMP ]
+      [ .OBJETIVO BAP2_PARTE3_2 ]
+      [ .OBJETIVO BAP1_CAMP1 ]
+      [ .OBJETIVO BAP1_PARTE3 ]
+    ]
+    .PUNTOHUIDA [ 893 1043 ]
+  ]
+  .XY [ 400 400 ]
+  .ELEMENTOS [ 
+    [ 
+      .CLASS BICHOALIADO
+      .BANDO ALIADO
+      .TOKEN ESPIA
+      .XYZ [ 116 720 0 ]
+      .ANGULO 180
+      .VOLCOLISION [ CILINDRO [ .R 10 .H 40 ] ]
+      .LISTAS [ EJEC CHOC VISI SELE ]
+      .ACCIONES [ 
+        [ acMuerte [ .CARISMA 999 ] ]
+        [ auUsar [ .CARISMA 200 ] ]
+        [ auCoger [ .CARISMA 200 ] ]
+        [ auJeringar [ .CARISMA 200 .DOSIS 10000 ] ]
+        [ acSerEspia [ .CARISMA 1 .INSIGNIA SI ] ]
+        [ auDisfraz [ .CARISMA 200 ] ]
+        [ auUsarVehiculo [ .CARISMA 200 ] ]
+        [ auGoto [ .CARISMA 200 ] ]
+        [ acDetenido [ .CARISMA 100 ] ]
+        [ acDejarRastro [ .CARISMA 1 ] ]
+        [ auDisparar [ .CARISMA 200 .ARMAS PISTOLA ] ]
+        [ acPisar [ .CARISMA 1 ] ]
+        [ acUsaHab [ .CARISMA 300 ] ]
+        [ auBeHome [ .CARISMA 200 ] ]
+        [ auInsignia [ .CARISMA 200 .USOS 5 ] ]
+        [ auGarfio [ .CARISMA 200 ] ]
+        [ AuEscalar [ .CARISMA 200 ] ]
+      ]
+      .MASA 100
+      .SEHUNDE 1
+      .GRAPH [ 
+        .ANIM ESPIA
+        .RENDERVOL [ CILINDRO [ .R 10 .H 40 ] ]
+        .VOLCOLISION [ .RENDERVOL [ CILINDRO [ .R 10 .H 40 ] ] ]
+      ]
+      .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
+      .CONTENEDOR 1
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN UNIFORME
+      .MACRO UNIFORME
+      .XYZ [ 356 122 14 ]
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN BANPE2_INICIO
+      .MACRO BANPE2
+      .XYZ [ 317 808 0 ]
+      .Grafico ALEMAN2
+      .Angulo 45
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN BAP2_CAMP2
+      .MACRO BAP2
+      .AcPatrulla [ 
+        AcPatrulla
+        [ 
+          .PATRULLA [ 
+            [ 
+              .VEL 1
+              .TIPORUTA LOOP
+              .NOMBRE PATRULLA_1
+              .RUTA [ 
+                [ .XYZ [ 345 448 0 ] ]
+                [ .XYZ [ 364 471 0 ] ]
+                [ .XYZ [ 583 253 0 ] ]
+                [ .XYZ [ 473 101 0 ] ]
+                [ .XYZ [ 254 322 0 ] ]
+                [ .XYZ [ 331 426 0 ] .ENLAZAR 1 ]
+              ]
+            ]
+          ]
+        ]
+      ]
+      .XYZ [ 345 448 0 ]
+      .Angulo 0
+      .Grafico ALEMAN2
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN BANPE2_CAMP
+      .MACRO BANPE2
+      .XYZ [ 354 395 0 ]
+      .Angulo 225
+      .Grafico ALEMAN2
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN BAP2_PARTE3_2
+      .MACRO BAP2
+      .AcPatrulla [ 
+        AcPatrulla
+        [ 
+          .PATRULLA [ 
+            [ 
+              .VEL 2
+              .TIPORUTA PINGPONG
+              .NOMBRE PATRULLA_1
+              .RUTA [ 
+                [ .XYZ [ 670 143 0 ] ]
+                [ .XYZ [ 843 320 0 ] ]
+                [ .XYZ [ 607 574 0 ] ]
+              ]
+            ]
+          ]
+        ]
+      ]
+      .XYZ [ 670 143 0 ]
+      .Angulo 0
+      .Grafico ALEMAN2
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN BAP1_CAMP1
+      .MACRO BAP1
+      .AcPatrulla [ 
+        AcPatrulla
+        [ 
+          .PATRULLA [ 
+            [ 
+              .VEL 1
+              .TIPORUTA PINGPONG
+              .NOMBRE PATRULLA_1
+              .RUTA [ [ .XYZ [ 294 623 0 ] ] [ .XYZ [ 61 381 0 ] ] ]
+            ]
+          ]
+        ]
+      ]
+      .XYZ [ 294 623 0 ]
+      .Angulo 0
+      .Grafico ALEMAN2
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN BAP1_PARTE3
+      .MACRO BAP1
+      .AcPatrulla [ 
+        AcPatrulla
+        [ 
+          .PATRULLA [ 
+            [ 
+              .TIPORUTA PINGPONG
+              .NOMBRE PATRULLA_1
+              .RUTA [ [ .XYZ [ 627 152 0 ] ] [ .XYZ [ 753 281 0 ] ] ]
+              .VEL 1
+            ]
+          ]
+        ]
+      ]
+      .XYZ [ 627 152 0 ]
+      .Angulo 0
+      .Grafico ALEMAN2
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN CASA1
+      .MACRO CASA
+      .XYZ [ 251 586 0 ]
+      .AcCasaLogica [ AcCasaLogica [ .TOKENCASA CASA01 ] ]
+      .BOXSELECCIONREL [ -15 -60 35 50 ]
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN TESTIGO
+      .MACRO TESTIGO
+      .XYZ [ 292 654 0 ]
+    ]
+  ]
+  .INTERFACE [ 
+    .SUBINTERFACES [ 
+      [ 
+        SUBINTERFACEMULTIPLE
+        [ .TOKEN MULTIPLE .ELEMUSABLES [ ] ]
+      ]
+      [ 
+        SUBINTERFACEALIADO
+        [ 
+          .TOKEN ESPIA
+          .CARETO CARA0002.RLE
+          .ITEMS [ 
+            [ .TOKEN IT_JERINGUILLALETAL ]
+            [ .TOKEN IT_PISTOLA ]
+            [ .TOKEN IT_MANO ]
+            [ .TOKEN IT_INSIGNIA ]
+            [ .TOKEN IT_UNIFORME ]
+          ]
+        ]
+      ]
+    ]
+    .INFOCARAS [ [ CARA [ .TOKEN ESPIA ] ] ]
+  ]
+]

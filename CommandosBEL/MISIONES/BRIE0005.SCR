@@ -1,0 +1,79 @@
+*************** TELEFÉRICO (RADAR) ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTBLENDFADE #BR05_01.BMP $10
+0 STARTWAVEM #MBR02.WAV
+0 WAITFADE
+****************      RENDER     ********************
+0 VIDEO #0
+600 STARTWAVE #B05H.WAV 
+0 STARTBLENDFADE #BR05_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B05B.WAV
+0 STARTBLENDFADE #BR05_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR05_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************      PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #2
+0 SETPOS #[496 361]
+0 VIDEO #1
+0 STARTWAVE #B05T01.WAV %You'll approach the complex from the south,
+0 STARTZOOM #1 L
+0 WAITZOOM
+0 WAITWAVE
+****************      PASO 2     ********************
+0 STARTWAVE #B05T02.WAV %knock down the radar station, and escape in the autogiro near the antenna.
+0 STARTGOTO #[2094 236] $50
+0 WAITGOTO
+0 STARTGOTO #[1763 236]
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #B05T03.WAV %Access to the top section can only be gained by means of the cable car...
+50 SETPOS #[909 1270]
+0 STARTGOTO $50 #[1617 297]
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTWAVE #B05T04.WAV %...or by climbing the rocky wall to the East.
+20 SETPOS #[2094 1250]
+0 STARTGOTO $50 #[2094 236]
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 5     ********************
+0 STARTWAVE #B05T05.WAV %There's an internal telephone system in the bottom section of the complex. You can use it to attract the attention of the guards.
+\\nYOU CAN USE IT TO ATTRACT THE ATTENTION OF THE GUARDS.
+0 STARTGOTO #B TELEFONO2
+0 WAITGOTO
+0 STARTZOOM #1.3 $30
+0 WAITZOOM
+0 STARTGOTO #B TELEFONO1 $20
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 6     ********************
+0 STARTWAVE #B05T06.WAV %We suspect that some of the southern accesses to the station may be mined. Study the routes of enemy patrols and... mind your step.
+0 STARTZOOM #1
+0 STARTGOTO #[1282 898] $40
+0 WAITGOTO
+0 STARTGOTO #[1644 1355] $40
+0 WAITGOTO
+0 STARTGOTO #[856 1632] $40
+0 WAITGOTO
+0 STARTGOTO #[313 1206] $40
+0 WAITGOTO
+0 WAITZOOM
+0 WAITWAVE
+****************      PASO 7     ********************
+0 STARTWAVE #B05T07.WAV %I want that radar down, officer... and I want you all back alive. Good luck.
+0 SETPOS #[2094 236]
+0 STARTZOOM #0.6 M
+0 WAITZOOM
+0 WAITWAVE
+**************** FINAL *******************

@@ -1,0 +1,280 @@
+.FASE0023 [
+  .DATOSFICHEROSMISION [
+    .VOLUMENES MAPA0023.VOL
+    .SECTORES MAPA0023.SEC
+    .ESTATICODINAMICOS CHOQ0023.VOL
+    .TEXTOSMISSION MAPA0023.STR
+    .INTROSCRIPT BRIE0023.SCR
+  ]
+  .MAP [ .SCALE 0.1063829787234 .XY [ 8 33 ] .BITMAP LIBR0023.RLE ]
+  .TEXTOSMISSION MAPA0023.STR
+  .WATER [ 
+    .BMP MAR01.BMP
+    .BMPSRC MAR0SRC.BMP
+    .BMPDST MAR0DST.BMP
+    .VELINC 0
+    .ANGINC 220
+    .SININC 1
+  ]
+  .INTENDENCIA 23
+  .INTENDENCIAINFO [ 
+    .EXITPOINTS [ [ -45 504 0 ] [ -50 1518 0 ] [ 1690 1278 0 ] [ 1713 351 0 ] ]
+    .OBJETIVOS [ 
+      [ .OBJETIVO BANPE2_INICIO ]
+      [ .OBJETIVO BAP2_INICIO ]
+      [ .OBJETIVO BAP2_PARTE2 ]
+      [ .OBJETIVO BANPE2_PARTE2 ]
+      [ .OBJETIVO BAP2_PARTE3 ]
+      [ .OBJETIVO BANPE2_PARTE3 ]
+      [ .OBJETIVO BAP2_PARTE4 ]
+      [ .OBJETIVO BAP2_PARTE5 ]
+    ]
+    .PUNTOHUIDA [ 1606 1550 ]
+  ]
+  .XY [ 1528 103 ]
+  .ELEMENTOS [ 
+    [ 
+      .CLASS BICHOALIADO
+      .TOKEN LANCHERO
+      .BANDO ALIADO
+      .XYZ [ 1531 152 0 ]
+      .ANGULO 135
+      .VOLCOLISION [ CILINDRO [ .R 10 .H 40 ] ]
+      .LISTAS [ EJEC CHOC VISI SELE ]
+      .MASA 100
+      .SEHUNDE 1
+      .GRAPH [ 
+        .ANIM LANCHIST
+        .RENDERVOL [ CILINDRO [ .R 10 .H 40 ] ]
+      ]
+      .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
+      .ELEMENTOS [ 
+        [ 
+          .CLASS MACRO
+          .TOKEN BALSA
+          .MACRO ZODIAC
+          .XYZ [ 0 0 0 ]
+          .Bando ALIADO
+          .Angulo 0
+          .VolumenAgua BASE
+          .ColorBurbujas [ 0 127 127 ]
+        ]
+      ]
+      .ACCIONES [ 
+        [ auAcuchillar [ .CARISMA 200 ] ]
+        [ AuBucear [ .CARISMA 200 ] ]
+        [ acMuerte [ .CARISMA 999 ] ]
+        [ acUsaHab [ .CARISMA 300 .HABILIDAD BALSA ] ]
+        [ auEscalar [ .CARISMA 200 ] ]
+        [ auUsarVehiculo [ .CARISMA 200 .VEHICULOS BALSA ] ]
+        [ 
+          auDisparar
+          [ .CARISMA 200 .ARMAS [ PISTOLA ARPON ] ]
+        ]
+        [ 
+          auManejaBalsa
+          [ 
+            .CARISMA 200
+            .OTOK BALSA
+            .ITTOK IT_BALSA
+            .BICHOSOLTAR LANZABARCA
+          ]
+        ]
+        [ auBeHome [ .CARISMA 200 ] ]
+        [ auUsar [ .CARISMA 200 ] ]
+        [ auCoger [ .CARISMA 200 ] ]
+        [ auGoto [ .CARISMA 200 ] ]
+        [ acPisar [ .CARISMA 1 ] ]
+        [ acDejarRastro [ .CARISMA 1 ] ]
+        [ AcDetenido [ .CARISMA 100 ] ]
+      ]
+      .CONTENEDOR 1
+      .OCLU 0
+      .DETECTAEXPLOSION 0
+      .NOAGACHA 0
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN BANPE2_INICIO
+      .MACRO BANPE2
+      .XYZ [ 1549 353 0 ]
+      .Angulo 90
+      .Grafico ALEMAN2
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN BAP2_INICIO
+      .MACRO BAP2
+      .AcPatrulla [ 
+        AcPatrulla
+        [ 
+          .PATRULLA [ 
+            [ 
+              .VEL 1
+              .TIPORUTA PINGPONG
+              .NOMBRE PATRULLA_1
+              .RUTA [ 
+                [ .XYZ [ 1550 388 0 ] ]
+                [ .XYZ [ 1284 437 0 ] ]
+                [ .XYZ [ 1247 533 0 ] ]
+              ]
+            ]
+          ]
+        ]
+      ]
+      .XYZ [ 1550 388 0 ]
+      .Angulo 0
+      .Grafico ALEMAN2
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN BAP2_PARTE2
+      .MACRO BAP2
+      .AcPatrulla [ 
+        AcPatrulla
+        [ 
+          .PATRULLA [ 
+            [ 
+              .TIPORUTA PINGPONG
+              .NOMBRE PATRULLA_1
+              .RUTA [ 
+                [ .XYZ [ 809 846 0 ] ]
+                [ .XYZ [ 771 740 0 ] ]
+                [ .XYZ [ 757 566 0 ] ]
+              ]
+              .VEL 1
+            ]
+          ]
+        ]
+      ]
+      .XYZ [ 809 846 0 ]
+      .Angulo 0
+      .Grafico ALEMAN2
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN BANPE2_PARTE2
+      .MACRO BANPE2
+      .XYZ [ 921 276 0 ]
+      .Angulo 220
+      .Grafico ALEMAN2
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN BAP2_PARTE3
+      .MACRO BAP2
+      .AcPatrulla [ 
+        AcPatrulla
+        [ 
+          .PATRULLA [ 
+            [ 
+              .TIPORUTA PINGPONG
+              .NOMBRE PATRULLA_1
+              .RUTA [ ]
+              .VEL 1
+            ]
+          ]
+        ]
+      ]
+      .XYZ [ 1484 1306 0 ]
+      .Angulo 270
+      .Grafico ALEMAN2
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN BANPE2_PARTE3
+      .MACRO BANPE2
+      .XYZ [ 1218 1404 0 ]
+      .Angulo 360
+      .Grafico ALEMAN2
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN BAP2_PARTE4
+      .MACRO BAP2
+      .AcPatrulla [ 
+        AcPatrulla
+        [ 
+          .PATRULLA [ 
+            [ 
+              .VEL 1
+              .TIPORUTA PINGPONG
+              .NOMBRE PATRULLA_1
+              .RUTA [ 
+                [ .XYZ [ 375 118 0 ] ]
+                [ .XYZ [ 358 276 0 ] ]
+                [ .XYZ [ 96 536 0 ] ]
+              ]
+            ]
+          ]
+        ]
+      ]
+      .XYZ [ 375 118 0 ]
+      .Angulo 0
+      .Grafico ALEMAN2
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN BAP2_PARTE5
+      .MACRO BAP2
+      .AcPatrulla [ 
+        AcPatrulla
+        [ 
+          .PATRULLA [ 
+            [ 
+              .VEL 1
+              .TIPORUTA PINGPONG
+              .NOMBRE PATRULLA_1
+              .RUTA [ 
+                [ .XYZ [ 15 1502 0 ] ]
+                [ .XYZ [ 178 1499 0 ] ]
+                [ .XYZ [ 282 1593 0 ] ]
+                [ .XYZ [ 420 1593 0 ] ]
+              ]
+            ]
+          ]
+        ]
+      ]
+      .XYZ [ 15 1502 0 ]
+      .Angulo 0
+      .Grafico ALEMAN2
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN CASA1
+      .MACRO CASA
+      .XYZ [ 503 513 0 ]
+      .BOXSELECCIONREL [ -15 -60 40 50 ]
+    ]
+    [ 
+      .CLASS MACRO
+      .TOKEN TESTIGO
+      .MACRO TESTIGO
+      .XYZ [ 403 570 0 ]
+    ]
+  ]
+  .INTERFACE [ 
+    .SUBINTERFACES [ 
+      [ 
+        SUBINTERFACEMULTIPLE
+        [ .TOKEN MULTIPLE .ELEMUSABLES [ ] ]
+      ]
+      [ 
+        SUBINTERFACEALIADO
+        [ 
+          .TOKEN LANCHERO
+          .CARETO CARA0004.RLE
+          .ITEMS [ 
+            [ .TOKEN IT_CUCHILLO ]
+            [ .TOKEN IT_PISTOLA ]
+            [ .TOKEN IT_BALSA ]
+            [ .TOKEN IT_MANO ]
+            [ .TOKEN IT_TRAJEBUZO ]
+            [ .TOKEN IT_ARPON ]
+          ]
+        ]
+      ]
+    ]
+    .INFOCARAS [ [ CARA [ .TOKEN LANCHERO ] ] ]
+  ]
+]

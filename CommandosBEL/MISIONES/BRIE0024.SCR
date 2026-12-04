@@ -1,0 +1,32 @@
+*************** MISIÓN DE ENTRENAMIENTO: FRANCOTIRADOR ******************
+****************     PASO 1     ********************
+0 STARTWAVEM #MBR03.WAV
+0 VIDEO #0
+0 SETZOOM #1.9
+0 SETPOS #B FRANCOT
+0 VIDEO #1
+0 STARTWAVE #TU04B01.WAV %Very well. Now you must show me that you know how to use your Sniper. If you need more information, select the appropriate Theory session.
+0 WAITZOOM
+0 STARTZOOM #1 M
+0 WAITZOOM
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTWAVE #TU04B02.WAV %I want you to eliminate all the enemies in this field...
+0 STARTGOTO #B BAP2_INICIO $10
+0 WAITGOTO
+0 STARTGOTO #B BAP2_PARTE3_2 $10
+0 WAITGOTO
+0 STARTGOTO #B BANPE2_CAMP $10
+0 WAITGOTO
+0 STARTGOTO #B BAP1_CAMP1 $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTZOOM #1.7 R
+0 STARTWAVE #TU04B03.WAV %...and then go towards the end point. Remember to be thrifty with the ammo!
+0 STARTGOTO #[889 670] $20
+0 WAITGOTO
+0 STARTZOOM #0.8 L
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

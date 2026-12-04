@@ -1,0 +1,39 @@
+*************** MISIÓN DE ENTRENAMIENTO: CONDUCTOR ******************
+****************     PASO 1     ********************
+0 STARTWAVEM #MBR03.WAV
+0 VIDEO #0
+0 SETZOOM #2.5
+0 SETPOS #B CONDUC
+0 VIDEO #1
+0 STARTWAVE #TU02B01.WAV %Welcome to the Training area, officer. I am told that you are adept at handling the Driver. Now you can prove it to me. If you should need to go over the theory, select the Theory session for the Driver.
+0 WAITZOOM
+0 STARTZOOM #1 M
+0 WAITZOOM
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTZOOM #1.5 R
+0 STARTWAVE #TU02B02.WAV %OK! The idea is to eliminate all the enemies...
+0 STARTGOTO #B BAP2_MURO $10
+0 WAITGOTO
+0 STARTGOTO #B BANPE1_MIRA_PUERTA $10
+0 WAITGOTO
+0 STARTGOTO #B BANPE2_MIRA_MIRA_PUERTA $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #TU02B03.WAV %...take the vehicle...
+0 STARTGOTO #B TANQUE $10
+0 WAITGOTO
+0 STARTZOOM #2 R
+0 WAITZOOM
+0 STARTZOOM #1.5 R
+0 WAITZOOM
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTWAVE #TU02B04.WAV %...and leave the vehicle at the end point. Move out!!
+0 STARTGOTO #[1775 687] $20
+0 WAITGOTO
+0 STARTZOOM #0.5 N
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

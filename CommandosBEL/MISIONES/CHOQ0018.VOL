@@ -1,0 +1,97 @@
+{
+;*****************************************************************************
+;* MAPA DE VOLUMENES ESTATICOS
+;*****************************************************************************
+
+MAPDIMXY 3200,2800
+MAPTABPOLYS
+{
+	POLY "NONAME",258,409,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE         207,  78,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",172,328,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE         121,  26,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",76,502,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE          25, 138,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",1009,875,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE         958, 378,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",1592,1008,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        1541, 463,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",2305,569,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        2254, 181,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",1774,2162,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        1723,1205,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",1317,510,180,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        1266,   6,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",3041,880,180,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        2990, 244,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",3116,1264,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        3065, 628,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",2891,1383,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        2840, 704,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",2728,1359,180,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        2677, 552,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",2907,760,180,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        2856, 167,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",2970,628,180,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        2919,  82,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",1933,1243,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        1882, 614,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",2073,1411,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        2022, 722,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",1998,1110,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        1947, 529,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",1777,1575,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        1726, 828,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",1231,1961,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        1180,1076,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",1146,1090,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        1095, 516,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",1373,948,180,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        1322, 288,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",570,1163,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE         519, 563,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",450,1056,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE         399, 494,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",141,1501,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE          90, 780,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",1217,2640,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        1166,1512,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",1445,3113,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        1394,1816,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",1314,2546,0,210,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        1263,1452,  99, 219,   0,   0, 0,"PINO0000.RLE","   "
+	POLY "NONAME",1323,1804,0,180,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        1320,1022,   9, 140,   0,   0, 0,"MAST0000.RLE","   "
+	POLY "NONAME",198,1804,0,180,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE         195,1022,   9, 140,   0,   0, 0,"MAST0000.RLE","   "
+}
+}

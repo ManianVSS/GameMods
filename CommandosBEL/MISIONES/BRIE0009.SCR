@@ -1,0 +1,69 @@
+*************** VARIOS OBJETIVOS ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTBLENDFADE #BR09_01.BMP $10
+0 STARTWAVEM #MBR03.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+1000 STARTWAVE #B09H.WAV 
+0 STARTBLENDFADE #BR09_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B09B.WAV
+0 STARTBLENDFADE #BR09_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR09_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************     PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #1.7
+0 SETPOS #[1339 1489]
+0 VIDEO #1
+0 STARTWAVE #B09T01.WAV %By dawn, you should be stationed near the camp.
+20 STARTGOTO #B COMANDO $12
+0 WAITGOTO
+0 STARTZOOM #2 N
+0 WAITZOOM
+0 STARTZOOM #1 N
+0 WAITZOOM
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTWAVE #B09T02.WAV %Beware of these Panzers. They are engaged and ready to act against you.
+0 STARTGOTO #B TANQUE1 $30
+0 WAITGOTO
+0 STARTGOTO #B TANQUE2 $10
+0 WAITGOTO
+0 STARTGOTO #B TANQUE3 $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #B09T03.WAV %You will destroy the detection equipment,
+0 STARTGOTO #B RADAR $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTWAVE #B09T04.WAV %the weapons store,
+0 STARTGOTO #[1413 803] $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 5     ********************
+0 STARTWAVE #B09T05.WAV %the command post,
+0 STARTGOTO #[1120 583] $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 6     ********************
+0 STARTWAVE #B09T06.WAV %and the bunker.
+0 STARTGOTO #[417 673] $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 7     ********************
+0 STARTWAVE #B09T07.WAV %Then a vehicle will pick you up from the south. Simple, isn't it?... Good luck!
+0 STARTZOOM #0.65 M
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

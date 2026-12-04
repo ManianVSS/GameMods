@@ -1,0 +1,53 @@
+*************** VOLAR DEPOSITO ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTBLENDFADE #BR02_01.BMP $10
+0 STARTWAVEM #MBR02.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+1800 STARTWAVE #B02H.WAV
+0 STARTBLENDFADE #BR02_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B02B.WAV
+0 STARTBLENDFADE #BR02_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR02_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************        PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #2
+0 SETPOS #B COMANDO
+0 VIDEO #1
+0 STARTWAVE #B02T01.WAV %Well, oficer. Your men will start from the south.
+0 STARTZOOM #1 N
+0 WAITZOOM
+0 WAITWAVE
+****************        PASO 2     ********************
+0 STARTWAVE #B02T02.WAV %The fuel depots are located in the northern section of the camp.
+0 STARTGOTO #B DEPOSITO
+0 WAITGOTO
+0 WAITWAVE
+****************        PASO 3     ********************
+0 STARTWAVE #B02T03.WAV %Beware of these barracks. The flag indicates that there are enemy troops inside. Buildings with flags,...
+0 STARTGOTO #B CARCEL_INT
+0 WAITGOTO
+0 WAITWAVE
+****************        PASO 4     ********************
+0 STARTWAVE #B02T04.WAV %... such as this other one, may also be used as prisons. If any of your men are captured, the chances are they will be taken there.
+0 STARTGOTO #B CARCEL_EXT $150
+0 WAITWAVE
+****************        PASO 5     ********************
+0 STARTWAVE #B02T05.WAV %Ah, officer... Once you have blown up those depots, you had better get away as quickly as possible. Don't overlook this. I suggest you capture a truck and use the Southwest road. That's all.
+0 WAITGOTO
+0 STARTGOTO #[1232 777] $100
+0 WAITGOTO
+0 STARTZOOM #0.55 M
+0 WAITZOOM
+0 WAITWAVE
+**************** FINAL *******************

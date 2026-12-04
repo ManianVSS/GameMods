@@ -1,0 +1,55 @@
+*************** GENERAL  ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTBLENDFADE #BR15_01.BMP $10
+0 STARTWAVEM #MBR03.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+1200 STARTWAVE #B15H.WAV 
+0 STARTBLENDFADE #BR15_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B15B.WAV
+0 STARTBLENDFADE #BR15_MA.BMP $50
+0 WAITFADE
+0 STARTBLENDFADE #BR15_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************     PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #2.7
+0 SETPOS #[574 1913]
+0 VIDEO #1
+0 STARTWAVE #B15T01.WAV %You'll start from the southern edge of the village.
+20 STARTGOTO #B CONDUC $12
+0 WAITGOTO
+0 STARTZOOM #1 R
+0 WAITZOOM
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTWAVE #B15T02.WAV %The best moment to act is during Schleper's morning walk.
+0 STARTGOTO #[1342 888] $8
+0 WAITGOTO
+0 STARTGOTO #[1434 713] $8
+0 WAITGOTO
+0 STARTGOTO #[1080 626] $8
+0 WAITGOTO
+0 STARTGOTO #[953 921] $8
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #B15T03.WAV %Do away with him, and then escape northwards to the cemetery. A truck will be waiting for you there.
+25 STARTGOTO #B CAMION_HUIDA $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTGOTO #[417 811] $20
+0 STARTWAVE #B15T04.WAV %I must warn you that all the village is meticulously defended. At the slightest sign of alarm in any point of the village, Schleper will be evacuated... and you will have failed. Therefore, act with the maximum discretion. You are dismissed.
+0 STARTZOOM #0.3 M
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

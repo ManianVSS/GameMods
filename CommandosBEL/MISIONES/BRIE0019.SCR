@@ -1,0 +1,71 @@
+*************** RAMPA V2 ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTBLENDFADE #BR19_01.BMP $10
+0 STARTWAVEM #MBR02.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+1200 STARTWAVE #B19H.WAV 
+0 STARTBLENDFADE #BR19_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B19B.WAV
+0 STARTBLENDFADE #BR19_MA.BMP $200
+0 WAITFADE
+0 STARTBLENDFADE #BR19_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************     PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #2.5
+0 SETPOS #B COMANDO
+0 VIDEO #1
+0 STARTWAVE #B19T01.WAV %Well, officer. You'll start from this point,
+0 STARTZOOM #1 N
+0 WAITZOOM
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTWAVE #B19T02.WAV %and destroy these launching pads.
+0 STARTGOTO #[2870 504] $15
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #B19T03.WAV %Be careful if you cross the river. The waters here are so fast that you won't be able to row upstream.
+100 SETPOS #[2630 211]
+0 STARTGOTO #[299 1275]
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTWAVE #B19T04.WAV %The light truck, 
+0 SETPOS #[592 567] $10
+0 STARTGOTO #[1925 890] $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 5     ********************
+0 STARTWAVE #B19T05.WAV %and the conveyor belt, can be good means to get inside the base.
+0 STARTGOTO #[2125 1033] $10
+0 WAITGOTO
+0 STARTZOOM #1.55
+0 WAITZOOM
+0 STARTZOOM #1
+0 WAITZOOM
+0 WAITWAVE
+****************      PASO 6     ********************
+0 STARTWAVE #B19T06.WAV %Once you've completed your objectives, get away to the extraction point.
+0 STARTZOOM #1 R
+0 STARTGOTO #[1556 802] $40
+0 WAITGOTO
+0 STARTGOTO #[2630 211]
+0 WAITGOTO
+0 WAITGOTO
+0 WAITZOOM
+0 WAITWAVE
+****************      PASO 7     ********************
+0 STARTWAVE #B19T07.WAV %Good luck, officer. Thank you.
+0 STARTZOOM #0.5 M
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

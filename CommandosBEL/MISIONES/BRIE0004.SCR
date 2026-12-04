@@ -1,0 +1,90 @@
+*************** PRESA ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTBLENDFADE #BR04_01.BMP $10
+0 STARTWAVEM #MBR01.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+600 STARTWAVE #B04H.WAV 
+0 STARTBLENDFADE #BR04_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B04B.WAV
+0 STARTBLENDFADE #BR04_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR04_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************        PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #2
+0 SETPOS #B ARTIFIC
+0 VIDEO #1
+0 STARTWAVE #B04T01.WAV %Officer, you are going to approach the area from the north...
+0 STARTZOOM #1 L
+0 WAITZOOM
+0 WAITWAVE
+****************        PASO 2     ********************
+0 STARTWAVE #B04T02.WAV %...and demolish the dam with explosives placed in the base.
+0 STARTGOTO #[826 457]
+0 WAITGOTO
+0 WAITWAVE
+****************        PASO 3     ********************
+0 STARTWAVE #B04T03.WAV %You'll have to steal some powerful charges from inside the transformer station. Remember only your sapper can handle them. 
+0 STARTGOTO #B BOMBA1
+0 WAITGOTO
+0 STARTZOOM #1.5 $30
+0 WAITZOOM
+0 STARTGOTO #B BOMBA2 $40
+0 WAITGOTO
+0 STARTZOOM #1
+0 WAITZOOM
+0 WAITWAVE
+****************        PASO 4     ********************
+0 STARTWAVE #B04T04.WAV %The perimeter of the station is electrified, but the fence circuit can be turned off with this control switch.
+0 STARTGOTO #[302 1152]
+0 WAITGOTO
+0 STARTGOTO #[607 937]
+0 WAITGOTO
+0 STARTGOTO #[1029 1204] $20
+0 WAITGOTO
+0 STARTZOOM #1.5 L
+0 STARTGOTO #[889 1304] $30
+0 WAITGOTO
+0 WAITZOOM
+0 WAITWAVE
+****************        PASO 5     ********************
+0 STARTWAVE #B04T05.WAV %The spy in your unit is able to impersonate any German commander. Just get him a German uniform and enemy soldiers will do nothing but salute him all the way.
+0 SETZOOM #3
+0 SETPOS #B ESPIA
+0 STARTZOOM #1 L
+0 WAITZOOM
+0 STARTGOTO #B ALEMAN_F $20
+0 WAITGOTO
+0 STARTGOTO #B ALEMAN_B $20
+0 WAITGOTO
+0 STARTGOTO #B ALEMAN_W $20
+0 WAITGOTO
+0 STARTGOTO #B ALEMAN_G $20
+0 WAITGOTO
+0 STARTGOTO #B ALEMAN_C $20
+0 WAITGOTO
+0 WAITWAVE
+****************        PASO 6     ********************
+0 STARTWAVE #B04T06.WAV %After your task is complete, a truck will come to pick you up north from your position.
+0 STARTGOTO #[2945,187] $12
+0 WAITGOTO
+0 STARTGOTO #[1476,187] $12
+0 WAITGOTO
+0 WAITWAVE
+****************        PASO 7     ********************
+0 STARTWAVE #B04T07.WAV %This is not an easy mission, officer. Only the perfect co-ordination of your men will ensure success. Be sure everyone knows his place. Thank you. That is all.
+0 STARTGOTO #[826 457]
+0 STARTZOOM #0.3 M
+0 WAITZOOM
+0 WAITWAVE
+**************** FINAL *******************

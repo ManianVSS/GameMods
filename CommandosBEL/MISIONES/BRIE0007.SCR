@@ -1,0 +1,60 @@
+*************** SUBMARINOS  ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTBLENDFADE #BR07_01.BMP $10
+0 STARTWAVEM #MBR01.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+600 STARTWAVE #B07H.WAV 
+0 STARTBLENDFADE #BR07_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B07B.WAV
+0 STARTBLENDFADE #BR07_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR07_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************      PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #1.2
+0 SETPOS #[2596 387]
+0 VIDEO #1
+0 STARTWAVE #B07T01.WAV %Your team has been divided into two groups.
+20 STARTGOTO #B COMANDO $12
+0 WAITGOTO
+0 STARTGOTO #B ARTIFIC $12
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 2     ********************
+0 STARTWAVE #B07T02.WAV %Take the necessary explosive charges,
+0 STARTGOTO #[200 142]
+0 WAITGOTO
+0 STARTZOOM #1 N
+0 WAITZOOM
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #B07T03.WAV %find your way to the U-boats,
+0 STARTGOTO #[756 2023] $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTWAVE #B07T04.WAV %destroy them,
+0 STARTGOTO #[270 2111] $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 5     ********************
+0 STARTWAVE #B07T05.WAV %and escape southwards to the point marked by the buoy, using a light boat.
+0 STARTGOTO #[386 2524] $20
+0 WAITGOTO
+0 STARTZOOM #0.5 M
+0 WAITWAVE
+****************      PASO 6     ********************
+0 STARTWAVE #B07T06.WAV %Dismissed, officer... take care.
+0 WAITZOOM
+0 WAITWAVE
+**************** FINAL *******************

@@ -1,0 +1,30 @@
+*************** MISIÓN DE ENTRENAMIENTO: MARINE ******************
+****************     PASO 1     ********************
+0 STARTWAVEM #MBR03.WAV
+0 VIDEO #0
+0 SETZOOM #2.3
+0 SETPOS #B LANCHERO
+0 VIDEO #1
+0 STARTWAVE #TU03B01.WAV %OK, here you will have the opportunity to show what you have learnt about the Marine. If you need more details, select the appropriate Theory session.
+0 WAITZOOM
+0 STARTZOOM #1 M
+0 WAITZOOM
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTWAVE #TU03B02.WAV %I want you to eliminate all the enemy soldiers...
+0 STARTZOOM #1.5 #R
+0 STARTGOTO #B BAP2_INICIO $10
+0 WAITGOTO
+0 STARTGOTO #B BAP2_PARTE2 $10
+0 WAITGOTO
+0 STARTGOTO #B BANPE2_PARTE3 $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #TU03B03.WAV %...and go the end point. OK? Go ahead! 
+0 STARTGOTO #[1442 942] $20
+0 WAITGOTO
+0 STARTZOOM #0.75 N
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

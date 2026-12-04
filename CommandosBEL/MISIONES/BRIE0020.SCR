@@ -1,0 +1,58 @@
+*************** FORTALEZA ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTBLENDFADE #BR20_01.BMP $10
+0 STARTWAVEM #MBR01.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+1200 STARTWAVE #B20H.WAV 
+800 STARTBLENDFADE #BR20_02.BMP $100
+0 WAITFADE
+350 STARTBLENDFADE #BR20_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR20_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B20B.WAV
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************     PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #2.5
+0 SETPOS #B LANCHERO
+0 VIDEO #1
+0 STARTWAVE #B20T01.WAV %Officer... This is your most important mission ever. Unfortunately, I can't give you any details. I'm afraid you'll be on your own out there.
+0 STARTZOOM #1 M
+0 WAITZOOM
+0 VIDEO #0
+0 SETZOOM #2
+0 SETPOS #B COMANDO
+0 VIDEO #1
+0 STARTZOOM #1 M
+0 WAITZOOM
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTWAVE #B20T02.WAV %The only thing I can say is... gain access to the fortress,
+0 STARTGOTO #[1262 1746]
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #B20T03B.WAV %and raze it to the ground.
+0 STARTGOTO #[505 505] $20
+0 WAITGOTO
+0 STARTGOTO #[1501 941]
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTWAVE #B20T04.WAV %If you succeed, this could mean the end of the war. If you fail... May God protect us. Our eyes are set on you and your men. Goodbye and good luck.
+0 STARTGOTO #[2113 659] $70
+0 WAITGOTO
+0 STARTGOTO #[2576 1238] $50
+0 WAITGOTO
+0 STARTZOOM #0.3 M
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

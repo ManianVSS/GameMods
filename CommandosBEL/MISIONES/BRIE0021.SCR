@@ -1,0 +1,44 @@
+*************** MISIÓN DE ENTRENAMIENTO: BOINA VERDE ******************
+****************     PASO 1     ********************
+0 STARTWAVEM #MBR03.WAV
+0 VIDEO #0
+0 SETZOOM #2.5
+0 SETPOS #B COMANDO
+0 VIDEO #1
+0 STARTWAVE #TU01B01.WAV %Welcome to the training camp, officer.  Now we shall see if you know how to use your Green Beret. If you feel that you are not yet prepared, I suggest that you select the appropriate Theory session.
+0 WAITZOOM
+0 STARTZOOM #1 M
+0 WAITZOOM
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTWAVE #TU01B02.WAV %OK. The  mission is, simply, to eliminate all the enemies...
+0 STARTGOTO #B BAP2_INICIO $10
+0 WAITGOTO
+0 STARTGOTO #B BAP2_MURO $10
+0 WAITGOTO
+0 STARTGOTO #B BANPE1_MIRA_CASA $10
+0 WAITGOTO
+0 STARTGOTO #B PATRULLA_0001 $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #TU01B03.WAV %...and destroy all the buildings using the explosive barrels.
+0 STARTZOOM #1.5 R
+0 STARTGOTO #B CASA2 $10
+0 WAITGOTO
+0 STARTGOTO #B CASA1 $10
+0 WAITGOTO
+0 STARTZOOM #2 R
+0 STARTGOTO #B BARRIL2 $10
+0 WAITGOTO
+0 STARTGOTO #B BARRIL1 $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTWAVE #TU01B04.WAV %Then, head for the end point. Go ahead!
+0 STARTGOTO #[200 69] $20
+0 WAITGOTO
+0 STARTZOOM #0.5 N
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

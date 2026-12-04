@@ -1,0 +1,72 @@
+*************** BISMARK ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTVIDEO #H_NORM.AVI
+0 WAITVIDEO
+0 BREAK
+0 STARTFADEOUT
+0 WAITFADE
+0 STARTBLENDFADE #BR13_01.BMP $10
+0 STARTWAVEM #MBR02.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+600 STARTWAVE #B13H.WAV 
+0 STARTBLENDFADE #BR13_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B13B.WAV
+0 STARTBLENDFADE #BR13_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR13_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************        PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #2
+0 SETPOS #B COMANDO
+0 VIDEO #1
+0 STARTWAVE #B13T01.WAV %You'll be taken to the southern dock of the port.
+0 STARTZOOM #1 L
+0 WAITZOOM
+0 WAITWAVE
+****************        PASO 2     ********************
+0 STARTWAVE #B13T02.WAV %We know that nearby there is a powerfully armed minisubmarine.
+0 STARTGOTO #B SUBMARINO
+0 WAITGOTO
+0 STARTZOOM #1.8
+0 WAITZOOM
+0 STARTZOOM #1
+0 WAITZOOM
+0 WAITWAVE
+****************        PASO 3     ********************
+0 STARTWAVE #B13T03.WAV %You must bring it close to the battleship,
+0 STARTGOTO #[509 376]
+0 WAITGOTO
+0 WAITWAVE
+****************        PASO 4     ********************
+30 STARTWAVE #B13T04.WAV %and launch one torpedo against the forward section of the hull.
+0 STARTZOOM #1.5 N
+0 WAITZOOM
+0 STARTZOOM #1 N
+0 WAITZOOM
+0 WAITWAVE
+****************        PASO 5     ********************
+0 STARTWAVE #B13T05.WAV %Then, you must use a light boat to get southwards to the buoy. Officer, this is a chance to make history. I wish you the best of luck. Thank you.
+0 STARTGOTO #[543 716]
+0 WAITGOTO
+0 STARTGOTO #[868 1250]
+0 WAITGOTO
+0 STARTGOTO #[492 1557]
+0 WAITGOTO
+0 STARTGOTO #[680 2133] 
+0 WAITGOTO
+0 STARTGOTO #[680 2285] #10
+0 WAITGOTO
+0 STARTZOOM #0.35 M
+0 WAITZOOM
+0 WAITWAVE
+**************** FINAL *******************

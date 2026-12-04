@@ -1,0 +1,1076 @@
+{
+;*****************************************************************************
+;* MAPA DE VOLUMENES ESTATICOS
+;*****************************************************************************
+
+MAPDIMXY 1040,950
+MAPTABPOLYS
+{
+	POLY "ARBOL15",100,774,0,163,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		38				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE          60, 352,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE          65, 354,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL14",200,1025,0,163,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		38				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         160, 513,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE         165, 515,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL10",721,1151,0,163,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		38				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         681, 594,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE         686, 596,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL11",663,1246,0,163,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		38				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         623, 655,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE         628, 657,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL06",983,415,0,163,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		38				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         943, 121,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE         948, 123,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL03",134,448,0,163,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		38				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE          94, 142,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE          99, 144,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL01",98,150,0,163,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		38				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE          58,  -2,  78, 109,   0,  47, 0,"ARBO0001.RLE","   "
+	TILE          63, -47,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL05",408,317,0,163,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		38				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         368,  58,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE         373,  60,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL15S",100,776,0,0,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		52				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE          57, 477,  85,  51,   0,   0, 0,"PISO0000.RLE","   "
+	POLY "ARBOL14S",200,1026,0,0,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		52				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         157, 638,  85,  51,   0,   0, 0,"PISO0000.RLE","   "
+	POLY "ARBOL10S",721,1152,0,0,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		52				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         678, 719,  85,  51,   0,   0, 0,"PISO0000.RLE","   "
+	POLY "ARBOL11S",663,1247,0,0,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		52				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         620, 780,  85,  51,   0,   0, 0,"PISO0000.RLE","   "
+	POLY "ARBOL06S",983,416,0,0,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		52				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         940, 246,  85,  51,   0,   0, 0,"PISO0000.RLE","   "
+	POLY "ARBOL03S",134,449,0,0,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		52				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE          91, 267,  85,  51,   0,   0, 0,"PISO0000.RLE","   "
+	POLY "ARBOL01S",98,152,0,0,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		52				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE          55,  76,  85,  51,   0,   0, 0,"PISO0000.RLE","   "
+	POLY "ARBOL05S",408,318,0,0,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		52				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         365, 183,  85,  51,   0,   0, 0,"PISO0000.RLE","   "
+	POLY "NONAME",563,640,0,72,4,6			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-117,-192				;Coord. X, Coord. Y
+	POINT		140,171				;Coord. X, Coord. Y
+	POINT		118,190				;Coord. X, Coord. Y
+	POINT		-140,-176				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         423, 235,  70, 128,   0,   0, 0,"PARD0001.RLE","   "
+	TILE         493, 261,  61, 128,  42,   0, 0,"PARD0001.RLE","   "
+	TILE         519, 324,  70, 128,   0,   0, 0,"PARD0001.RLE","   "
+	TILE         589, 351,  32, 128,  40,   0, 0,"PARD0001.RLE","   "
+	TILE         608, 388,  41, 128,  18,   0, 0,"PARD0001.RLE","   "
+	TILE         649, 405,  55, 128,  40,   0, 0,"PARD0001.RLE","   "
+	POLY "ARBOL07",827,784,0,126,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		50				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         774, 383, 112, 131,   0,   0, 0,"ARB20000.RLE","   "
+	TILE         785, 406,  85, 106,   0,   0, 0,"-RUINA08.RLE","   "
+	POLY "ARBOL12",541,896,0,126,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		50				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         488, 455, 112, 131,   0,   0, 0,"ARB20000.RLE","   "
+	TILE         499, 479,  85, 106,   0,   0, 0,"-RUINA08.RLE","   "
+	POLY "ARBOL08",989,994,0,126,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		50				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         936, 518, 112, 131,   0,   0, 0,"ARB20000.RLE","   "
+	TILE         947, 540,  85, 106,   0,   0, 0,"-RUINA08.RLE","   "
+	POLY "ARBOL09",812,1202,0,126,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		50				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         759, 652, 112, 131,   0,   0, 0,"ARB20000.RLE","   "
+	TILE         770, 675,  85, 106,   0,   0, 0,"-RUINA08.RLE","   "
+	POLY "ARBOL02",40,255,0,126,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		50				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         -13,  43, 112, 131,   0,   0, 0,"ARB20000.RLE","   "
+	TILE          -2,  65,  85, 106,   0,   0, 0,"-RUINA08.RLE","   "
+	POLY "ARBOL07S",827,787,0,0,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		64				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         774, 476,  86,  62,   0,   0, 0,"SARB0000.RLE","   "
+	POLY "ARBOL12S",541,899,0,0,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		64				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         488, 548,  86,  62,   0,   0, 0,"SARB0000.RLE","   "
+	POLY "ARBOL08S",989,997,0,0,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		64				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         936, 611,  86,  62,   0,   0, 0,"SARB0000.RLE","   "
+	POLY "ARBOL09S",812,1205,0,0,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		64				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         759, 745,  86,  62,   0,   0, 0,"SARB0000.RLE","   "
+	POLY "ARBOL02S",40,258,0,0,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		64				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         -13, 136,  86,  62,   0,   0, 0,"SARB0000.RLE","   "
+	POLY "FACHADA1",595,329,0,84,4,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		22,-65				;Coord. X, Coord. Y
+	POINT		65,-21				;Coord. X, Coord. Y
+	POINT		-22,66				;Coord. X, Coord. Y
+	POINT		-64,23				;Coord. X, Coord. Y
+	EXTRAINFO		16,22,16,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         532, 129, 130, 125,   0,   0, 0,"TABL0000.RLE","X  "
+	TILE         532, 144, 130, 111,   0,   0, 0,"-RBROT00.RLE","X  "
+	POLY "FACHADA2",861,325,0,86,4,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-24,-65				;Coord. X, Coord. Y
+	POINT		65,21				;Coord. X, Coord. Y
+	POINT		23,65				;Coord. X, Coord. Y
+	POINT		-65,-21				;Coord. X, Coord. Y
+	EXTRAINFO		16,22,16,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         796, 124, 131, 127,   0,   0, 0,"TABL0001.RLE","   "
+	TILE         796, 153, 131,  98,   0,   0, 0,"-RBROT01.RLE","   "
+	POLY "ARBOL13",345,1443,0,125,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		46				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         292, 808, 100, 124,   0,   0, 0,"ARB20001.RLE","   "
+	TILE         308, 826,  85, 106,   0,   0, 0,"-RUINA08.RLE","   "
+	POLY "ARBOL04",271,144,0,125,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		46				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         218,  -1, 100,  98,   0,  26, 0,"ARB20001.RLE","   "
+	TILE         233,  -9,  85, 106,   0,   0, 0,"-RUINA08.RLE","   "
+	POLY "ARBOL13S",345,1443,0,0,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		59				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         294, 904,  87,  58,   0,   0, 0,"SARB0001.RLE","   "
+	POLY "ARBOL04S",271,144,0,0,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		59				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         220,  69,  87,  58,   0,   0, 0,"SARB0001.RLE","   "
+	POLY "NONAME",452,1347,0,114,4,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		0,-9				;Coord. X, Coord. Y
+	POINT		9,-4				;Coord. X, Coord. Y
+	POINT		1,12				;Coord. X, Coord. Y
+	POINT		-8,7				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         425, 773,  50,  99,   0,  40, 0,"POST0001.RLE","X  "
+	POLY "NONAME",449,1344,117,56,4,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-22,-12				;Coord. X, Coord. Y
+	POINT		26,12				;Coord. X, Coord. Y
+	POINT		24,17				;Coord. X, Coord. Y
+	POINT		-24,-6				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         425, 733,  50,  40,   0,   0, 0,"POST0001.RLE","X  "
+	POLY "NONAME",784,980,0,120,4,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-6,-9				;Coord. X, Coord. Y
+	POINT		3,-10				;Coord. X, Coord. Y
+	POINT		6,7				;Coord. X, Coord. Y
+	POINT		-3,9				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         759, 534,  54, 103,   0,  37, 0,"POST0002.RLE","   "
+	POLY "NONAME",783,975,121,53,4,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-25,4				;Coord. X, Coord. Y
+	POINT		26,-2				;Coord. X, Coord. Y
+	POINT		27,1				;Coord. X, Coord. Y
+	POINT		-24,9				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         759, 497,  54,  37,   0,   0, 0,"POST0002.RLE","   "
+	POLY "NONAME",678,226,0,115,4,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-3,-9				;Coord. X, Coord. Y
+	POINT		9,3				;Coord. X, Coord. Y
+	POINT		2,10				;Coord. X, Coord. Y
+	POINT		-9,-2				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         661,  56,  44,  97,   0,  43, 0,"POST0000.RLE","   "
+	POLY "NONAME",681,223,117,59,4,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		17,-21				;Coord. X, Coord. Y
+	POINT		22,-17				;Coord. X, Coord. Y
+	POINT		-17,21				;Coord. X, Coord. Y
+	POINT		-21,16				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         661,  13,  44,  43,   0,   0, 0,"POST0000.RLE","   "
+	POLY "NONAME",409,417,0,46,6,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-37,-17				;Coord. X, Coord. Y
+	POINT		9,-45				;Coord. X, Coord. Y
+	POINT		36,29				;Coord. X, Coord. Y
+	POINT		12,45				;Coord. X, Coord. Y
+	POINT		-1,45				;Coord. X, Coord. Y
+	POINT		-37,-2				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         372, 220, 106,  79,   0,   0, 0,"DEFN0002.RLE","X  "
+	POLY "NONAME",362,356,0,33,6,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		9,42				;Coord. X, Coord. Y
+	POINT		-6,40				;Coord. X, Coord. Y
+	POINT		-44,18				;Coord. X, Coord. Y
+	POINT		-51,7				;Coord. X, Coord. Y
+	POINT		-27,-42				;Coord. X, Coord. Y
+	POINT		55,13				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         313, 185, 103,  74,   3,   0, 0,"DEFN0001.RLE","X  "
+	POLY "NONAME",234,317,0,28,6,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		75,48				;Coord. X, Coord. Y
+	POINT		4,48				;Coord. X, Coord. Y
+	POINT		-75,10				;Coord. X, Coord. Y
+	POINT		-82,-7				;Coord. X, Coord. Y
+	POINT		-56,-49				;Coord. X, Coord. Y
+	POINT		82,-14				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         151, 154,  92,  74,   0,   0, 0,"DEFN0001.RLE","X  "
+	TILE         238, 180,  76,  58,   0,   0, 0,"DEFN0000.RLE","X  "
+	POLY "NONAME",116,290,0,29,4,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		33,30				;Coord. X, Coord. Y
+	POINT		-35,30				;Coord. X, Coord. Y
+	POINT		-37,-28				;Coord. X, Coord. Y
+	POINT		36,-30				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE          79, 149,  76,  58,   0,   0, 0,"DEFN0000.RLE","X  "
+	POLY "NONAME",37,310,0,29,5,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		42,10				;Coord. X, Coord. Y
+	POINT		-1,41				;Coord. X, Coord. Y
+	POINT		-40,42				;Coord. X, Coord. Y
+	POINT		-40,-8				;Coord. X, Coord. Y
+	POINT		20,-42				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE          -2, 154,  85,  74,  21,   0, 0,"DEFN0001.RLE","   "
+	POLY "NONAME",762,854,0,31,7,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		68,-23				;Coord. X, Coord. Y
+	POINT		80,43				;Coord. X, Coord. Y
+	POINT		68,48				;Coord. X, Coord. Y
+	POINT		8,48				;Coord. X, Coord. Y
+	POINT		-72,10				;Coord. X, Coord. Y
+	POINT		-80,0				;Coord. X, Coord. Y
+	POINT		-54,-48				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         769, 523,  76,  58,   0,   0, 0,"DEFN0000.RLE","X  "
+	TILE         682, 497, 106,  74,   0,   0, 0,"DEFN0001.RLE","X  "
+	POLY "NONAME",873,833,0,32,6,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-7,-59				;Coord. X, Coord. Y
+	POINT		38,-35				;Coord. X, Coord. Y
+	POINT		38,-15				;Coord. X, Coord. Y
+	POINT		16,21				;Coord. X, Coord. Y
+	POINT		-29,63				;Coord. X, Coord. Y
+	POINT		-41,-3				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         831, 480,  83,  79,  23,   0, 0,"DEFN0002.RLE","   "
+	POLY "NONAME",136,609,0,158,6,5			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-140,-73				;Coord. X, Coord. Y
+	POINT		74,-84				;Coord. X, Coord. Y
+	POINT		140,11				;Coord. X, Coord. Y
+	POINT		35,84				;Coord. X, Coord. Y
+	POINT		-104,84				;Coord. X, Coord. Y
+	POINT		-139,44				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE          -1, 266,  53,  58,  48,   0, 0,"BOSQ0003.RLE","   "
+	TILE          52, 228, 124,  96,   0,   0, 0,"BOSQ0002.RLE","   "
+	TILE         176, 242, 101,  82,   0,   0, 0,"BOSQ0003.RLE","X  "
+	TILE          -1, 324, 109, 123,  53,   0, 0,"BOSQ0005.RLE","   "
+	TILE         108, 324, 152, 123,  14,   0, 0,"BOSQ0005.RLE","X  "
+	POLY "NONAME",913,700,0,160,6,4			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		103,-7				;Coord. X, Coord. Y
+	POINT		28,90				;Coord. X, Coord. Y
+	POINT		-13,87				;Coord. X, Coord. Y
+	POINT		-101,24				;Coord. X, Coord. Y
+	POINT		-22,-70				;Coord. X, Coord. Y
+	POINT		84,-90				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         917, 296,  82,  89,   0,   0, 0,"BOSQ0001.RLE","   "
+	TILE         816, 303, 101,  82,   0,   0, 0,"BOSQ0003.RLE","   "
+	TILE         977, 385,  42, 111,   0,   0, 0,"BOSQ0008.RLE","   "
+	TILE         811, 385, 166, 123,   0,   0, 0,"BOSQ0005.RLE","   "
+	POLY "NONAME",1023,654,0,161,4,3			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-24,-44				;Coord. X, Coord. Y
+	POINT		19,-35				;Coord. X, Coord. Y
+	POINT		20,45				;Coord. X, Coord. Y
+	POINT		-4,38				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         999, 289,  20,  96,   0,   0, 0,"BOSQ0002.RLE","X  "
+	TILE        1019, 289,  22,  96,  20,   0, 0,"BOSQ0002.RLE","X  "
+	TILE        1019, 385,  23, 111,  42,   0, 0,"BOSQ0008.RLE","   "
+	POLY "NONAME",145,1180,0,103,8,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-65,-27				;Coord. X, Coord. Y
+	POINT		4,-78				;Coord. X, Coord. Y
+	POINT		77,-30				;Coord. X, Coord. Y
+	POINT		56,18				;Coord. X, Coord. Y
+	POINT		5,66				;Coord. X, Coord. Y
+	POINT		-25,78				;Coord. X, Coord. Y
+	POINT		-36,78				;Coord. X, Coord. Y
+	POINT		-77,7				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE          62, 646, 161, 164,   0,   0, 0,"ROC10011.RLE","   "
+	POLY "NONAME",73,1243,0,31,6,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		8,-28				;Coord. X, Coord. Y
+	POINT		29,9				;Coord. X, Coord. Y
+	POINT		18,26				;Coord. X, Coord. Y
+	POINT		0,28				;Coord. X, Coord. Y
+	POINT		-29,14				;Coord. X, Coord. Y
+	POINT		-29,-4				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE          43, 764,  60,  54,   0,   0, 0,"ROC10002.RLE","X  "
+	POLY "NONAME",257,1225,0,80,6,3			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-34,-75				;Coord. X, Coord. Y
+	POINT		63,42				;Coord. X, Coord. Y
+	POINT		59,54				;Coord. X, Coord. Y
+	POINT		40,66				;Coord. X, Coord. Y
+	POINT		-11,57				;Coord. X, Coord. Y
+	POINT		-55,-27				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         247, 737,  87,  98,   0,   0, 0,"ROC10004.RLE","X  "
+	TILE         194, 716,  71,  68,   0,   0, 0,"ROC10007.RLE","   "
+	TILE         219, 741,  69,  86,   0,   0, 0,"ROC10009.RLE","   "
+	POLY "NONAME",467,964,0,80,8,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-73,-68				;Coord. X, Coord. Y
+	POINT		63,-70				;Coord. X, Coord. Y
+	POINT		76,-43				;Coord. X, Coord. Y
+	POINT		39,57				;Coord. X, Coord. Y
+	POINT		25,71				;Coord. X, Coord. Y
+	POINT		13,71				;Coord. X, Coord. Y
+	POINT		-51,3				;Coord. X, Coord. Y
+	POINT		-79,-59				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         474, 530,  72,  93,   0,   0, 0,"ROC10008.RLE","X  "
+	TILE         389, 519, 140, 148,   0,   0, 0,"ROC10003.RLE","X  "
+	POLY "NONAME",545,977,0,41,5,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-5,-44				;Coord. X, Coord. Y
+	POINT		29,5				;Coord. X, Coord. Y
+	POINT		19,36				;Coord. X, Coord. Y
+	POINT		3,42				;Coord. X, Coord. Y
+	POINT		-30,23				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         501, 580,  74,  83,   0,   0, 0,"ROC10010.RLE","X  "
+	POLY "NONAME",902,1026,0,45,6,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		0,-23				;Coord. X, Coord. Y
+	POINT		27,-10				;Coord. X, Coord. Y
+	POINT		28,3				;Coord. X, Coord. Y
+	POINT		1,23				;Coord. X, Coord. Y
+	POINT		-17,23				;Coord. X, Coord. Y
+	POINT		-28,3				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         873, 623,  60,  54,   0,   0, 0,"ROC10002.RLE","   "
+	POLY "NONAME",565,94,0,68,5,3			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-31,98				;Coord. X, Coord. Y
+	POINT		-69,-98				;Coord. X, Coord. Y
+	POINT		5,-98				;Coord. X, Coord. Y
+	POINT		69,-22				;Coord. X, Coord. Y
+	POINT		53,33				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         539,  -2,  71,  43,   0,  25, 0,"ROC10007.RLE","X  "
+	TILE         492,  -2,  72,  49,   0,  44, 0,"ROC10008.RLE","X  "
+	TILE         509,  -2, 140, 128,   0,  20, 0,"ROC10003.RLE","   "
+	POLY "NONAME",494,108,0,61,5,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		13,-46				;Coord. X, Coord. Y
+	POINT		29,33				;Coord. X, Coord. Y
+	POINT		-15,43				;Coord. X, Coord. Y
+	POINT		-28,9				;Coord. X, Coord. Y
+	POINT		-28,-6				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         465,  13,  90,  88,   0,   0, 0,"ROC10005.RLE","   "
+	POLY "NONAME",533,222,0,45,6,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		6,-28				;Coord. X, Coord. Y
+	POINT		26,10				;Coord. X, Coord. Y
+	POINT		16,26				;Coord. X, Coord. Y
+	POINT		0,28				;Coord. X, Coord. Y
+	POINT		-21,17				;Coord. X, Coord. Y
+	POINT		-26,-14				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         504, 108,  60,  54,   0,   0, 0,"ROC10002.RLE","X  "
+	POLY "NONAME",342,247,0,67,6,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		5,-29				;Coord. X, Coord. Y
+	POINT		31,3				;Coord. X, Coord. Y
+	POINT		10,28				;Coord. X, Coord. Y
+	POINT		-11,29				;Coord. X, Coord. Y
+	POINT		-31,0				;Coord. X, Coord. Y
+	POINT		-31,-21				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         307,  94,  69,  86,   0,   0, 0,"ROC10009.RLE","   "
+	POLY "NONAME",747,623,0,62,6,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-1,-35				;Coord. X, Coord. Y
+	POINT		36,-10				;Coord. X, Coord. Y
+	POINT		29,18				;Coord. X, Coord. Y
+	POINT		-12,35				;Coord. X, Coord. Y
+	POINT		-21,35				;Coord. X, Coord. Y
+	POINT		-36,-7				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         710, 344,  74,  83,   0,   0, 0,"ROC10010.RLE","   "
+	POLY "NONAME",513,257,0,81,4,3			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-33,-2				;Coord. X, Coord. Y
+	POINT		33,-2				;Coord. X, Coord. Y
+	POINT		34,2				;Coord. X, Coord. Y
+	POINT		-33,2				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         485, 127,  63,   7,   0,   0, 0,"BAND0006.RLE","   "
+	TILE         484, 139,  63,   7,   0,   0, 0,"BAND0006.RLE","   "
+	TILE         481, 103,  18,  65,   0,   0, 0,"BAND0000.RLE","   "
+	POLY "NONAME",641,168,0,92,4,12			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-94,86				;Coord. X, Coord. Y
+	POINT		93,-91				;Coord. X, Coord. Y
+	POINT		95,-86				;Coord. X, Coord. Y
+	POINT		-92,91				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         692,  24,  45,  29,   0,   0, 0,"BAND0004.RLE","   "
+	TILE         675,  16,  18,  65,   0,   0, 0,"BAND0000.RLE","X  "
+	TILE         693,  11,  45,  29,   0,   0, 0,"BAND0004.RLE","   "
+	TILE         644,  40,  45,  29,   0,   0, 0,"BAND0004.RLE","   "
+	TILE         644,  52,  45,  29,   0,   0, 0,"BAND0004.RLE","   "
+	TILE         597,  69,  45,  29,   0,   0, 0,"BAND0004.RLE","   "
+	TILE         640,  44,  18,  65,   0,   0, 0,"BAND0000.RLE","   "
+	TILE         597,  81,  45,  29,   0,   0, 0,"BAND0004.RLE","   "
+	TILE         550,  98,  45,  29,   0,   0, 0,"BAND0004.RLE","   "
+	TILE         593,  73,  18,  65,   0,   0, 0,"BAND0000.RLE","   "
+	TILE         550, 110,  45,  29,   0,   0, 0,"BAND0004.RLE","   "
+	TILE         546, 103,  18,  65,   0,   0, 0,"BAND0000.RLE","   "
+	POLY "NONAME",768,78,0,82,4,3			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-33,-2				;Coord. X, Coord. Y
+	POINT		33,-2				;Coord. X, Coord. Y
+	POINT		33,2				;Coord. X, Coord. Y
+	POINT		-31,2				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         740,  11,  63,   7,   0,   0, 0,"BAND0006.RLE","   "
+	TILE         740,  23,  63,   7,   0,   0, 0,"BAND0006.RLE","   "
+	TILE         736,  -2,  18,  55,   0,  10, 0,"BAND0000.RLE","   "
+	POLY "NONAME",824,104,0,96,4,3			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-22,-28				;Coord. X, Coord. Y
+	POINT		22,20				;Coord. X, Coord. Y
+	POINT		22,26				;Coord. X, Coord. Y
+	POINT		-22,-22				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         805,  12,  45,  29,   0,   0, 0,"BAND0009.RLE","   "
+	TILE         801,  -2,  18,  54,   0,  11, 0,"BAND0000.RLE","   "
+	TILE         805,  25,  45,  29,   0,   0, 0,"BAND0009.RLE","   "
+	POLY "NONAME",944,126,0,80,4,9			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-96,-1				;Coord. X, Coord. Y
+	POINT		96,-2				;Coord. X, Coord. Y
+	POINT		96,4				;Coord. X, Coord. Y
+	POINT		-96,4				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         852,  41,  63,   7,   0,   0, 0,"BAND0006.RLE","   "
+	TILE         917,  41,  63,   7,   0,   0, 0,"BAND0006.RLE","   "
+	TILE         981,  41,  63,   7,   0,   0, 0,"BAND0006.RLE","   "
+	TILE         852,  53,  63,   7,   0,   0, 0,"BAND0006.RLE","   "
+	TILE         917,  53,  63,   7,   0,   0, 0,"BAND0006.RLE","   "
+	TILE         981,  53,  63,   7,   0,   0, 0,"BAND0006.RLE","   "
+	TILE         848,  18,  18,  65,   0,   0, 0,"BAND0000.RLE","   "
+	TILE         913,  18,  18,  65,   0,   0, 0,"BAND0000.RLE","   "
+	TILE         977,  18,  18,  65,   0,   0, 0,"BAND0000.RLE","   "
+	POLY "BASE",519,728,-10,5,4,359			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		519,-738				;Coord. X, Coord. Y
+	POINT		519,738				;Coord. X, Coord. Y
+	POINT		-519,738				;Coord. X, Coord. Y
+	POINT		-519,-738				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         539,  -1,  16,   6,   0,   6, 0,"CESPED.BMP","   "
+	TILE         609,  -1,  48,  26,  80,   0, 0,"CESPED.BMP","   "
+	TILE         436,  -1,  50,  42,   6,   0, 0,"CT1-2.BMP","X  "
+	TILE         345,  -1,  91,  42, 149, 126, 0,"TERRENO.BMP","   "
+	TILE         486,  -1,  31,  42,  27, 169, 0,"CESPED.BMP","   "
+	TILE         619,  25,  38,  32, 214,  95, 0,"CESPED.BMP","   "
+	TILE         516,  36,  33,  34,   2,   1, 0,"CESPED.BMP","   "
+	TILE         657,   0, 384,  84,  30,  -3, 0,"CESPED.BMP","   "
+	TILE         417,  41,  36,  52,   0,   0, 0,"CT2-2.BMP","X  "
+	TILE         345,  41,  72,  52,   0,   0, 0,"CESPTER2.BMP","   "
+	TILE         328,  -1,  17, 107, 170, 137, 0,"TERRENO.BMP","   "
+	TILE         375,  93,  48,  31,   0,   0, 0,"CT2-1.BMP","X  "
+	TILE         345,  93,  30,  31,  98,  97, 0,"TERRENO.BMP","   "
+	TILE         423,  93,  30,  31,   0,  97, 0,"CESPED.BMP","   "
+	TILE         453,  41,  33,  83,  49, 110, 0,"CESPED.BMP","   "
+	TILE         486,  83,  23,  41,   0,  87, 0,"CESPED.BMP","   "
+	TILE         509,  72,  28,  52, 159,  82, 0,"CESPED.BMP","   "
+	TILE         537,  80,  29,  44,   0,  84, 0,"CESPED.BMP","   "
+	TILE         566,  57,  27,  67,   0,  61, 0,"CESPED.BMP","   "
+	TILE         808,  84,  48,  48,   0,   0, 0,"RECTA2.BMP","   "
+	TILE         760,  84,  48,  48,   0,   0, 0,"RECTA.BMP","   "
+	TILE         856,  84,  48,  48,   0,   0, 0,"CURVA2.BMP","   "
+	TILE         685,  84,  75,  48,  53,  80, 0,"CESPED.BMP","   "
+	TILE         157,  -1, 128, 146,  30,  39, 0,"TERRENO.BMP","   "
+	TILE         593,  57,  27, 101,   0,   0, 0,"CESPED.BMP","   "
+	TILE         285,  -1,  43, 165, 101,-185, 0,"TERRENO.BMP","   "
+	TILE          -1,  -1,  88, 169,  40, -41, 0,"TERRENO.BMP","   "
+	TILE         724, 132,  48,  47,   0,   0, 0,"CURVA1.BMP","   "
+	TILE         856, 132,  48,  48,   0,   0, 0,"CURVA1.BMP","X  "
+	TILE         345, 124,  60,  56,   0,   0, 0,"CT4-1.BMP","X  "
+	TILE         405, 124, 188,  56,   0,   0, 0,"CESPED.BMP","   "
+	TILE         904,  84,  30,  96,   7,  13, 0,"CESPED.BMP","   "
+	TILE         620,  57,  37, 124,-144,  -2, 0,"CESPED.BMP","   "
+	TILE         657,  84,  28,  97, 100,  31, 0,"CESPED.BMP","   "
+	TILE         157, 145,  76,  37,   0,   0, 0,"CT3-2.BMP","X  "
+	TILE         233, 145,  52,  41,   0,   0, 0,"CT4-3.BMP","X  "
+	TILE         635, 181,   9,   8, 119,   0, 0,"CESPED.BMP","   "
+	TILE         685, 132,  39,  58,  39,  -9, 0,"CESPED.BMP","   "
+	TILE         593, 158,  27,  32,   0,   0, 0,"CESPED.BMP","   "
+	TILE         285, 164,  60,  29,   0,   0, 0,"CT4-2.BMP","X  "
+	TILE         577, 180,  16,  14, -59, -43, 0,"CESPED.BMP","   "
+	TILE         934,  84,  48, 115,  78, -46, 0,"CESPED.BMP","   "
+	TILE         424, 180, 153,  22, -25,   0, 0,"CESPED.BMP","   "
+	TILE         644, 181,  41,  29,  19,   0, 0,"CT4-2.BMP","XY "
+	TILE         772, 132,  84,  88,   0,   0, 0,"TERRENO.BMP","   "
+	TILE          -1, 168,  88,  56,   0,   0, 0,"CESPTER5.BMP"," Y "
+	TILE          87,  -1,  57, 225, -12,-215, 0,"TERRENO.BMP","   "
+	TILE         424, 202, 144,  22, -16,   0, 0,"CESPED.BMP","   "
+	TILE         724, 179,  48,  48,   0,   0, 0,"RECTA.BMP"," Y "
+	TILE         685, 190,  39,  37,  37,   0, 0,"CT3-1.BMP","X  "
+	TILE         886, 180,  48,  48,   0,   0, 0,"RECTA.BMP","X  "
+	TILE         856, 180,  30,  48,   4, -37, 0,"TERRENO.BMP","   "
+	TILE         157, 182,  36,  52,   0,   0, 0,"CT2-2.BMP","XY "
+	TILE         144,  -1,  13, 235,  95,  -9, 0,"TERRENO.BMP","   "
+	TILE         193, 182,  40,  52,  88,   0, 0,"CESPED.BMP","   "
+	TILE         233, 186,  52,  48,   0,   0, 0,"CESPED.BMP","   "
+	TILE         424, 224,  30,  22,   0,   0, 0,"CESPED.BMP","   "
+	TILE         934, 199,  48,  48,   0,   0, 0,"RECTA2.BMP","   "
+	TILE          68, 224,  76,  37,   0,   0, 0,"CT3-1.BMP"," Y "
+	TILE          -1, 224,  69,  37,   7,   0, 0,"CT3-2.BMP","X  "
+	TILE         184, 234, 101,  27, 164,  36, 0,"CESPED.BMP","   "
+	TILE         820, 220,  36,  42,   0,   0, 0,"TERRENO.BMP","   "
+	TILE         856, 228,  78,  34,   0,   0, 0,"TERRENO.BMP","   "
+	TILE         454, 224,  28,  40,   0,   0, 0,"CESPED.BMP","   "
+	TILE         772, 220,  48,  48,   0,   0, 0,"RECTA.BMP"," Y "
+	TILE         703, 227,  56,  42,   0,   0, 0,"CT1-2.BMP","XY "
+	TILE         144, 234,  40,  40,   0,   0, 0,"CT2-3.BMP","X  "
+	TILE         482, 224,  60,  56,   0,   0, 0,"CT4-1.BMP"," Y "
+	TILE         934, 247,  48,  34,   0,   0, 0,"CURVA2.BMP","XY "
+	TILE         982,  84,  59, 197,   0, -69, 0,"CESPED.BMP","   "
+	TILE         184, 261, 101,  25,  27,   0, 0,"CESPED.BMP","   "
+	TILE          83, 261,  41,  33,   0,   0, 0,"CESPED.BMP","   "
+	TILE          56, 261,  27,  36,   0,   0, 0,"CESPED.BMP","   "
+	TILE         498, 280,  44,  18,  84, 110, 0,"TERRENO.BMP","   "
+	TILE          28, 261,  28,  38, 103,-123, 0,"CESPED.BMP","   "
+	TILE          -1, 261,  29,  39,   0,   0, 0,"CESPED.BMP","   "
+	TILE         587, 229,  27,  71, -74, 125, 0,"TERRENO.BMP","   "
+	TILE         614, 210,  71,  90,   0,  38, 0,"TERRENO.BMP","   "
+	TILE         685, 227,  18,  73, -66, 140, 0,"TERRENO.BMP","   "
+	TILE         562, 245,  25,  58, 103,  70, 0,"TERRENO.BMP","   "
+	TILE         703, 269,  56,  40,   0,   0, 0,"CT1-1.BMP","X  "
+	TILE         820, 262,  48,  48,   0,   0, 0,"RECTA.BMP"," Y "
+	TILE         868, 262,  66,  48,   0,   0, 0,"RECTA2.BMP"," Y "
+	TILE         244, 286,  41,  24,  87,   0, 0,"CESPED.BMP","   "
+	TILE         580, 303,   7,  13, 121, 115, 0,"TERRENO.BMP","   "
+	TILE         542, 231,  20,  85, 153, 116, 0,"TERRENO.BMP","   "
+	TILE         562, 303,  18,  13, 110, 115, 0,"TERRENO.BMP","   "
+	TILE         518, 298,  24,  18, 104, 110, 0,"TERRENO.BMP","   "
+	TILE         986, 281,  27,  41,   0,   0, 0,"CESPED.BMP","   "
+	TILE         643, 300,  60,  29,   0,   0, 0,"CT4-2.BMP","   "
+	TILE        1013, 281,  28,  49,   0,   0, 0,"CESPED.BMP","   "
+	TILE         242, 310,  43,  24, 170,  62, 0,"CESPED.BMP","   "
+	TILE         872, 310,  22,  26, -23, -45, 0,"CESPED.BMP","   "
+	TILE         894, 310,  23,  26,   0,   0, 0,"CESPED.BMP","   "
+	TILE         538, 316,  21,  21, 107,   0, 0,"TERRENO.BMP","   "
+	TILE         960, 281,  26,  60,  -8, -42, 0,"CESPED.BMP","   "
+	TILE         587, 300,  56,  42,   0,   0, 0,"CT1-2.BMP","X  "
+	TILE         848, 310,  24,  34, -61,-138, 0,"CESPED.BMP","   "
+	TILE         934, 281,  26,  63, -21, -85, 0,"CESPED.BMP","   "
+	TILE         234, 334,  51,  16, 168, -52, 0,"CESPED.BMP","   "
+	TILE         559, 316,  28,  38,  12,   0, 0,"CT2-3.BMP","   "
+	TILE         579, 354,   8,   7, 123,   0, 0,"CESPED.BMP","   "
+	TILE         285, 193,  60, 173,   0,   0, 0,"CESPED.BMP","   "
+	TILE         209, 350,  76,  16, 151,  52, 0,"CESPED.BMP","   "
+	TILE         345, 180,  79, 186,  68,   0, 0,"CESPED.BMP","   "
+	TILE         424, 298,  26,  68,   0,  60, 0,"CESPED.BMP","   "
+	TILE         450, 322,  25,  44, 102, 145, 0,"CESPED.BMP","   "
+	TILE         475, 345,  23,  21,   0, 107, 0,"CESPED.BMP","   "
+	TILE         274, 366, 248,  23,  53,  12, 0,"CESPED.BMP","   "
+	TILE         587, 342,  30,  47,   0,   0, 0,"CESPED.BMP","   "
+	TILE         820, 310,  28,  91,   0,   0, 0,"CESPED.BMP","   "
+	TILE         617, 342,  26,  72,  -6,-124, 0,"CESPED.BMP","   "
+	TILE         206, 366,  68,  59,   0,   0, 0,"BOSQUE2.BMP","X  "
+	TILE          81, 362,  31,  63,   0,   0, 0,"BOSQUE14.BMP","   "
+	TILE         112, 362,  13,  63,  18,   0, 0,"BOSQUE14.BMP","X  "
+	TILE         772, 268,  48, 159, 158,  14, 0,"CESPED.BMP","   "
+	TILE         820, 401,  41,  26,  88, 169, 0,"CESPED.BMP","   "
+	TILE         643, 329,  29, 110,  59,-147, 0,"CESPED.BMP","   "
+	TILE         358, 389,  21,  53, 140, 156, 0,"CESPED.BMP","   "
+	TILE         379, 389,  48,  56, 159,  29, 0,"CESPED.BMP","   "
+	TILE         310, 389,  48,  72,  86, 110, 0,"CESPED.BMP","   "
+	TILE          94, 425, 118,  43,   0,   0, 0,"BOSQUE12.BMP","X  "
+	TILE          -1, 425,  95,  43,   5,   0, 0,"BOSQUE12.BMP","   "
+	TILE         212, 425,  62,  43,   0,   0, 0,"BOSQUE5.BMP","   "
+	TILE         672, 329,  31, 139,  96, 108, 0,"CESPED.BMP","   "
+	TILE         274, 389,  28,  79,  58, 102, 0,"CESPED.BMP","   "
+	TILE         759, 227,  13, 243,  97,  41, 0,"CESPED.BMP","   "
+	TILE         703, 309,  56, 161, 164, 271, 0,"CESPED.BMP","   "
+	TILE         772, 427,  25,  43,  45, 168, 0,"CESPED.BMP","   "
+	TILE         243, 468,  30,   9,  46,   0, 0,"BC3-2.BMP"," Y "
+	TILE          -1, 468,  58,  16,   2,   0, 0,"NIEVE.BMP","   "
+	TILE         796, 427,  68,  59,   0,   0, 0,"BOSQUE2.BMP","   "
+	TILE         946, 423,  31,  63,   0,   0, 0,"BOSQUE14.BMP","   "
+	TILE         126, 468,  64,  18,   0,   0, 0,"NIEVE.BMP","   "
+	TILE         379, 445,  48,  44,   0,   0, 0,"RECTA.BMP","X  "
+	TILE         358, 442,  21,  48,  14,   0, 0,"CURVA2.BMP","X  "
+	TILE          57, 468,  40,  25,  88,   0, 0,"NIEVE.BMP","   "
+	TILE          97, 468,  29,  33,   0,  95, 0,"NIEVE.BMP","   "
+	TILE         310, 461,  48,  40,   0,   8, 0,"RECTA.BMP","   "
+	TILE         190, 468,  53,  35,   0,   2, 0,"BC3-1.BMP","   "
+	TILE         273, 468,  29,  35,   0,   0, 0,"CESPED.BMP","   "
+	TILE         243, 477,  30,  26,   0,   0, 0,"CESPED.BMP","   "
+	TILE         358, 490,  21,  18,  46, -26, 0,"TERRENO.BMP","   "
+	TILE          -1, 484,  58,  28,   2,   0, 0,"BC4-2.BMP"," Y "
+	TILE         163, 486,  27,  31,   0,   0, 0,"BC2-1.BMP"," Y "
+	TILE         190, 503, 112,  14, 102, 142, 0,"CESPED.BMP","   "
+	TILE         126, 486,  37,  38,   3,   0, 0,"BC1-3.BMP"," Y "
+	TILE         797, 486,  62,  43,   0,   0, 0,"BOSQUE4.BMP","   "
+	TILE         859, 486, 118,  43,   0,   0, 0,"BOSQUE12.BMP","   "
+	TILE          97, 501,  29,  29,  91,   0, 0,"BC4-2.BMP","XY "
+	TILE          57, 493,  40,  37,   4,   0, 0,"BC3-1.BMP","X  "
+	TILE         977, 460,  64,  75,   0,   0, 0,"BOSQUE10.BMP","   "
+	TILE         953, 529,  24,   6, 104,   0, 0,"NIEVE.BMP","   "
+	TILE         379, 489,  48,  48,   0,   0, 0,"RECTA.BMP","XY "
+	TILE         427, 389,  30, 152,  -1, -54, 0,"CESPED.BMP","   "
+	TILE         457, 389,  46, 152, -76, 137, 0,"CESPED.BMP","   "
+	TILE         873, 529,  20,  14,   0,   0, 0,"NIEVE.BMP","   "
+	TILE         893, 529,  60,  20,   0,   0, 0,"NIEVE.BMP","   "
+	TILE         310, 501,  48,  48,   0,   0, 0,"RECTA.BMP"," Y "
+	TILE         804, 529,  69,  26,   0,   3, 0,"BC3-1.BMP","X  "
+	TILE         358, 508,  21,  48,   0,   0, 0,"CURVA2.BMP"," Y "
+	TILE         503, 389,  31, 168,  -5,-148, 0,"CESPED.BMP","   "
+	TILE         534, 400,  30, 157, -75, 121, 0,"CESPED.BMP","   "
+	TILE         584, 445,  27, 116, 101,  12, 0,"CESPED.BMP","   "
+	TILE         563, 425,  21, 136, 247,  54, 0,"CESPED.BMP","   "
+	TILE        1021, 535,  20,  27, 221,  65, 0,"NIEVE.BMP","   "
+	TILE         379, 537,  48,  31,   0,   0, 0,"BC2-1.BMP","X  "
+	TILE         358, 556,  21,  12,  60, 214, 0,"CESPED.BMP","   "
+	TILE         873, 543,  20,  28,   0,   0, 0,"BC3-3.BMP","XY "
+	TILE         953, 535,  40,  37,   0,   0, 0,"BC1-3.BMP","XY "
+	TILE         993, 535,  28,  37,   0,   0, 0,"NIEVE.BMP","   "
+	TILE         427, 541,  76,  37,   0,   0, 0,"BC3-1.BMP"," Y "
+	TILE         893, 549,  60,  29,   0,   0, 0,"BC4-2.BMP"," Y "
+	TILE         302, 389,   8, 189,  82,  95, 0,"CESPED.BMP","   "
+	TILE         310, 549,  48,  29, 262, 183, 0,"CESPED.BMP","   "
+	TILE         503, 557,  60,  29,   0,   0, 0,"BC4-2.BMP","X  "
+	TILE         563, 561,  48,  31,   0,   0, 0,"BC2-1.BMP","   "
+	TILE         797, 529,   7,  63, 121,   0, 0,"CESPED.BMP","   "
+	TILE         611, 470,  27, 122,  23, 103, 0,"CESPED.BMP","   "
+	TILE         638, 494,  28,  98, -47,  70, 0,"CESPED.BMP","   "
+	TILE         666, 519,  37,  73,  66, 136, 0,"CESPED.BMP","   "
+	TILE         703, 470,  94, 122,   0,   6, 0,"CESPED.BMP","   "
+	TILE         533, 586,  30,   6,  98,   0, 0,"NIEVE.BMP","   "
+	TILE        1021, 562,  20,  37,   0,   0, 0,"BC3-1.BMP","   "
+	TILE         973, 572,  48,  31,   0,   0, 0,"BC2-1.BMP","XY "
+	TILE         893, 578,  60,  25,-108,-135, 0,"CESPED.BMP","   "
+	TILE         953, 572,  20,  31,  -3, -63, 0,"CESPED.BMP","   "
+	TILE         358, 568,  40,  39,   0,   0, 0,"BC1-3.BMP","X  "
+	TILE         302, 578,  56,  42,   0,   0, 0,"BC1-2.BMP","X  "
+	TILE         162, 517, 140, 103, 196,  58, 0,"CESPED.BMP","   "
+	TILE         358, 607,  40,  13,   0, 115, 0,"NIEVE.BMP","   "
+	TILE         542, 592,  25,  36, 103,   0, 0,"NIEVE.BMP","   "
+	TILE         492, 604,  29,  24,  -3,   0, 0,"CESPED.BMP","   "
+	TILE         567, 592,  36,  37,   0,   0, 0,"BC2-2.BMP"," Y "
+	TILE         603, 592, 201,  37, -51,  95, 0,"CESPED.BMP","   "
+	TILE         107, 530,  19, 125, 174, -58, 0,"CESPED.BMP","   "
+	TILE         571, 629,  38,  28,   0,   3, 0,"BC1-1.BMP","   "
+	TILE         609, 629,  11,  28,  61, 221, 0,"CESPED.BMP","   "
+	TILE         544, 629,  27,  28, 101, 100, 0,"NIEVE.BMP","   "
+	TILE         322, 620,  46,  40,  10,   0, 0,"BC1-1.BMP","XY "
+	TILE         162, 620, 160,  40, -32,   0, 0,"CESPED.BMP","   "
+	TILE         368, 620,  30,  40,   0,  88, 0,"NIEVE.BMP","   "
+	TILE         126, 524,  18, 145, 143, 186, 0,"CESPED.BMP","   "
+	TILE         398, 568,  21, 109,   0,   0, 0,"NIEVE.BMP","   "
+	TILE         419, 600,  31,  77,   0,  51, 0,"NIEVE.BMP","   "
+	TILE         144, 524,  18, 154, 160, 196, 0,"CESPED.BMP","   "
+	TILE         450, 630,  30,  49,   0,  79, 0,"NIEVE.BMP","   "
+	TILE         480, 630,  30,  49,   0,  79, 0,"NIEVE.BMP","   "
+	TILE         173, 660,  89,  21,  39, 107, 0,"CESPED.BMP","   "
+	TILE         178, 681,  44,  10,  84, 118, 0,"CESPED.BMP","   "
+	TILE         544, 657,  76,  37,   0,   0, 0,"BC3-2.BMP"," Y "
+	TILE         620, 629,  32,  65,  60, 119, 0,"CESPED.BMP","   "
+	TILE         510, 640,  34,  54,   0,  74, 0,"NIEVE.BMP","   "
+	TILE           0, 512,  57, 188,  71,   0, 0,"CESPED.BMP","   "
+	TILE          57, 530,  28, 170, 128,  18, 0,"CESPED.BMP","   "
+	TILE          85, 530,  22, 170,  42,  15, 0,"CESPED.BMP","   "
+	TILE          -1, 700,  47,   6,  81,   0, 0,"CESPED.BMP","   "
+	TILE         362, 660,  36,  52,   0,   0, 0,"BC2-2.BMP","XY "
+	TILE         398, 677,  52,  41,   0,   0, 0,"BC4-3.BMP","XY "
+	TILE         262, 660, 100,  60,   0,   0, 0,"BC5.BMP","   "
+	TILE         198, 691,  24,  29,  36,   0, 0,"CT4-2.BMP"," Y "
+	TILE         222, 681,  40,  39,   0,   0, 0,"CT1-3.BMP","XY "
+	TILE         804, 555,  69, 175,  59,   0, 0,"CESPED.BMP","   "
+	TILE         873, 571,  20, 159,  17,  14, 0,"CESPED.BMP","   "
+	TILE         893, 603,  47, 127, 164,  46, 0,"CESPED.BMP","   "
+	TILE         652, 629, 152, 101,   0,   0, 0,"CESPED.BMP","   "
+	TILE         510, 694,  56,  41,   0,   0, 0,"BC1-2.BMP"," Y "
+	TILE         450, 679,  60,  56,   0,   0, 0,"BC4-1.BMP","XY "
+	TILE          46, 700,  41,  38,   0,   0, 0,"CT2-3.BMP","XY "
+	TILE         652, 730, 168,   8, -40, 120, 0,"CESPED.BMP","   "
+	TILE         241, 720,  61,  21,  13,   0, 0,"CT3-2.BMP","XY "
+	TILE         880, 730,  60,  13,  62, 133, 0,"CESPED.BMP","   "
+	TILE         199, 720,  27,  33, 101,   0, 0,"TERRENO.BMP","   "
+	TILE         281, 741,  21,  13,  13,   0, 0,"CT2-2.BMP","X  "
+	TILE         820, 730,  60,  29,   0,   0, 0,"CT4-2.BMP","XY "
+	TILE          -1, 706,  47,  56,  13,   0, 0,"CT4-1.BMP"," Y "
+	TILE          46, 738,  37,  24,   0,   0, 0,"TERRENO.BMP","   "
+	TILE         251, 741,  30,  22,  98,   0, 0,"CESPED.BMP","   "
+	TILE         724, 738,  44,  25,  84, 103, 0,"CESPED.BMP","   "
+	TILE         768, 738,  52,  41,   0,   0, 0,"CT4-3.BMP","XY "
+	TILE         820, 759,  60,  20, -64,-121, 0,"TERRENO.BMP","   "
+	TILE         692, 738,  32,  48, 151, 183, 0,"CESPED.BMP","   "
+	TILE          -1, 762, 114,  26,   0,   0, 0,"TERRENO.BMP","   "
+	TILE         940, 603,  81, 187,-204,  67, 0,"CESPED.BMP","   "
+	TILE         302, 720,  24,  77,   0,   0, 0,"CESPED.BMP","   "
+	TILE         326, 720,  36,  77, 151, 154, 0,"CESPED.BMP","   "
+	TILE         362, 712,  36,  85,   0,   0, 0,"CESPED.BMP","   "
+	TILE         398, 718,  52,  79, 177, 135, 0,"CESPED.BMP","   "
+	TILE         450, 735, 116,  62,   0,   0, 0,"CESPED.BMP","   "
+	TILE         880, 743,  60,  56,   0,   0, 0,"CT4-1.BMP","XY "
+	TILE         692, 786,  32,  14,   0,  23, 0,"CT3-1.BMP","   "
+	TILE         724, 763,  44,  37,  32,   0, 0,"CT3-1.BMP","   "
+	TILE         768, 779, 112,  21,   0,   0, 0,"TERRENO.BMP","   "
+	TILE         319, 797,  43,  12,  85, 116, 0,"CESPED.BMP","   "
+	TILE          -1, 788,  67,  37,   9,   0, 0,"CT3-2.BMP","   "
+	TILE          66, 805,   5,  20,   0, 108, 0,"TERRENO.BMP","   "
+	TILE         940, 790,  76,  37,   0,   0, 0,"CT3-1.BMP","X  "
+	TILE         414, 797,  40,  38,   0,   0, 0,"CT2-3.BMP","XY "
+	TILE         454, 797, 112,  38, 166, 132, 0,"CESPED.BMP","   "
+	TILE         302, 809,  60,  29,   0,   0, 0,"CT4-2.BMP","XY "
+	TILE         362, 797,  52,  41,   0,   0, 0,"CT4-3.BMP","XY "
+	TILE          71, 788,  23,  60, -59, 162, 0,"TERRENO.BMP","   "
+	TILE         276, 792,  26,  56, 102,  72, 0,"TERRENO.BMP","   "
+	TILE          94, 788,  27,  60,   0,  68, 0,"TERRENO.BMP","   "
+	TILE         121, 795,  29,  53,  83, 158, 0,"TERRENO.BMP","   "
+	TILE         150, 763,  30,  85,-108,-133, 0,"TERRENO.BMP","   "
+	TILE         180, 754,  26,  94, -43, -85, 0,"TERRENO.BMP","   "
+	TILE         206, 766,  27,  82, -57, -97, 0,"TERRENO.BMP","   "
+	TILE         233, 802,  21,  46,  56, 160, 0,"TERRENO.BMP","   "
+	TILE         254, 795,  22,  53,-125, -29, 0,"TERRENO.BMP","   "
+	TILE         692, 800,  36,  52,   0,   0, 0,"CT2-2.BMP","   "
+	TILE         652, 738,  40, 114,  88,  14, 0,"CESPED.BMP","   "
+	TILE          31, 825,  40,  38,   0,   0, 0,"CT2-3.BMP","   "
+	TILE          -1, 825,  32,  38,  96,   0, 0,"CESPED.BMP","   "
+	TILE         980, 827,  36,  52,   0,   0, 0,"CT2-2.BMP","X  "
+	TILE          71, 848,  48,  31,   0,   0, 0,"CT2-1.BMP","   "
+	TILE        1021, 599,  20, 280,   0,   0, 0,"CESPED.BMP","   "
+	TILE        1016, 790,   5,  89, -55,  51, 0,"CESPED.BMP","   "
+	TILE         119, 848, 183,  31,   0,   0, 0,"TERRENO.BMP","   "
+	TILE         439, 835,  36,  52,   0,   0, 0,"CT2-2.BMP","XY "
+	TILE         566, 694,  86, 193,  29,  63, 0,"CESPED.BMP","   "
+	TILE         475, 835,  91,  52, 179, 124, 0,"CESPED.BMP","   "
+	TILE         652, 852,  71,  37,   0,   0, 0,"CT3-2.BMP"," Y "
+	TILE         302, 838, 100,  60,   0,   0, 0,"CESPTER1.BMP","   "
+	TILE         402, 838,  12,  60,   0,   0, 0,"TERRENO.BMP","   "
+	TILE         414, 835,  25,  63, 163,  56, 0,"TERRENO.BMP","   "
+	TILE          -1, 863,  72,  44,  56,  38, 0,"CESPED.BMP","   "
+	TILE         723, 852,   5,  58,   0,   0, 0,"TERRENO.BMP","   "
+	TILE         728, 800,  29, 114, -69, -59, 0,"TERRENO.BMP","   "
+	TILE         980, 879,  61,  37,   0,   0, 0,"CT3-2.BMP","XY "
+	TILE         451, 887,  48,  32,   0,   0, 0,"CT2-1.BMP","XY "
+	TILE         439, 887,  12,  32, -82,-112, 0,"TERRENO.BMP","   "
+	TILE         652, 889,  71,  37,   0,   0, 0,"CT3-1.BMP"," Y "
+	TILE         723, 910,   5,  16,  71,  21, 0,"CT3-1.BMP"," Y "
+	TILE         499, 887, 153,  39, 149, 122, 0,"CESPED.BMP","   "
+	TILE          71, 879,  36,  52,   0,   0, 0,"CT2-2.BMP"," Y "
+	TILE         757, 800,  27, 132,  46, -48, 0,"TERRENO.BMP","   "
+	TILE          31, 907,  40,  39,   0,   0, 0,"CT1-3.BMP"," Y "
+	TILE         107, 879, 195,  67,  49,  16, 0,"TERRENO.BMP","   "
+	TILE          -1, 907,  32,  39, 165, 147, 0,"CESPED.BMP","   "
+	TILE          71, 931,  36,  15,  55,  43, 0,"TERRENO.BMP","   "
+	TILE          43, 946, 259,   4,   0,   0, 0,"TERRENO.BMP","   "
+	TILE         757, 932,  27,  19,  29,  18, 0,"CT1-2.BMP","   "
+	TILE         980, 916,  61,  35,   0,   0, 0,"CT3-1.BMP","XY "
+	TILE         728, 914,  29,  37,   0,   0, 0,"CT1-2.BMP","   "
+	TILE          -1, 946,  44,   5,  32,   0, 0,"CT3-2.BMP"," Y "
+	TILE         439, 919,  60,  32,   0,   0, 0,"CT4-1.BMP","X  "
+	TILE         499, 926, 229,  25,-101,   0, 0,"CESPED.BMP","   "
+	TILE         302, 898, 137,  53, 204, -44, 0,"TERRENO.BMP","   "
+	TILE         880, 799,  60, 152,   0,   0, 0,"TERRENO.BMP","   "
+	TILE         940, 827,  40, 124,  88,   0, 0,"TERRENO.BMP","   "
+	TILE         784, 800,  96, 151,  43,  79, 0,"TERRENO.BMP","   "
+	TILE         782,  37,  37,  27,   0,   0, 0,"VALM0003.RLE","   "
+	TILE         716,  39,  46,  27,   0,   0, 0,"VALM0004.RLE","   "
+	TILE         182,  59,  34,  26,   0,   0, 0,"VALM0005.RLE","   "
+	TILE         671,  67,  37,  27,   0,   0, 0,"VALM0003.RLE","   "
+	TILE         895,  69,  37,  27,   0,   0, 0,"VALM0003.RLE","   "
+	TILE        1023,  70,  18,  26,   0,   0, 0,"VALM0005.RLE","   "
+	TILE         831,  71,  34,  26,   0,   0, 0,"VALM0005.RLE","   "
+	TILE         955,  70,  46,  27,   0,   0, 0,"VALM0004.RLE","   "
+	TILE         627,  95,  34,  26,   0,   0, 0,"VALM0005.RLE","   "
+	TILE         574, 124,  46,  27,   0,   0, 0,"VALM0004.RLE","   "
+	TILE         638, 140,  41,  16,   0,   0, 0,"POST0003.RLE","   "
+	TILE         533, 153,  34,  26,   0,   0, 0,"VALM0005.RLE","   "
+	TILE         465, 154,  37,  27,   0,   0, 0,"VALM0003.RLE","   "
+	TILE          76, 168,  77,  44,   0,   0, 0,"DEFN0004.RLE","   "
+	TILE         -14, 176,  95,  52,   0,   0, 0,"DEFN0005.RLE","   "
+	TILE         146, 176,  95,  52,   0,   0, 0,"DEFN0005.RLE","X  "
+	TILE         235, 199,  77,  44,   0,   0, 0,"DEFN0004.RLE","X  "
+	TILE         773, 184, 113,  68,   0,   0, 0,"TABL0002.RLE","   "
+	TILE         524, 197,  49,  58,   0,   0, 0,"SBAR0000.RLE","   "
+	TILE         405, 297,  48,  26,   0,   4, 0,"PARD0002.RLE","   "
+	TILE         438, 323,  48,  30,   0,   0, 0,"PARD0002.RLE","   "
+	TILE         471, 353,  48,  30,   0,   0, 0,"PARD0002.RLE","   "
+	TILE         503, 383,  48,  30,   0,   0, 0,"PARD0002.RLE","   "
+	TILE         536, 413,  48,  30,   0,   0, 0,"PARD0002.RLE","   "
+	TILE         568, 443,  48,  30,   0,   0, 0,"PARD0002.RLE","   "
+	TILE         600, 473,  48,  30,   0,   0, 0,"PARD0002.RLE","   "
+	TILE         633, 503,  48,  30,   0,   0, 0,"PARD0002.RLE","   "
+	TILE         824, 496,  89,  60,   0,   0, 0,"DEFN0006.RLE","   "
+	TILE         766, 543,  77,  44,   0,   0, 0,"DEFN0004.RLE","X  "
+	TILE         745, 625,  41,  16,   0,   0, 0,"POST0003.RLE","   "
+	TILE         413, 860,  41,  16,   0,   0, 0,"POST0003.RLE","   "
+	TILE         770,  45,  34,   9,   0,   0, 0,"SBAN0000.RLE","   "
+	TILE         705,  46,  34,   9,   0,   0, 0,"SBAN0000.RLE","   "
+	TILE         165,  66,  34,   9,   0,   0, 0,"SBAN0001.RLE","   "
+	TILE         656,  75,  34,   9,   0,   0, 0,"SBAN0000.RLE","   "
+	TILE        1009,  75,  34,   9,   0,   0, 0,"SBAN0000.RLE","   "
+	TILE         817,  76,  34,   9,   0,   0, 0,"SBAN0000.RLE","   "
+	TILE         882,  76,  34,   9,   0,   0, 0,"SBAN0000.RLE","   "
+	TILE         946,  76,  34,   9,   0,   0, 0,"SBAN0000.RLE","   "
+	TILE         608, 100,  34,   9,   0,   0, 0,"SBAN0000.RLE","   "
+	TILE         561, 130,  34,   9,   0,   0, 0,"SBAN0000.RLE","   "
+	TILE         513, 159,  34,   9,   0,   0, 0,"SBAN0000.RLE","   "
+	TILE         451, 161,  34,   9,   0,   0, 0,"SBAN0000.RLE","   "
+	TILE         882, 239,  32,   4,   0,   0, 0,"SOBJ0001.RLE","   "
+	TILE         366, 238,  89,  60,   0,   0, 0,"DEFN0006.RLE","X  "
+	TILE         678, 519,  95,  52,   0,   0, 0,"DEFN0005.RLE","X  "
+	TILE         310, 207,  95,  52,   0,   0, 0,"DEFN0005.RLE","X  "
+	POLY "FACHADA1EXP1",595,393,0,181,4,16			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-80,-3				;Coord. X, Coord. Y
+	POINT		80,-2				;Coord. X, Coord. Y
+	POINT		80,1				;Coord. X, Coord. Y
+	POINT		-80,1				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         517,  79, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         531,  81, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         548,  84, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         503,  91, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         555,  91, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         556, 107, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         490, 112, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         510, 115, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         553, 117, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         528, 120, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         528, 131, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         471, 132, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         453, 136, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         505, 143, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         484, 152, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         461, 152, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "FACHADA2EXP1",861,392,0,189,4,15			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-85,-1				;Coord. X, Coord. Y
+	POINT		76,-1				;Coord. X, Coord. Y
+	POINT		76,1				;Coord. X, Coord. Y
+	POINT		-85,1				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         739,  72, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         723,  75, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         707,  79, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         751,  84, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         761,  98, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         716, 107, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         774, 112, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         730, 120, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         746, 127, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         791, 128, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         754, 135, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         806, 139, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         820, 140, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         769, 146, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         792, 154, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "ARBOL05EXP1",408,325,0,214,4,6			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-51,-2				;Coord. X, Coord. Y
+	POINT		51,0				;Coord. X, Coord. Y
+	POINT		51,2				;Coord. X, Coord. Y
+	POINT		-51,0				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         308,   8, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         316,  34, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         301,  51, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         321,  69, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         298,  85, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         331,  90, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "ARBOL01EXP1",98,159,0,214,4,6			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-51,-2				;Coord. X, Coord. Y
+	POINT		51,0				;Coord. X, Coord. Y
+	POINT		51,2				;Coord. X, Coord. Y
+	POINT		-51,0				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE          -2, -99, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE           6, -73, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE          -9, -56, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE          11, -38, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         -12, -22, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE          21, -17, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "ARBOL03EXP1",134,462,0,214,4,6			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-51,-2				;Coord. X, Coord. Y
+	POINT		51,0				;Coord. X, Coord. Y
+	POINT		51,2				;Coord. X, Coord. Y
+	POINT		-51,0				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE          34,  96, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE          42, 122, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE          27, 139, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE          47, 157, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE          24, 173, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE          57, 178, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "ARBOL15EXP1",100,786,0,214,4,6			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-51,-2				;Coord. X, Coord. Y
+	POINT		51,0				;Coord. X, Coord. Y
+	POINT		51,2				;Coord. X, Coord. Y
+	POINT		-51,0				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE           0, 304, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE           8, 330, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE          -7, 347, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE          13, 365, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         -10, 381, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE          23, 386, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "ARBOL14EXP1",200,1033,0,214,4,6			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-51,-2				;Coord. X, Coord. Y
+	POINT		51,0				;Coord. X, Coord. Y
+	POINT		51,2				;Coord. X, Coord. Y
+	POINT		-51,0				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         100, 463, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         108, 489, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE          93, 506, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         113, 524, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE          90, 540, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         123, 545, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "ARBOL06EXP1",983,423,0,214,4,6			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-51,-2				;Coord. X, Coord. Y
+	POINT		51,0				;Coord. X, Coord. Y
+	POINT		51,2				;Coord. X, Coord. Y
+	POINT		-51,0				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         883,  71, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         891,  97, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         876, 114, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         896, 132, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         873, 148, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         906, 153, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "ARBOL10EXP1",721,1159,0,214,4,6			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-51,-2				;Coord. X, Coord. Y
+	POINT		51,0				;Coord. X, Coord. Y
+	POINT		51,2				;Coord. X, Coord. Y
+	POINT		-51,0				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         621, 544, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         629, 570, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         614, 587, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         634, 605, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         611, 621, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         644, 626, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "ARBOL11EXP1",663,1254,0,214,4,6			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-51,-2				;Coord. X, Coord. Y
+	POINT		51,0				;Coord. X, Coord. Y
+	POINT		51,2				;Coord. X, Coord. Y
+	POINT		-51,0				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         563, 605, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         571, 631, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         556, 648, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         576, 666, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         553, 682, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         586, 687, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "ARBOL09EXP1",812,1209,0,174,4,7			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-59,-2				;Coord. X, Coord. Y
+	POINT		60,-2				;Coord. X, Coord. Y
+	POINT		60,0				;Coord. X, Coord. Y
+	POINT		-58,1				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         711, 604, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         693, 612, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         725, 613, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         743, 622, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         689, 631, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         745, 639, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         712, 645, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "ARBOL08EXP1",989,1002,0,174,4,7			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-59,-2				;Coord. X, Coord. Y
+	POINT		60,-2				;Coord. X, Coord. Y
+	POINT		60,0				;Coord. X, Coord. Y
+	POINT		-58,1				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         888, 471, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         870, 479, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         902, 480, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         920, 489, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         866, 498, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         922, 506, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         889, 512, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "ARBOL07EXP1",827,791,0,174,4,7			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-59,-2				;Coord. X, Coord. Y
+	POINT		60,-2				;Coord. X, Coord. Y
+	POINT		60,0				;Coord. X, Coord. Y
+	POINT		-58,1				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         726, 335, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         708, 343, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         740, 344, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         758, 353, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         704, 362, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         760, 370, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         727, 376, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "ARBOL12EXP1",541,903,0,174,4,7			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-59,-2				;Coord. X, Coord. Y
+	POINT		60,-2				;Coord. X, Coord. Y
+	POINT		60,0				;Coord. X, Coord. Y
+	POINT		-58,1				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         440, 407, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         422, 415, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         454, 416, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         472, 425, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         418, 434, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         474, 442, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         441, 448, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "ARBOL13EXP1",345,1449,0,174,4,7			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-59,-2				;Coord. X, Coord. Y
+	POINT		60,-2				;Coord. X, Coord. Y
+	POINT		60,0				;Coord. X, Coord. Y
+	POINT		-58,1				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         244, 758, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         226, 766, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         258, 767, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         276, 776, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         222, 785, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         278, 793, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         245, 799, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "ARBOL04EXP1",271,150,0,174,4,7			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-59,-2				;Coord. X, Coord. Y
+	POINT		60,-2				;Coord. X, Coord. Y
+	POINT		60,0				;Coord. X, Coord. Y
+	POINT		-58,1				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         170, -77, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         152, -69, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         184, -68, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         202, -59, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         148, -50, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         204, -42, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         171, -36, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "ARBOL02EXP1",40,260,0,174,4,7			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-59,-2				;Coord. X, Coord. Y
+	POINT		60,-2				;Coord. X, Coord. Y
+	POINT		60,0				;Coord. X, Coord. Y
+	POINT		-58,1				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         -61,  -6, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         -79,   2, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         -47,   3, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         -29,  12, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         -83,  21, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         -27,  29, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	TILE         -60,  35, 187, 175,   0,   0, 0,"-EXPLO00.RLE","  L"
+	POLY "NONAME",197,108,0,80,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		16				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         195,   7,  18,  65,   0,   0, 0,"BAND0014.RLE","   "
+}
+}

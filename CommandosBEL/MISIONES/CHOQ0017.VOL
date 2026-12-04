@@ -1,0 +1,115 @@
+{
+;*****************************************************************************
+;* MAPA DE VOLUMENES ESTATICOS
+;*****************************************************************************
+
+MAPDIMXY 3370,1500
+MAPTABPOLYS
+{
+	POLY "NONAME",69,1681,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE           9, 935, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",722,1459,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         662, 793, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",549,1307,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         452, 719, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",1452,1799,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1309,1242, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",1605,1667,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1545, 926, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",2442,2254,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        2382,1303, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",3362,617,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        3302, 251,  68, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",3114,311,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        3054,  54, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",3318,227,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        3258,   0, 113, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",1936,2205,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1876,1272, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",2058,2315,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1998,1343, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",2352,143,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        2291,  -1, 126, 117,   0,  53, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",2245,278,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        2185,  33, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",1827,138,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1766,  -1, 126, 114,   0,  56, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",1393,297,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1333,  45, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",1464,564,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1404, 217, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",1570,443,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1510, 139, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",3006,2113,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        2946,1213, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",3159,2209,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        3099,1274, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",3355,2005,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        3295,1143,  76, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",652,2238,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         592,1293, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",1230,2327,0,146,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1170,1350, 126, 152,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",1056,2257,0,56,6,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-1,-38				;Coord. X, Coord. Y
+	POINT		26,-20				;Coord. X, Coord. Y
+	POINT		32,17				;Coord. X, Coord. Y
+	POINT		10,38				;Coord. X, Coord. Y
+	POINT		-14,35				;Coord. X, Coord. Y
+	POINT		-32,3				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1021,1392,  69,  86,   0,   0, 0,"ROC10009.RLE","   "
+	POLY "NONAME",974,2233,0,41,5,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		1,-17				;Coord. X, Coord. Y
+	POINT		25,0				;Coord. X, Coord. Y
+	POINT		12,17				;Coord. X, Coord. Y
+	POINT		-18,28				;Coord. X, Coord. Y
+	POINT		-26,14				;Coord. X, Coord. Y
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         934,1386,  79,  80,   0,   0, 0,"ROC10000.RLE","   "
+}
+}

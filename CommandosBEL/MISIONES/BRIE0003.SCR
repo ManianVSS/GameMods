@@ -1,0 +1,93 @@
+****************  HUIDA EN LANCHA  ********************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTBLENDFADE #BR03_01.BMP $10
+0 STARTWAVEM #MBR03.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+600 STARTWAVE #B03H.WAV 
+0 STARTBLENDFADE #BR03_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B03B.WAV
+0 STARTBLENDFADE #BR03_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR03_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************        PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #2
+0 SETPOS #B COMANDO
+0 VIDEO #1
+0 STARTWAVE #B03T01.WAV %Your position is south of the enemy HQ.
+0 STARTZOOM #1 N
+0 WAITZOOM
+0 WAITWAVE
+****************        PASO 2     ********************
+0 STARTWAVE #B03T02.WAV %Some support equipment has been parachuted to you. Unfortunately, it has touched ground too far to the north.
+0 STARTGOTO #[3984 376]
+0 WAITGOT0
+0 STARTZOOM #2 M
+0 WAITWAVE
+****************        PASO 3     ********************
+0 STARTWAVE #B03T03.WAV %You must get there and take that material. Remember each piece of equipment can be handled only by the man able to use it.
+0 WAITZOOM
+35 STARTGOTO #B CAJABOMBA $35
+0 WAITGOTO
+0 STARTGOTO #B METRALLETA $35
+0 WAITGOTO
+0 STARTGOTO #B BALASFRANCOTIRADOR $35
+0 WAITGOTO
+0 STARTZOOM #1 M
+0 WAITWAVE
+****************        PASO 4     ********************
+0 STARTWAVE #B03T04.WAV %You'll attack the villa and cause as much damage as possible.
+0 STARTGOTO #B JEFATURA $50
+0 WAITGOTO
+0 WAITWAVE
+****************        PASO 5     ********************
+0 STARTWAVE #B03T05.WAV %Then  you'll capture the patrol boat and escape northwards by sea.
+0 STARTGOTO #[919 1129] $50
+0 WAITGOTO
+0 STARTGOTO #[466 1129]
+0 WAITGOTO
+0 STARTGOTO #[466 697] $50
+0 WAITGOTO
+0 WAITWAVE
+****************        PASO 6     ********************
+0 STARTWAVE #B03T06.WAV %Remember you are outnumbered by far. If I was you, I'd try to block the enemy's movements and keep them divided.
+0 SETPOS #B BANPE1_ENTRADA
+29 STARTGOTO #B BANPE_ESTATUA $29
+0 WAITGOTO
+0 STARTGOTO #B BAP1_HOTEL $29
+0 WAITGOTO
+0 STARTGOTO #B AMETRALLADOR $29
+0 WAITGOTO
+0 STARTGOTO #B BANDERA $29
+0 WAITGOTO
+0 WAITWAVE
+****************        PASO 7     ********************
+0 STARTWAVE #B03T07.WAV %You can do it by capturing a lorry and setting fire to it at the inner entrance. This way you will create a fire barrier behind you. The lorry can be ambushed by bringing the train to a standstill at the crossroads.
+0 STARTZOOM #1.78 M
+0 STARTGOTO #B ARCO $150
+0 WAITGOTO
+0 STARTGOTO #[2289 816]
+0 WAITGOTO
+0 STARTGOTO #[2815 981]
+0 WAITGOTO
+0 STARTGOTO #[3267 868]
+0 WAITGOTO
+0 STARTGOTO #[3681 1105]
+0 WAITGOTO
+0 STARTZOOM #0.8 M
+0 WAITWAVE
+****************        PASO 8     ********************
+0 STARTWAVE #B03T08.WAV %That will be all. Good luck, officer.
+0 WAITZOOM
+0 WAITWAVE
+**************** FINAL *******************

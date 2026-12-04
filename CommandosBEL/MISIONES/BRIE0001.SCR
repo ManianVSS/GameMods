@@ -1,0 +1,87 @@
+*************** ANTENA DE RADIO ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTVIDEO #H_NORU.AVI
+0 WAITVIDEO
+0 BREAK
+0 STARTFADEOUT
+0 WAITFADE
+0 STARTBLENDFADE #BR01_01.BMP $10
+0 STARTWAVEM #MBR01.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+600 STARTWAVE #B01H.WAV 
+0 STARTBLENDFADE #BR01_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B01B.WAV
+0 STARTBLENDFADE #BR01_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR01_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************        PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #0.8
+0 SETPOS #[407 622]
+0 VIDEO #1
+0 STARTWAVE #B01T01.WAV %Welcome to Norway, officer. Let's get to the point. 
+0 STARTZOOM #1 M
+0 WAITZOOM
+0 WAITWAVE
+****************        PASO 2     ********************
+0 STARTWAVE #B01T02.WAV %I want the relay station in this small island knocked down.
+0 STARTGOTO #B RADIOEXP
+0 WAITGOTO
+0 WAITWAVE
+****************        PASO 3     ********************
+0 STARTWAVE #B01T03.WAV %The first problem is, your three men have landed at different points: the green beret,
+0 STARTGOTO #B COMANDO
+0 WAITGOTO
+0 STARTZOOM #1.8 L
+0 WAITWAVE
+****************        PASO 4     ********************
+0 STARTWAVE #B01T04.WAV %the driver,
+0 STARTGOTO #B CONDUC
+0 WAITGOTO
+0 WAITWAVE
+****************        PASO 5     ********************
+0 STARTWAVE #B01T05.WAV %and the marine. 
+0 STARTGOTO #B LANCHERO $20
+0 WAITGOTO
+0 WAITWAVE
+****************        PASO 6     ********************
+0 STARTWAVE #B01T06.WAV %First, establish a meeting point and make each man get there. At that point, the marine will take them across to the island. Capture some kind of boat for that purpose.
+0 STARTZOOM #0.75 L
+0 STARTGOTO #[472 1057]$100
+0 WAITGOTO
+0 STARTGOTO #[608 486]
+0 WAITGOTO
+0 WAITZOOM
+0000
+0 WAITWAVE
+****************        PASO 7     ********************
+0 STARTWAVE #B01T07.WAV %Once there, find a way to blow up the station. There are some fuel barrels that can be useful. The green beret can handle them.
+\\nTHE GREEN BERET CAN HANDLE THEM.
+0 STARTZOOM #1 N
+0 STARTGOTO #B RADIOEXP $30
+0 WAITGOTO
+0 STARTGOTO #B BARRIL4 $17
+0 WAITGOTO
+0 STARTGOTO #B BARRIL1 $17
+0 WAITGOTO
+0 STARTGOTO #B BARRIL2 $17
+0 WAITGOTO
+0 STARTGOTO #B BARRIL5 $17
+0 WAITGOTO
+0 WAITZOOM
+0 WAITWAVE
+****************        PASO 8     ********************
+0 STARTWAVE #B01T08.WAV %That's all. Ah, officer... I understand this will be your first mission in enemy territory. Please be careful. There is a real enemy out there. Thank you.
+0 STARTZOOM #0.1 M
+0 WAITWAVE
+**************** FINAL *******************

@@ -1,0 +1,76 @@
+*************** AERODROMO ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTBLENDFADE #BR10_01.BMP $10
+0 STARTWAVEM #MBR01.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+600 STARTWAVE #B10H.WAV 
+0 STARTBLENDFADE #BR10_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B10B.WAV
+0 STARTBLENDFADE #BR10_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR10_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************     PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #1.7
+0 SETPOS #[259 1134]
+0 VIDEO #1
+0 STARTWAVE #B10T01.WAV %Well, officer. This will be your starting point.
+20 STARTGOTO #B ARTIFIC $12
+0 WAITGOTO
+0 STARTZOOM #2 N
+0 WAITZOOM
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTWAVE #B10T02.WAV %You will recover McRae,
+0 STARTGOTO #B PILOTO $10
+0 WAITGOTO
+0 STARTZOOM #1 R
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #B10T03.WAV %and destroy the bomb store to the south of the base.
+0 STARTGOTO #[1031 2490]
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTWAVE #B10T04.WAV %Should you consider useful to capture a tank... take care. Right now, this is the only unoccupied one.
+0 STARTZOOM #1.6 N
+0 STARTGOTO #B TANQUE_4 $10
+0 WAITGOTO
+0 STARTGOTO #B TANQUE_2 $10
+0 WAITGOTO
+0 STARTGOTO #[1728 2281] $10
+0 WAITGOTO
+0 STARTGOTO #B TANQUE_AL
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 5     ********************
+0 STARTWAVE #B10T05.WAV %To get away, you'll take a Junkers 52 in the nearby airfield. McRae can pilot it.
+0 STARTGOTO #[877 2032] $10
+0 WAITGOTO
+0 STARTZOOM #1 R
+0 STARTGOTO #B JUNKER
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 6     ********************
+75 STARTWAVE #B10T06.WAV %Ah... If you find time to wreck some of those Stukas, you'll make me very happy. Dismissed.
+0 STARTGOTO #B STUKA01 $10
+0 WAITGOTO
+0 STARTGOTO #B STUKA02 $10
+0 WAITGOTO
+0 STARTGOTO #B JUNKER $10
+0 WAITGOTO
+****************      PASO 7     ********************
+0 STARTZOOM #0.65 M
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

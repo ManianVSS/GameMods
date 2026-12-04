@@ -1,0 +1,39 @@
+*************** MISIÓN DE ENTRENAMIENTO: ESPÍA ******************
+****************     PASO 1     ********************
+0 STARTWAVEM #MBR03.WAV
+0 VIDEO #0
+0 SETZOOM #1.8
+0 SETPOS #B ESPIA
+0 VIDEO #1
+0 STARTWAVE #TU06B01.WAV %OK officer. Ready to practice using your Spy? If not, select the appropriate Theory session. Otherwise... go ahead!
+0 WAITZOOM
+0 STARTZOOM #1 M
+0 WAITZOOM
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTZOOM #2.5 R
+0 STARTWAVE #TU06B02.WAV %I want you to get a German uniform,
+0 STARTGOTO #B UNIFORME $25
+0 WAITGOTO
+0 STARTZOOM #1.7 R
+0 WAITZOOM
+0 WAITWAVE
+****************     PASO 3    ********************
+0 STARTWAVE #TU06B03.WAV %eliminate all enemy soldiers,
+0 STARTGOTO #B BANPE2_NICIO $10
+0 WAITGOTO
+0 STARTGOTO #B BAP1_CAMP1 $10
+0 WAITGOTO
+0 STARTGOTO #B BANPE2_CAMP $10
+0 WAITGOTO
+0 STARTGOTO #B BAP2_PARTE3_2 $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTWAVE #TU06B04.WAV %and go to the end point. Understood? Let's go!
+0 STARTGOTO #[780 757] $20
+0 WAITGOTO
+0 STARTZOOM #0.5 N
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

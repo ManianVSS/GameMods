@@ -1,0 +1,17 @@
+DATE Sep 4, 1944
+PLAC Bridge over the Maas river, north of Liege
+TITL Stop Wildfire
+ABST Avoid the blow-up of a bridge north of Liege
+GOAL Neutralize the enemy engineers who can blow up the bridge and escape
+0000 - There are four enemy sappers which may activate one charge each
+0001
+0002 - All of them are watching each other
+0003
+0004 - If they see anything suspicious, they will detonate their charges
+0005   and thus blow up the bridge
+0006
+0007 - Your men should neutralize the enemy sappers almost simultaneously
+0008
+0009 - Once the sappers have been liquidated, escape using the truck
+0010   in the southeastern area
+0011 %k#end of text marker

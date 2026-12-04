@@ -1,0 +1,62 @@
+{
+;*****************************************************************************
+;* MAPA DE VOLUMENES ESTATICOS
+;*****************************************************************************
+
+MAPDIMXY 3000,3000
+MAPTABPOLYS
+{
+	POLY "NONAME",83,2534,0,143,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE          23,1484, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",166,2921,0,143,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         106,1733, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",276,2789,0,143,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         216,1648, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",672,3379,0,143,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         612,2027, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",671,2624,0,143,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         611,1542, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",1646,2126,0,143,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1586,1222, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",337,1474,0,143,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         277, 803, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",62,2194,150,143,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE           2,1153, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",392,2435,150,143,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         332,1308, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",529,2513,150,143,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         469,1358, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",876,2000,57,143,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         816,1099, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",1597,1887,57,143,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1537,1026, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+	POLY "NONAME",1240,2005,57,143,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1180,1102, 126, 170,   0,   0, 0,"ARBL0000.RLE","   "
+}
+}

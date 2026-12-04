@@ -1,0 +1,18 @@
+      .VARIABLES [ PPUNTOBAJO PPUNTOALTO ]
+      .BANDO NEUTRAL
+      .LISTAS [ CHOC SELE ]
+      .TIP 0ESC
+      .ACCIONES [
+        [
+          acEscala
+          [
+            .DESENRROLLADA 1
+            .PUNTOBAJO $PUNTOBAJO
+            .PUNTOALTO $PUNTOALTO
+            .CARISMA 100
+          ]
+        ]
+      ]
+      .XYZ [ 0 0 0 ]
+      .ANGULO 0
+      .MASA 0

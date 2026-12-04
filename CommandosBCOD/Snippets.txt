@@ -1,3 +1,5 @@
+quickbms ..\DirExtractor.bms "E:\SteamLibrary\steamapps\common\Commandos Behind Enemy Lines\WARGAME.DIR" COMBEL
+
         [
           auDisparar
           [

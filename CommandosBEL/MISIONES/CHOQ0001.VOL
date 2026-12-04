@@ -1,0 +1,116 @@
+{
+;*****************************************************************************
+;* MAPA DE VOLUMENES ESTATICOS
+;*****************************************************************************
+
+MAPDIMXY 1828,1490
+MAPTABPOLYS
+{
+	POLY "NONAME",1182,1812,0,154,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		4				;Radio
+	TILE        1134,1038,  68, 140,   0,   0, 0,"ARBO0000.RLE","   "
+	POLY "NONAME",1397,1516,0,92,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		3				;Radio
+	TILE        1351, 882,  79, 115,   0,   0, 0,"ARBO0002.RLE","   "
+	POLY "ARBOL12",126,1452,0,158,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE          87, 789,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE          92, 791,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "NONAME",152,815,0,22,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		21				;Radio
+	TILE         122, 499,  50,  38,   0,   0, 0,"ROCT0000.RLE","   "
+	POLY "NONAME",94,398,0,22,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		21				;Radio
+	TILE          64, 231,  50,  38,   0,   0, 0,"ROCT0000.RLE","   "
+	POLY "NONAME",473,1815,0,19,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		20				;Radio
+	TILE         452,1145,  46,  38,   0,   0, 0,"ROCA0002.RLE","X  "
+	POLY "NONAME",784,2076,0,24,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		18				;Radio
+	TILE         770,1308,  36,  44,   0,   0, 0,"ROCA0001.RLE","X  "
+	POLY "NONAME",805,2091,0,13,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		14				;Radio
+	TILE         786,1324,  48,  50,   0,   0, 0,"ROCA0000.RLE","X  "
+	POLY "NONAME",869,1263,0,100,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		4				;Radio
+	TILE         823, 717,  79, 115,   0,   0, 0,"ARBO0002.RLE","   "
+	POLY "ARBOL08",927,1297,0,165,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		3				;Radio
+	TILE         887, 689,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE         892, 691,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "NONAME",397,363,0,154,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		4				;Radio
+	TILE         349, 107,  68, 140,   0,   0, 0,"ARBO0000.RLE","   "
+	POLY "ARBOL01",77,118,0,163,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		4				;Radio
+	TILE          38, -68,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE          43, -66,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "NONAME",1181,2148,0,98,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		4				;Radio
+	TILE        1135,1286,  79, 115,   0,   0, 0,"ARBO0002.RLE","   "
+	POLY "ARBOL06",1175,451,0,159,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		4				;Radio
+	TILE        1135, 145,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE        1140, 148,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL14",60,2283,0,163,0,0			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		3				;Radio
+	POLY "ARBOL03",354,549,0,159,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE         314, 208,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE         319, 210,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "NONAME",1668,1874,0,154,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		4				;Radio
+	TILE        1620,1078,  68, 140,   0,   0, 0,"ARBO0000.RLE","   "
+	POLY "ARBOL07",1355,808,0,163,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		3				;Radio
+	TILE        1315, 375,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE        1320, 377,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL09",1170,1513,0,159,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		3				;Radio
+	TILE        1130, 828,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE        1135, 830,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL02",329,197,0,166,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		4				;Radio
+	TILE         292, -18,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE         297, -16,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL04",346,831,0,162,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE         306, 390,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE         311, 392,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL05",585,718,0,165,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE         545, 316,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE         550, 318,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL11",387,1267,0,168,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE         347, 669,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE         352, 671,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL10",1646,1496,0,160,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		4				;Radio
+	TILE        1606, 817,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE        1611, 820,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL15",573,2212,1,159,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE         533,1276,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE         538,1278,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL10",1721,2119,0,160,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE        1681,1218,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE        1686,1221,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL10",1742,285,0,160,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		4				;Radio
+	TILE        1702,  39,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE        1707,  42,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL10",1511,452,0,160,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		7				;Radio
+	TILE        1471, 146,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE        1476, 149,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL10",545,232,0,160,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	TILE         505,   5,  78, 156,   0,   0, 0,"ARBO0001.RLE","   "
+	TILE         510,   8,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "NONAME",1011,1300,0,150,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		7				;Radio
+	TILE         989, 711,  42, 134,   0,   0, 0,"ALAR0000.RLE","   "
+}
+}

@@ -1,0 +1,58 @@
+*************** PRISIONEROS ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTBLENDFADE #BR17_01.BMP $10
+0 STARTWAVEM #MBR02.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+1000 STARTWAVE #B17H.WAV 
+0 STARTBLENDFADE #BR17_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR17_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B17B.WAV
+0 STARTBLENDFADE #BR17_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************     PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #2
+0 SETPOS #B COMMANDO
+0 VIDEO #1
+30 STARTWAVE #B17T01.WAV %Your orders are simple, officer. Free Gilbert and his men...
+0 STARTZOOM #1 N
+20 STARTGOTO #B PRESO $12
+0 WAITGOTO
+0 WAITZOOM
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTWAVE #B17T02.WAV %...and lead them to the friendly truck that will be waiting for you.
+0 STARTGOTO #[298 556]
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #B17T04.WAV %Please note there is a mobile bridge near the camp's main entry. It can be operated by means of the lever in the North bank.
+0 STARTGOTO #[1076 659] 
+0 WAITGOTO
+0 STARTGOTO #[311 1374] 
+0 WAITGOTO
+0 STARTGOTO #[377 1976] 
+0 WAITGOTO
+0 STARTZOOM #2.7
+0 STARTGOTO #[354 1808] 
+0 WAITGOTO
+0 WAITZOOM
+0 STARTZOOM #1 R
+0 WAITZOOM
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTWAVE #B17T05.WAV %That will be all, officer. Thank you.
+0 STARTZOOM #0.7 
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

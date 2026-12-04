@@ -1,0 +1,21 @@
+{
+;*****************************************************************************
+;* MAPA DE VOLUMENES ESTATICOS
+;*****************************************************************************
+
+MAPDIMXY 2660,3000
+MAPTABPOLYS
+{
+	POLY "NONAME",1710,1029,0,30,7,3			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-38,-45				;Coord. X, Coord. Y
+	POINT		38,-38				;Coord. X, Coord. Y
+	POINT		65,-16				;Coord. X, Coord. Y
+	POINT		48,24				;Coord. X, Coord. Y
+	POINT		-4,52				;Coord. X, Coord. Y
+	POINT		-53,11				;Coord. X, Coord. Y
+	POINT		-66,-31				;Coord. X, Coord. Y
+	TILE        1646, 610,  50,  62,   0,   0, 0,"ALMB0007.RLE","   "
+	TILE        1724, 615,  50,  62,   0,   0, 0,"ALMB0007.RLE","   "
+	TILE        1682, 632,  50,  62,   0,   0, 0,"ALMB0007.RLE","X  "
+}
+}

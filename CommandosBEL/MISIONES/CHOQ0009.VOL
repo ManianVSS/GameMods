@@ -1,0 +1,90 @@
+{
+;*****************************************************************************
+;* MAPA DE VOLUMENES ESTATICOS
+;*****************************************************************************
+
+MAPDIMXY 2300,1750
+MAPTABPOLYS
+{
+	POLY "NONAME",1347,480,0,49,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		2				;Radio
+	TILE        1346, 271,   5,  41,   0,   0, 0,"CSA10002.RLE","   "
+	POLY "NONAME",1017,989,0,49,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		2				;Radio
+	TILE        1016, 598,   5,  41,   0,   0, 0,"CSA10002.RLE","X  "
+	POLY "NONAME",1973,421,0,26,5,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		1,-11				;Coord. X, Coord. Y
+	POINT		16,-3				;Coord. X, Coord. Y
+	POINT		12,11				;Coord. X, Coord. Y
+	POINT		-3,11				;Coord. X, Coord. Y
+	POINT		-16,0				;Coord. X, Coord. Y
+	TILE        1957, 235,  41,  45,   0,   0, 0,"CHUM0000.RLE","   "
+	POLY "NONAME",1288,539,0,49,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		2				;Radio
+	TILE        1287, 309,   5,  41,   0,   0, 0,"CSA10002.RLE","   "
+	POLY "NONAME",597,1401,0,18,4,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-13,-21				;Coord. X, Coord. Y
+	POINT		19,11				;Coord. X, Coord. Y
+	POINT		11,23				;Coord. X, Coord. Y
+	POINT		-21,-9				;Coord. X, Coord. Y
+	TILE         572, 879,  41,  35,   0,   0, 0,"MDST0006.RLE","   "
+	POLY "NONAME",569,1412,0,13,4,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-15,-16				;Coord. X, Coord. Y
+	POINT		17,-7				;Coord. X, Coord. Y
+	POINT		13,16				;Coord. X, Coord. Y
+	POINT		-17,7				;Coord. X, Coord. Y
+	TILE         553, 891,  34,  26,   0,   0, 0,"BIDO0000.RLE","X  "
+	POLY "NONAME",1896,1108,100,47,4,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-2,-1				;Coord. X, Coord. Y
+	POINT		3,2				;Coord. X, Coord. Y
+	POINT		-2,6				;Coord. X, Coord. Y
+	POINT		-5,2				;Coord. X, Coord. Y
+	TILE        1893, 597,   5,  41,   0,   0, 0,"CSA10002.RLE","   "
+	POLY "NONAME",1900,1235,132,56,4,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		0,-8				;Coord. X, Coord. Y
+	POINT		6,3				;Coord. X, Coord. Y
+	POINT		1,8				;Coord. X, Coord. Y
+	POINT		-6,0				;Coord. X, Coord. Y
+	TILE        1893, 660,  20,  35,   0,  14, 0,"DESI0008.RLE","X  "
+	POLY "NONAME",1920,1257,132,56,4,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		0,-8				;Coord. X, Coord. Y
+	POINT		6,3				;Coord. X, Coord. Y
+	POINT		1,8				;Coord. X, Coord. Y
+	POINT		-6,0				;Coord. X, Coord. Y
+	TILE        1911, 676,  20,  35,   0,  14, 0,"DESI0008.RLE","X  "
+	POLY "NONAME",1949,1145,108,178,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		4				;Radio
+	TILE        1945, 514,   9, 128,   0,   0, 0,"MAST0000.RLE","   "
+	POLY "NONAME",659,245,1,41,4,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		12,-14				;Coord. X, Coord. Y
+	POINT		14,10				;Coord. X, Coord. Y
+	POINT		-4,16				;Coord. X, Coord. Y
+	POINT		-19,0				;Coord. X, Coord. Y
+	TILE         638, 123,  41,  45,   0,   0, 0,"CHUM0000.RLE","   "
+	POLY "NONAME",1963,1126,100,50,4,0			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	POINT		-25,-29				;Coord. X, Coord. Y
+	POINT		14,-11				;Coord. X, Coord. Y
+	POINT		-16,18				;Coord. X, Coord. Y
+	POINT		-26,6				;Coord. X, Coord. Y
+	POLY "NONAME",1986,1162,100,69,0,0			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		38				;Radio
+	POLY "NONAME",1313,2164,0,30,0,0			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		21				;Radio
+	POLY "NONAME",1096,1949,0,30,0,0			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		17				;Radio
+	POLY "NONAME",997,1859,0,30,0,0			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		32				;Radio
+	POLY "NONAME",1797,2425,0,32,0,0			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		39				;Radio
+	POLY "NONAME",2160,2258,0,32,0,0			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		32				;Radio
+	POLY "NONAME",1924,2064,0,54,0,0			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		19				;Radio
+	POLY "NONAME",795,1647,0,24,0,0			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		17				;Radio
+	POLY "NONAME",1081,1071,0,45,0,0			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		17				;Radio
+	POLY "NONAME",30,1631,0,46,0,0			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		20				;Radio
+}
+}

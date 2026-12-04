@@ -1,0 +1,55 @@
+*************** CAÑON LEOPOLDO ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTBLENDFADE #BR06_01.BMP $10
+0 STARTWAVEM #MBR03.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+600 STARTWAVE #B06H.WAV 
+0 STARTBLENDFADE #BR06_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B06B.WAV
+0 STARTBLENDFADE #BR06_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR06_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************        PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #2
+0 SETPOS #B COMANDO
+0 VIDEO #1
+0 STARTWAVE #B06T01.WAV %Officer, there isn't much to say. You'll approach the zone from the northwest,
+0 STARTZOOM #1 L
+0 WAITZOOM
+0 WAITWAVE
+****************        PASO 2     ********************
+0 STARTWAVE #B06T02.WAV %find some way to gain access to the cannon,
+0 STARTGOTO #[1279 652] $8
+0 WAITGOTO
+0 STARTGOTO #[1597 395] $8
+0 WAITGOTO
+0 STARTGOTO #[644 444] $8
+0 WAITGOTO
+0 WAITWAVE
+****************        PASO 3     ********************
+0 STARTWAVE #B06T03.WAV %and render it useless.
+0 STARTGOTO #[2439 878] $25
+0 WAITGOTO
+****************        PASO 4     ********************
+0 STARTWAVE #B06T04.WAV %Then a truck will pick you up at the Northeast.
+0 STARTGOTO #[2626 228] $25
+0 WAITGOTO
+0 STARTGOTO #[2439 878]
+0 WAITWAVE
+****************        PASO 4     ********************
+0 STARTZOOM #0.6 M
+0 STARTWAVE #B06T05.WAV %That's all I can say. That cannon must never fire again. Please be careful.
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

@@ -84,7 +84,7 @@
       ]
     ]
   ]
-  .XY [ 482 1835 ]
+  .XY [ 100 100 ]
   .PATRULLAS [ 
     [ 
       .TOKEN PAT_INICIO_SUR
@@ -1763,7 +1763,7 @@
       .SEHUNDE 1
       .CONTENEDOR 1
       .NOAGACHA 0
-      .XYZ [ 484 2929 0 ]
+      .XYZ [ 184 129 0 ]
       .ELEMENTOS [ 
         [ 
           .CLASS MACRO
@@ -1802,7 +1802,7 @@
       .CLASS BICHOALIADO
       .TOKEN COMANDO
       .BANDO ALIADO
-      .XYZ [ 448 2955 0 ]
+      .XYZ [ 148 135 0 ]
       .ANGULO 90
       .VOLCOLISION [ CILINDRO [ .R 10 .H 40 ] ]
       .LISTAS [ EJEC CHOC VISI SELE ]
@@ -1865,74 +1865,7 @@
         ]
       ]
       .NOAGACHA 0
-    ]
-    [
-      .CLASS BICHOALIADO
-      .BANDO ALIADO
-      .TOKEN ESPIA
-      .LISTAS [ EJEC CHOC VISI SELE ]
-      .VOLCOLISION [ CILINDRO [ .R 10 .H 40 ] ]
-      .MASA 100
-      .GRAPH [ .RENDERVOL [ CILINDRO [ .R 10 .H 40 ] ] .ANIM ESPIA ]
-      .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
-      .ACCIONES [
-        [ AcMuerte [ .CARISMA 999 ] ]
-        [
-              acUsaHab
-              [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
-            ]
-        [ AcDetenido [ .CARISMA 100 ] ]
-        [ AuUsar [ .CARISMA 200 ] ]
-        [ AuCoger [ .CARISMA 200 ] ]
-        [ AuBeHome [ .CARISMA 200 ] ]
-        [
-          auUsarVehiculo
-          [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
-        ]
-        [ AuEscalar [ .CARISMA 200 .ESCALAMUROS NO ] ]
-        [ AuQuitaUniforme [ .CARISMA 200 ] ]
-        [ AuGoTo [ .CARISMA 200 ] ]
-        [
-          AuDisparar
-          [
-            .CARISMA 200            
-            .ARMAS [ PISTOLA PIEDRA ESCOPETA METRALLETA MIRILLA GRANADA ARPON ]
-            .PIEDRAS 50
-            .MUNMIRILLA 35
-            .GRANADAS 100            
-            .MUNMETRA 50
-          ]
-        ]
-        [
-          AcSerEspia
-          [
-            .CARISMA 1
-            .EMPIEZADISFRAZADO 0
-            .DISFRAZ ESPIAA
-            .INSIGNIA 0
-            .PRECARGAANMS [ ESPIAA3 ESPIAA5 ESPIAA ESPIAA7 ]
-          ]
-        ]
-        [
-          AuJeringar
-          [ .CARISMA 200 .TIPOJERINGA LETAL .DOSIS 5 ]
-        ]
-        [ AuDisfraz [ .CARISMA 200 ] ]
-        [ AuGarfio [ .CARISMA 200 .ESPIADES NO ] ]
-        [ AuInsignia [ .CARISMA 200 .USOS 8 ] ]
-        [ AuEsposas [ .CARISMA 200 ] ]
-        [ AuQuieto [ .CARISMA 200 ] ]
-        [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
-        [ AuTabaco [ .CARISMA 200 ] ]
-        [ AutomarControlAleman [ .CARISMA 200 ] ]        
-        [ AuCachiporra [ .CARISMA 200 ] ]
-      ]
-      .SEHUNDE 1
-      .CONTENEDOR 1
-      .XYZ [ 484 2951 0 ]
-      .ANGULO 45
-      .NOAGACHA 0
-    ]
+    ]    
     [ 
       .CLASS BICHOALIADO
       .BANDO ALIADO
@@ -1979,7 +1912,7 @@
       .SEHUNDE 1
       .CONTENEDOR 1
       .NOAGACHA 0
-      .XYZ [ 512 2951 0 ]
+      .XYZ [ 200 148 0 ]
     ]
     [ 
       .CLASS MACRO
@@ -4385,41 +4318,12 @@
             [ .TOKEN IT_ESPOSAS ]
           ]
         ]
-      ]
-      [
-        SUBINTERFACEALIADO
-        [
-          .TOKEN ESPIA
-          .ITEMS [
-            [ .TOKEN IT_MANO ]
-            [ .TOKEN IT_PISTOLA ]
-            [ .TOKEN IT_INSIGNIA .DISPONIBLE NO ]
-            [ .TOKEN IT_JERINGUILLALETAL ]
-            [ .TOKEN IT_QUITAUNIFORME ]
-            [ .TOKEN IT_ESPOSAS ]
-            [ .TOKEN IT_TABACO ]
-            [ .TOKEN IT_CONTROLALEMAN ]
-            [ .TOKEN IT_CLOROFORMO ]
-            [ .TOKEN IT_PIEDRA ]
-            [ .TOKEN IT_MP38 .DISPONIBLE NO ]
-            [ .TOKEN IT_MAUSER .DISPONIBLE NO ]
-            [ .TOKEN IT_LUGER .DISPONIBLE NO ]
-            [ .TOKEN IT_ESPIAA .DISPONIBLE NO .IDGRUPO 1 ]
-            [ .TOKEN IT_ESPIAA3 .DISPONIBLE NO .IDGRUPO 1 ]
-            [ .TOKEN IT_ESPIAA5 .DISPONIBLE NO .IDGRUPO 1 ]
-            [ .TOKEN IT_ESPIAA7 .DISPONIBLE NO .IDGRUPO 1 ]
-            [ .TOKEN IT_MIRILLA ]
-            [ .TOKEN IT_ARPON ]
-            [ .TOKEN IT_GRANADA .DISPONIBLE SI ]
-          ]
-        ]
-      ]
+      ]      
     ]
     .INFOCARAS [ 
       [ CARA [ .TOKEN COMANDO .ACCESIBLE 1 ] ]
       [ CARA [ .TOKEN FRANCOT .ACCESIBLE 1 ] ]
-      [ CARA [ .TOKEN ARTIFIC .ACCESIBLE 1 ] ]
-      [ CARA [ .TOKEN ESPIA .ACCESIBLE 1 ] ]
+      [ CARA [ .TOKEN ARTIFIC .ACCESIBLE 1 ] ]      
     ]
   ]
   .TRIPLINES [ ]

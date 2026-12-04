@@ -1,0 +1,56 @@
+*************** CAÑONES ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTBLENDFADE #BR14_01.BMP $10
+0 STARTWAVEM #MBR02.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+1000 STARTWAVE #B14H.WAV 
+0 STARTBLENDFADE #BR14_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B14B.WAV
+0 STARTBLENDFADE #BR14_MA.BMP $120
+0 WAITFADE
+0 STARTBLENDFADE #BR14_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************     PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #1.5
+0 SETPOS #[687 2389]
+0 VIDEO #1
+20 STARTWAVE #B14T01.WAV %Listen, officer. You'll approach the area from this point.
+0 STARTGOTO #B BARCA $12
+0 WAITGOTO
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTWAVE #B14T02.WAV %Then you'll knock down these four cannons,
+0 STARTZOOM #1 R
+0 STARTGOTO #[1245 1698] $2
+0 WAITGOTO
+0 STARTGOTO #[2021 1362] $2
+0 WAITGOTO
+0 STARTGOTO #[2014 811] $2
+0 WAITGOTO
+0 STARTGOTO #[937 730] $2
+0 WAITGOTO
+0 STARTZOOM #1 R
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #B14T03.WAV %take a boat, and head for the buoy.
+0 STARTGOTO #[2602 281]
+0 WAITGOTO
+0 STARTGOTO #[2602 2700]
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTWAVE #B14T04.WAV %That will be all. Don't leave a single cannon left, officer. Many men will depend on that.0 STARTGOTO #B STUKA01 $10
+0 STARTZOOM #0.3 M $20
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

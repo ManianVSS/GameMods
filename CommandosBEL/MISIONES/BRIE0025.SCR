@@ -1,0 +1,36 @@
+*************** MISIÓN DE ENTRENAMIENTO: ZAPADOR ******************
+****************     PASO 1     ********************
+0 STARTWAVEM #MBR03.WAV
+0 VIDEO #0
+0 SETZOOM #2.5
+0 SETPOS #B ARTIFIC
+0 VIDEO #1
+0 STARTWAVE #TU05B01.WAV %It seems you are an expert in the control of the Sapper. Let's see if that is so. If you are not absolutely clear on this, it is best that you select the appropriate Theory session.
+0 WAITZOOM
+0 STARTZOOM #1 M
+0 WAITZOOM
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTWAVE #TU05B02.WAV %OK. What I want you to do is to kill all enemies...
+0 STARTGOTO #B BAP2_MURO $10
+0 WAITGOTO
+0 STARTGOTO #B BAP2_PUERTA $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #TU05B03.WAV %destroy all these vehicles and structures,
+0 STARTGOTO #B FACHADA01 $8
+0 WAITGOTO
+0 STARTGOTO #B FACHADA02 $8
+0 WAITGOTO
+0 STARTGOTO #B TANQUE $8
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTWAVE #TU05B04.WAV %and get to the end point. Ready? Go ahead!
+0 STARTGOTO #[1891 737] $20
+0 WAITGOTO
+0 STARTZOOM #0.5 M
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

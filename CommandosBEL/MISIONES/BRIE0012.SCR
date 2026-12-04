@@ -1,0 +1,60 @@
+*************** PUERTO ARABE  ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTBLENDFADE #BR12_01.BMP $10
+0 STARTWAVEM #MBR01.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+600 STARTWAVE #B12H.WAV 
+0 STARTBLENDFADE #BR12_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B12B.WAV
+0 STARTBLENDFADE #BR12_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR12_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************     PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #1
+0 SETPOS #[1234 661]
+0 VIDEO #1
+20 STARTWAVE #B12T01.WAV %Listen to me, officer! The alarm is off and you are being sought. Your men are dispersed and hidden amongst the buildings.
+20 STARTGOTO #B COMANDO $20
+0 WAITGOTO
+0 STARTGOTO #[1359 83] $20
+0 WAITGOTO
+0 STARTGOTO #B ESPIA $20
+0 WAITGOTO
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTWAVE #B12T02.WAV %You must help them find their routes of escape across the roofs of the buildings.
+0 STARTGOTO #[1351 411] $20
+0 WAITGOTO
+0 STARTGOTO #[1348 984] $20
+0 WAITGOTO
+0 STARTGOTO #[523 992] $20
+0 WAITGOTO
+0 WAITWAVE
+****************     PASO 3     ********************
+45 STARTWAVE #B12T03.WAV %You will also help our informer in this building to get away.
+0 STARTGOTO #[917 308]
+0 WAITGOTO
+0 STARTZOOM #1.4 R
+0 WAITZOOM
+0 STARTZOOM #1 R
+0 WAITZOOM
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTWAVE #B12T04.WAV %And you'll regroup everybody at the point of extraction. Take care!
+0 STARTGOTO #[1351 1491]
+0 WAITGOTO
+0 STARTZOOM #0.65 M
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

@@ -1,0 +1,63 @@
+*************** DESTRUIR PUENTE ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTBLENDFADE #BR18_01.BMP $10
+0 STARTWAVEM #MBR03.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+600 STARTWAVE #B18H.WAV 
+0 STARTBLENDFADE #BR18_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B18B.WAV
+0 STARTBLENDFADE #BR18_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR18_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************     PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #2.5
+0 SETPOS #B COMANDO
+0 VIDEO #1
+0 STARTWAVE #B18T01.WAV %Well, officer, I know you are familiar with the scenery. Only this time you'll play the other role.
+0 STARTZOOM #1 N $85
+0 WAITZOOM
+0 STARTGOTO #[1907 1502]
+0 WAITGOTO
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTWAVE #B18T02.WAV %Just get there,
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #B18T03.WAV %find some explosive charge,
+0 STARTGOTO #[616 742]
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTWAVE #B18T04.WAV %place it on the bridge, and make sure it's knocked down. 
+0 STARTGOTO #[1268 1123]
+0 WAITGOTO
+0 STARTZOOM #2 R
+0 WAITZOOM
+0 STARTZOOM #1 R
+0 WAITZOOM
+0 WAITWAVE
+****************      PASO 5     ********************
+0 STARTWAVE #B18T05.WAV %A vehicle will be waiting for you at the meeting point.
+0 STARTZOOM #1 R
+0 STARTGOTO #[2466 2002] $10
+0 WAITGOTO
+0 WAITZOOM
+0 WAITWAVE
+****************      PASO 6     ********************
+0 STARTWAVE #B18T06.WAV %Good luck... and hurry up.
+0 STARTZOOM #0.7 M
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************
+

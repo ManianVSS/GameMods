@@ -1,0 +1,125 @@
+{
+;*****************************************************************************
+;* MAPA DE VOLUMENES ESTATICOS
+;*****************************************************************************
+
+MAPDIMXY 2400,1876
+MAPTABPOLYS
+{
+	POLY "ARBOL12",1891,2834,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		7				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1842,1636,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE        1855,1678,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL99",1416,2773,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1367,1597,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE        1380,1638,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL09",2274,2544,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        2225,1450,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE        2238,1492,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL10",2212,2618,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        2163,1497,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE        2176,1539,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL11",2302,2672,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		7				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        2253,1532,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE        2266,1574,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "NONAME",1378,1386,3,159,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		8				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1322, 736,  86, 160,   0,   0, 0,"POSL0000.RLE","   "
+	POLY "ARBOL02",1619,1639,1,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		7				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1571, 867,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE        1585, 908,  69, 150,   0,   0, 0,"-RUINA07.RLE","X  "
+	POLY "ARBOL03",1730,1684,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		6				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1681, 897,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE        1695, 939,  69, 150,   0,   0, 0,"-RUINA07.RLE","X  "
+	POLY "ARBOL04",1704,1782,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1655, 960,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE        1669,1001,  69, 150,   0,   0, 0,"-RUINA07.RLE","X  "
+	POLY "ARBOL05",1845,1857,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		6				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1796,1008,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE        1810,1050,  69, 150,   0,   0, 0,"-RUINA07.RLE","X  "
+	POLY "ARBOL06",2056,2033,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        2007,1121,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE        2021,1162,  69, 150,   0,   0, 0,"-RUINA07.RLE","X  "
+	POLY "ARBOL07",2144,2035,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        2095,1121,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE        2108,1162,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL08",2228,2053,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        2179,1134,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE        2192,1176,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "NONAME",1860,1604,680,171,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		6				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1823, 375,  65, 140,   0,   0, 0,"POXX0002.RLE","   "
+	POLY "NONAME",1105,1171,0,114,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		6				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1068, 653,  65, 103,   0,  37, 0,"POXX0002.RLE","   "
+	POLY "ARBOL14",1287,1137,1,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		6				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1239, 544,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE        1253, 585,  69, 150,   0,   0, 0,"-RUINA07.RLE","X  "
+	POLY "NONAME",1213,1349,0,178,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		4				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE        1210, 731,   9, 140,   0,   0, 0,"MAST0000.RLE","   "
+	POLY "ARBOL95",809,666,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		6				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         760, 243,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE         773, 284,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL93",557,225,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         508,  -2,  99, 181,   0,  38, 0,"PINO0000.RLE","X  "
+	TILE         521,   1,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL94",714,330,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		6				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         665,  27,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE         678,  68,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL97",69,2114,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE          20,1174,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE          33,1215,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL96",466,2019,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		7				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         417,1113,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE         430,1154,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "ARBOL98",31,1728,0,214,0,2			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		5				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         -18, 926,  99, 219,   0,   0, 0,"PINO0000.RLE","X  "
+	TILE          -5, 967,  69, 150,   0,   0, 0,"-RUINA07.RLE","   "
+	POLY "NONAME",814,2539,0,114,0,1			;Nombre,CentroX,CentroY,CentroZ,Altura,#vertices,#Tiles
+	RADIO		6				;Radio
+	EXTRAINFO		0,0,0,0,0,0,0,0                 ;Extra Info Bytes
+	TILE         777,1536,  65, 103,   0,  37, 0,"POXX0002.RLE","   "
+}
+}

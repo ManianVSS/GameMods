@@ -1,0 +1,84 @@
+*************** PROTEGER PUENTE  ******************
+0 VIDEO #0
+****************      HISTORIA     ********************
+0 STARTVIDEO #H_RHIN.AVI
+0 WAITVIDEO
+0 BREAK
+0 STARTFADEOUT
+0 WAITFADE
+0 STARTBLENDFADE #BR16_01.BMP $10
+0 STARTWAVEM #MBR01.WAV
+0 WAITFADE
+****************      RENDER     ********************
+0 VIDEO #0
+600 STARTWAVE #B16H.WAV 
+0 STARTBLENDFADE #BR16_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B16B.WAV
+0 STARTBLENDFADE #BR16_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR16_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************     PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #2.5
+0 SETPOS #B ESPIA
+0 VIDEO #1
+0 STARTWAVE #B16T01.WAV %Well officer, let's get to the point.
+0 STARTZOOM #1 N
+0 WAITZOOM
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTWAVE #B16T02.WAV %The enemy has placed some explosive devices in the bridge.
+0 STARTGOTO #B BOQUETE2_PUENTE $10
+0 WAITGOTO
+0 STARTGOTO #B BOQUETE_PUENTE $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #B16T03.WAV %Every one of them has one enemy sapper in charge.
+0 STARTGOTO #B INGENIERO1 $10
+0 WAITGOTO
+0 STARTGOTO #B INGENIERO2 $10
+0 WAITGOTO
+0 STARTGOTO #B INGENIERO3 $10
+0 WAITGOTO
+0 STARTGOTO #B INGENIERO4 $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTWAVE #B16T04.WAV %Their orders are to keep a close watch on each other and detonate their devices if anything suspicious happens.
+0 STARTGOTO #B INTERRUPTOR1
+0 WAITGOTO
+0 STARTZOOM #2.7 R
+0 WAITZOOM
+0 STARTGOTO #B INTERRUPTOR2 $10
+0 WAITGOTO
+0 STARTGOTO #B INTERRUPTOR3 $10
+0 WAITGOTO
+0 STARTGOTO #B INTERRUPTOR4 $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 5     ********************
+0 STARTWAVE #B16T05.WAV %Therefore, you'll have to do away with them almost simultaneously.
+0 STARTZOOM #1 R
+0 STARTGOTO #[1245 1117] $10
+0 WAITGOTO
+0 WAITZOOM
+0 WAITWAVE
+****************      PASO 6     ********************
+0 STARTWAVE #B16T06.WAV %Once you've done this, escape this way.
+0 STARTGOTO #[2466 2002] $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 6     ********************
+0 STARTWAVE #B16T07.WAV %I want that brigde intact, officer. Good luck.
+0 STARTZOOM #0.7 M
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

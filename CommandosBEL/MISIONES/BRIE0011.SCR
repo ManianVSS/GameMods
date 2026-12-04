@@ -1,0 +1,53 @@
+*************** OLEODUCTO ******************
+0 VIDEO #0
+****************        HISTORIA     ********************
+0 STARTBLENDFADE #BR11_01.BMP $10
+0 STARTWAVEM #MBR02.WAV
+0 WAITFADE
+****************        RENDER     ********************
+0 VIDEO #0
+600 STARTWAVE #B11H.WAV 
+0 STARTBLENDFADE #BR11_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B11B.WAV
+0 STARTBLENDFADE #BR11_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR11_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************     PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #1.7
+0 SETPOS #[190 719]
+0 VIDEO #1
+20 STARTWAVE #B11T01.WAV %Officer, this will be your starting position.
+0 STARTGOTO #B COMANDO $12
+0 WAITGOTO
+0 STARTZOOM #2 N
+0 WAITZOOM
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTWAVE #B11T02.WAV %And these are the four drilling rigs. Take them out...
+0 STARTGOTO #[688 1173] $5
+0 STARTZOOM #1 R
+0 WAITGOTO
+0 STARTGOTO #[2105 1042] $5
+0 WAITGOTO
+0 STARTGOTO #[2011 473] $5
+0 WAITGOTO
+0 STARTGOTO #[1765 364] $5
+0 WAITGOTO
+0 STARTZOOM #1 R
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #B11T03.WAV %...and go eastwards, where a vehicle will pick you up. That's all, officer... Good luck.
+0 STARTGOTO #[1746 931] $5
+0 WAITGOTO
+0 STARTZOOM #0.65 M
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************

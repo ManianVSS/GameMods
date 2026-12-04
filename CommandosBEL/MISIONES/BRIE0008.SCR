@@ -1,0 +1,65 @@
+*************** VARIOS DEPOSITOS ******************
+0 VIDEO #0
+****************      HISTORIA     ********************
+0 STARTVIDEO #H_AFRI.AVI
+0 WAITVIDEO
+0 BREAK
+0 STARTFADEOUT
+0 WAITFADE
+0 STARTBLENDFADE #BR08_01.BMP $10
+0 STARTWAVEM #MBR02.WAV
+0 WAITFADE
+****************      RENDER     ********************
+0 VIDEO #0
+600 STARTWAVE #B08H.WAV 
+0 STARTBLENDFADE #BR08_02.BMP $100
+0 WAITFADE
+0 WAITWAVE
+0 STARTWAVE #B08B.WAV
+0 STARTBLENDFADE #BR08_MA.BMP $100
+0 WAITFADE
+0 STARTBLENDFADE #BR08_RE.BMP 
+0 WAITFADE
+0 WAITWAVE
+0 STARTFADEOUT
+0 WAITFADE
+0 BREAK
+****************     PASO 1     ********************
+0 VIDEO #0
+0 SETZOOM #1.7
+0 SETPOS #[413 118]
+0 VIDEO #1
+0 STARTWAVE #B08T01.WAV %Well, officer, you'll start from these ruins in the Northwest.
+20 STARTGOTO #B COMANDO $12
+0 WAITGOTO
+0 STARTZOOM #2 N
+0 WAITZOOM
+0 STARTZOOM #1 N
+0 WAITZOOM
+0 WAITWAVE
+****************     PASO 2     ********************
+0 STARTWAVE #B08T02.WAV %Then you'll infiltrate the camp and blow up all the oil barrels,
+0 STARTGOTO #[209 739]
+0 WAITGOTO
+0 STARTGOTO #[842 1106]
+0 WAITGOTO
+
+0 STARTGOTO #[1105 757]
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 3     ********************
+0 STARTWAVE #B08T03.WAV %the fuel depots,
+0 STARTGOTO #[1401 947] $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 4     ********************
+0 STARTWAVE #B08T04.WAV %and this large reservoir.
+0 STARTGOTO #[1564 576] $10
+0 WAITGOTO
+0 WAITWAVE
+****************      PASO 5     ********************
+0 STARTWAVE #B08T05.WAV %Then you'll meet a friendly vehicle in the extraction point. And that will be all. Thank you very much.
+0 STARTZOOM #0.7 M
+0 WAITWAVE
+0 WAITZOOM
+**************** FINAL *******************
