@@ -186,6 +186,34 @@
         ]
         [
           .CLASS MACRO
+          .TOKEN CEPO2
+          .MACRO CEPO
+          .NIVEL TODOS
+          .XYZ [ 753 502 0 ]
+        ]
+        [
+          .CLASS MACRO
+          .TOKEN CEPO3
+          .MACRO CEPO
+          .NIVEL TODOS
+          .XYZ [ 753 502 0 ]
+        ]
+        [
+          .CLASS MACRO
+          .TOKEN CEPO4
+          .MACRO CEPO
+          .NIVEL TODOS
+          .XYZ [ 753 502 0 ]
+        ]
+        [
+          .CLASS MACRO
+          .TOKEN CEPO5
+          .MACRO CEPO
+          .NIVEL TODOS
+          .XYZ [ 753 502 0 ]
+        ]
+        [
+          .CLASS MACRO
           .TOKEN BOMBA1
           .MACRO BOMBAACT
           .NIVEL TODOS

@@ -203,7 +203,7 @@
   .PATRULLAS [ 
     [ 
       .TOKEN PAT_PUENTE
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [ 
         [ 
           .NOMBRE RUTA1
@@ -246,7 +246,7 @@
     ]
     [ 
       .TOKEN PAT_PUN
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [ 
         [ 
           .NOMBRE RUTA1

@@ -69,7 +69,7 @@
   .PATRULLAS [ 
     [ 
       .TOKEN PAT_NORTE
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [ 
         [ 
           .NOMBRE RUTA1
@@ -114,7 +114,7 @@
     ]
     [ 
       .TOKEN PAT_INICIO
-      .NSOLDIERS 3
+      .NSOLDIERS 1
       .RUTADEF [ 
         [ 
           .NOMBRE RUTA1
@@ -151,7 +151,7 @@
     ]
     [ 
       .TOKEN PAT_TANQUE
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [ 
         [ 
           .NOMBRE RUTA1
@@ -186,7 +186,7 @@
       .STARTATHOME 0
       .ANIMPAL -1
       .VIGILARDEF [ .ANGBARRIDO 50 .DEMORA 50 ]
-      .NCOLUMNS 2
+      .NCOLUMNS 1
       .XYZ [ 2288 2507 0 ]
       .JAIL CARCEL_OFICINAS
       .ANGULO 90
@@ -194,7 +194,7 @@
     ]
     [ 
       .TOKEN PAT_HUERTO
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [ 
         [ 
           .NOMBRE RUTA1
@@ -227,7 +227,7 @@
     ]
     [ 
       .TOKEN PAT_CARCEL_ESPIA
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [ 
         [ 
           .NOMBRE RUTA1
@@ -617,7 +617,7 @@
       .DISPARARCABO PISTOLA
       .DISPARARSOLDADO METRALLETA
       .XYZ [ 0 0 0 ]
-      .NCOLUMNS 3
+      .NCOLUMNS 1
       .REGENERATEPATROL 0
       .SIGUEHUELLAS 0
       .REGENERATE 0

@@ -46,7 +46,7 @@
   .PATRULLAS [
     [
       .TOKEN PAT_INICIO
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [
         [
           .NOMBRE RUTA1
@@ -96,7 +96,7 @@
     ]
     [
       .TOKEN PAT_PANTEON
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [
         [
           .NOMBRE RUTA1

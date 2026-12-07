@@ -88,7 +88,7 @@
   .PATRULLAS [ 
     [ 
       .TOKEN PAT_INICIO_SUR
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [ 
         [ 
           .NOMBRE RUTA1
@@ -128,7 +128,7 @@
     ]
     [ 
       .TOKEN PAT_CIERRA_SUR_ESQUINA
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [ 
         [ 
           .NOMBRE RUTA1
@@ -169,7 +169,7 @@
     ]
     [ 
       .TOKEN PAT_CAMBIO_VIAS
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [ 
         [ 
           .NOMBRE RUTA1
@@ -203,7 +203,7 @@
     ]
     [ 
       .TOKEN PAT_VAGON_BLINDADO
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [ 
         [ 
           .NOMBRE RUTA1
@@ -250,7 +250,7 @@
     ]
     [ 
       .TOKEN PAT_ANDENES
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [ 
         [ 
           .NOMBRE RUTA1
@@ -852,7 +852,7 @@
     ]
     [ 
       .TOKEN PAT_VAGON_INICIO
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [ 
         [ 
           .NOMBRE RUTA1
@@ -1768,6 +1768,30 @@
         [ 
           .CLASS MACRO
           .TOKEN CEPO
+          .MACRO CEPO
+          .XYZ [ 788 2609 70 ]
+        ]
+        [ 
+          .CLASS MACRO
+          .TOKEN CEPO2
+          .MACRO CEPO
+          .XYZ [ 788 2609 70 ]
+        ]
+        [ 
+          .CLASS MACRO
+          .TOKEN CEPO3
+          .MACRO CEPO
+          .XYZ [ 788 2609 70 ]
+        ]
+        [ 
+          .CLASS MACRO
+          .TOKEN CEPO4
+          .MACRO CEPO
+          .XYZ [ 788 2609 70 ]
+        ]
+        [ 
+          .CLASS MACRO
+          .TOKEN CEPO5
           .MACRO CEPO
           .XYZ [ 788 2609 70 ]
         ]

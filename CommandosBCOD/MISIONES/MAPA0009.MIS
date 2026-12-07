@@ -411,6 +411,30 @@
         ]
         [ 
           .CLASS MACRO
+          .TOKEN CEPO2
+          .MACRO CEPO
+          .XYZ [ 550 3738 0 ]
+        ]
+        [ 
+          .CLASS MACRO
+          .TOKEN CEPO3
+          .MACRO CEPO
+          .XYZ [ 550 3738 0 ]
+        ]
+        [ 
+          .CLASS MACRO
+          .TOKEN CEPO4
+          .MACRO CEPO
+          .XYZ [ 550 3738 0 ]
+        ]
+        [ 
+          .CLASS MACRO
+          .TOKEN CEPO5
+          .MACRO CEPO
+          .XYZ [ 550 3738 0 ]
+        ]
+        [ 
+          .CLASS MACRO
           .TOKEN BOMBA1
           .MACRO BOMBAACT
           .XYZ [ 813 3497 0 ]
@@ -3062,7 +3086,7 @@
     ]
     [ 
       .TOKEN PAT_EXTERIOR
-      .NSOLDIERS 4
+      .NSOLDIERS 1
       .RUTADEF [ 
         [ 
           .NOMBRE RUTA1

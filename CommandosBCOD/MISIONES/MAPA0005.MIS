@@ -2795,7 +2795,7 @@
   .PATRULLAS [
     [
       .TOKEN PAT_ENTRADA
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [
         [
           .NOMBRE RUTA1
@@ -2829,7 +2829,7 @@
     ]
     [
       .TOKEN PAT_INICIO
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [
         [
           .NOMBRE RUTA1
@@ -2866,7 +2866,7 @@
     ]
     [
       .TOKEN PAT_JARDIN
-      .NSOLDIERS 2
+      .NSOLDIERS 1
       .RUTADEF [
         [
           .NOMBRE RUTA1

@@ -1279,6 +1279,30 @@
             ]
             [
               .CLASS MACRO
+              .TOKEN CEPO2
+              .MACRO CEPO
+              .XYZ [ 788 2609 70 ]
+            ]
+            [
+              .CLASS MACRO
+              .TOKEN CEPO3
+              .MACRO CEPO
+              .XYZ [ 788 2609 70 ]
+            ]
+            [
+              .CLASS MACRO
+              .TOKEN CEPO4
+              .MACRO CEPO
+              .XYZ [ 788 2609 70 ]
+            ]
+            [
+              .CLASS MACRO
+              .TOKEN CEPO5
+              .MACRO CEPO
+              .XYZ [ 788 2609 70 ]
+            ]
+            [
+              .CLASS MACRO
               .TOKEN BOMBA1
               .MACRO BOMBAACT
               .XYZ [ 766 1630 255 ]
