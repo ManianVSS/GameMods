@@ -219,8 +219,8 @@
             .CARISMA 200
             .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
             .PIEDRAS 50
-            .MUNMIRILLA 35
-            .GRANADAS 100
+            .MUNMIRILLA 6
+            .GRANADAS 5
           ]
         ]
         [ auBeHome [ .CARISMA 200 ] ]
@@ -234,10 +234,24 @@
         [ AutomarControlAleman [ .CARISMA 200 ] ]
         [ AuEsposas [ .CARISMA 200 ] ]
         [ AcDejarRastro [ .CARISMA 1 ] ]
+        [
+          auManejaSegnuelo
+          [
+            .CARISMA 200
+            .OBJETOS [ [ .TOKEN LSEGNUELOUNO .ACTIVABLE SI ] ]
+          ]
+        ]
       ]
       .CONTENEDOR 1
       .OCLU 0
       .DETECTAEXPLOSION 0
+      .ELEMENTOS [ 
+        [ 
+          .CLASS MACRO 
+          .MACRO SEGNUELO 
+          .TOKEN LSEGNUELOUNO 
+        ]
+      ]
       .NOAGACHA 0
     ]
     [
@@ -391,8 +405,8 @@
             .ARMAS [ ESCOPETA PISTOLA METRALLETA PIEDRA MIRILLA GRANADA ARPON ]
             .MUNMETRA 50
             .PIEDRAS 100            
-            .MUNMIRILLA 35
-            .GRANADAS 100
+            .MUNMIRILLA 6
+            .GRANADAS 5
           ]
         ]
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
@@ -476,8 +490,8 @@
             .CARISMA 200
             .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
             .PIEDRAS 50
-            .MUNMIRILLA 35
-            .GRANADAS 100
+            .MUNMIRILLA 6
+            .GRANADAS 5
           ]
         ]
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
@@ -1550,8 +1564,8 @@
             .CARISMA 200
             .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
             .PIEDRAS 100
-            .MUNMIRILLA 35
-            .GRANADAS 100
+            .MUNMIRILLA 6
+            .GRANADAS 5
           ]
         ]
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
@@ -3058,6 +3072,9 @@
             [ .TOKEN IT_MIRILLA ]
             [ .TOKEN IT_GRANADA .DISPONIBLE SI ]
             [ .TOKEN IT_ESPOSAS ]
+            [ .TOKEN IT_SEGNUELO ]
+            [ .TOKEN IT_ACTSENUELOOFF .DISPONIBLE NO ]
+            [ .TOKEN IT_ACTSENUELOON .DISPONIBLE NO ]
           ]
         ]
       ]

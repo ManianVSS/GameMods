@@ -6,8 +6,8 @@ quickbms ..\DirExtractor.bms "E:\SteamLibrary\steamapps\common\Commandos Behind 
             .CARISMA 200
             .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
             .PIEDRAS 100
-            .MUNMIRILLA 35
-            .GRANADAS 100
+            .MUNMIRILLA 6
+            .GRANADAS 5
           ]
         ]
 

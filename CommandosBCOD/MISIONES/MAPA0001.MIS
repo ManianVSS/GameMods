@@ -770,6 +770,7 @@
         [ AuEsposas [ .CARISMA 200 ] ]
         [ AuCachiporra [ .CARISMA 200 ] ]
         [ AuEmpujar [ .CARISMA 200 ] ]
+        [ AuManejacepo [ .CARISMA 200 .TOKENCEPO CEPO ] ]
       ]
       .MASA 100
       .SEHUNDE 1
@@ -778,7 +779,13 @@
       .CONTENEDOR 1
       .OCLU 0
       .DETECTAEXPLOSION 0
-      .ELEMENTOS [ [ .CLASS MACRO .MACRO SEGNUELO .TOKEN SEGNUELOUNO ] ]
+      .ELEMENTOS [ 
+        [ 
+          .CLASS MACRO 
+          .MACRO SEGNUELO 
+          .TOKEN SEGNUELOUNO 
+        ]
+      ]
       .NOAGACHA 0
     ]
     [
@@ -805,10 +812,10 @@
           [
             .CARISMA 200
             .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
-            .MUNMIRILLA 100
+            .MUNMIRILLA 10
             .MUNFUSIL 10            
             .PIEDRAS 100
-            .GRANADAS 100
+            .GRANADAS 5
           ]
         ]
         [ auBeHome [ .CARISMA 200 ] ]
@@ -1450,8 +1457,8 @@
             .MUNMETRA 100
             .PIEDRAS 50
             .MUNESCOPETA 50
-            .MUNMIRILLA 35
-            .GRANADAS 100
+            .MUNMIRILLA 6
+            .GRANADAS 5
           ]
         ]
         [ auBeHome [ .CARISMA 200 ] ]
@@ -1689,8 +1696,8 @@
                 .ARMAS [ PISTOLA PIEDRA ESCOPETA METRALLETA MIRILLA GRANADA ARPON ]
                 .PIEDRAS 50
                 .MUNMETRA 50
-                .MUNMIRILLA 35
-                .GRANADAS 100
+                .MUNMIRILLA 6
+                .GRANADAS 5
               ]
             ]
             [

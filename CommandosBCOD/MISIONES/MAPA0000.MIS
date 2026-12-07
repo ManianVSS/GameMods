@@ -1062,8 +1062,8 @@
                 .CARISMA 200
                 .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
                 .PIEDRAS 50
-                .MUNMIRILLA 100
-                .GRANADAS 100
+                .MUNMIRILLA 10
+                .GRANADAS 5
               ]
             ]
             [ AuBotiquin [ .CARISMA 200 .USOS 5 ] ]
@@ -1107,8 +1107,8 @@
                 .CARISMA 200
                 .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
                 .PIEDRAS 50
-                .MUNMIRILLA 35
-                .GRANADAS 100
+                .MUNMIRILLA 6
+                .GRANADAS 5
               ]
             ]
             [
@@ -1163,8 +1163,8 @@
                 .CARISMA 200
                 .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
                 .PIEDRAS 50
-                .MUNMIRILLA 35
-                .GRANADAS 100
+                .MUNMIRILLA 6
+                MUNMIRILLA
               ]
             ]
             [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
@@ -1240,8 +1240,8 @@
                 .CARISMA 200
                 .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
                 .PIEDRAS 50
-                .MUNMIRILLA 35
-                .GRANADAS 100
+                .MUNMIRILLA 6
+                .GRANADAS 5
               ]
             ]
             [
