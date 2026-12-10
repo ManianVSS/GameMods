@@ -1040,7 +1040,7 @@
             .CARISMA 200
              .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
             .PIEDRAS 50
-            .MUNMIRILLA 35
+            .MUNMIRILLA 6
             .GRANADAS 5
           ]
         ]
@@ -1188,7 +1188,7 @@
           [ 
             .CARISMA 200
             .ARMAS [ PISTOLA PIEDRA MIRILLA ARPON GRANADA ]
-            .MUNMIRILLA 25
+            .MUNMIRILLA 6
             .PIEDRAS 100
             .GRANADAS 5
           ]
@@ -1264,7 +1264,7 @@
             .CARISMA 200
              .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
             .PIEDRAS 50
-            .MUNMIRILLA 100
+            .MUNMIRILLA 15
             .GRANADAS 5
           ]
         ]

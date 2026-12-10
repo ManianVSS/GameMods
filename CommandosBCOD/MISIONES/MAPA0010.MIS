@@ -218,7 +218,7 @@
             .CARISMA 200
             .ARMAS [ PIEDRA PISTOLA GRANADA ]
             .PIEDRAS 100
-            .GRANADAS 50
+            .GRANADAS 5
           ]
         ]
         [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]

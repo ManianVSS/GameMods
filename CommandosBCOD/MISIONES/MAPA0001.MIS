@@ -748,8 +748,8 @@
             .CARISMA 200
             .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
             .PIEDRAS 50
-            .MUNMIRILLA 28
-            .GRANADAS 10
+            .MUNMIRILLA 6
+            .GRANADAS 5
           ]
         ]
         [ auEscalar [ .CARISMA 200 .ESCALAMUROS SI ] ]
@@ -812,7 +812,7 @@
           [
             .CARISMA 200
             .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
-            .MUNMIRILLA 10
+            .MUNMIRILLA 15
             .MUNFUSIL 10            
             .PIEDRAS 100
             .GRANADAS 5
@@ -891,6 +891,78 @@
       .XYZ [ 326 3481 0 ]
       .BOXSELECCIONREL [ -9 -55 28 50 ]
       .NIVEL TODOS
+      .ELEMENTOS [
+        [
+          .CLASS BICHOALIADO
+          .BANDO ALIADO
+          .TOKEN ESPIA
+          .LISTAS [ EJEC CHOC VISI SELE ]
+          .VOLCOLISION [ CILINDRO [ .R 10 .H 40 ] ]
+          .MASA 100
+          .GRAPH [
+            .RENDERVOL [ CILINDRO [ .R 10 .H 40 ] ]
+            .ANIM ESPIA
+          ]
+          .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
+          .ACCIONES [
+            [ AcMuerte [ .CARISMA 999 ] ]
+            [
+          acUsaHab
+          [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
+        ]
+            [ AcDetenido [ .CARISMA 100 ] ]
+            [ AuUsar [ .CARISMA 200 ] ]
+            [ AuCoger [ .CARISMA 200 ] ]
+            [ AuBeHome [ .CARISMA 200 ] ]
+            [
+              auUsarVehiculo
+              [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
+            ]
+            [ AuEscalar [ .CARISMA 200 .ESCALAMUROS NO ] ]
+            [ AuQuitaUniforme [ .CARISMA 200 ] ]
+            [ AuGoTo [ .CARISMA 200 ] ]
+            [
+              AuDisparar
+              [
+                .CARISMA 200
+                .ARMAS [ PISTOLA PIEDRA ESCOPETA METRALLETA MIRILLA GRANADA ARPON ]
+                .PIEDRAS 50
+                .MUNMETRA 50
+                .MUNMIRILLA 6
+                .GRANADAS 5
+              ]
+            ]
+            [
+              AcSerEspia
+              [
+                .CARISMA 1
+                .EMPIEZADISFRAZADO 0
+                .DISFRAZ ESPIAA
+                .INSIGNIA 0
+                .PRECARGAANMS [ ESPIAA ESPIAA3 ESPIAA5 ]
+              ]
+            ]
+            [
+              AuJeringar
+              [ .CARISMA 200 .TIPOJERINGA LETAL .DOSIS 5 ]
+            ]
+            [ AuDisfraz [ .CARISMA 200 ] ]
+            [ AuGarfio [ .CARISMA 200 .ESPIADES NO ] ]
+            [ AuInsignia [ .CARISMA 200 .USOS 8 ] ]
+            [ AuEsposas [ .CARISMA 200 ] ]
+            [ AuQuieto [ .CARISMA 200 ] ]
+            [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
+            [ AuTabaco [ .CARISMA 200 ] ]
+            [ AutomarControlAleman [ .CARISMA 200 ] ]
+        [ AuEsposas [ .CARISMA 200 ] ]
+            [ AuCachiporra [ .CARISMA 200 ] ]
+          ]
+          .SEHUNDE 1
+          .CONTENEDOR 1
+          .XYZ [ 162 3634 0 ]
+          .NOAGACHA 0
+        ]
+      ]
     ]
     [
       .CLASS MACRO
@@ -1659,78 +1731,7 @@
       .XYZ [ 1054 435 0 ]
       .BOXSELECCIONREL [ -12 -45 28 40 ]
       .PuntoSalida [ 1053 448 0 ]
-      .ELEMENTOS [
-        [
-          .CLASS BICHOALIADO
-          .BANDO ALIADO
-          .TOKEN ESPIA
-          .LISTAS [ EJEC CHOC VISI SELE ]
-          .VOLCOLISION [ CILINDRO [ .R 10 .H 40 ] ]
-          .MASA 100
-          .GRAPH [
-            .RENDERVOL [ CILINDRO [ .R 10 .H 40 ] ]
-            .ANIM ESPIA
-          ]
-          .ORGANOS [ .MOTOR [ MotorAliado [ ] ] ]
-          .ACCIONES [
-            [ AcMuerte [ .CARISMA 999 ] ]
-            [
-          acUsaHab
-          [ .CARISMA 300 .HABILIDAD [ TIERRA ARMA_ESTATICA ] ]
-        ]
-            [ AcDetenido [ .CARISMA 100 ] ]
-            [ AuUsar [ .CARISMA 200 ] ]
-            [ AuCoger [ .CARISMA 200 ] ]
-            [ AuBeHome [ .CARISMA 200 ] ]
-            [
-              auUsarVehiculo
-              [ .CARISMA 200 .VEHICULOS [ TIERRA ARMA_ESTATICA ] ]
-            ]
-            [ AuEscalar [ .CARISMA 200 .ESCALAMUROS NO ] ]
-            [ AuQuitaUniforme [ .CARISMA 200 ] ]
-            [ AuGoTo [ .CARISMA 200 ] ]
-            [
-              AuDisparar
-              [
-                .CARISMA 200
-                .ARMAS [ PISTOLA PIEDRA ESCOPETA METRALLETA MIRILLA GRANADA ARPON ]
-                .PIEDRAS 50
-                .MUNMETRA 50
-                .MUNMIRILLA 6
-                .GRANADAS 5
-              ]
-            ]
-            [
-              AcSerEspia
-              [
-                .CARISMA 1
-                .EMPIEZADISFRAZADO 0
-                .DISFRAZ ESPIAA
-                .INSIGNIA 0
-                .PRECARGAANMS [ ESPIAA ESPIAA3 ESPIAA5 ]
-              ]
-            ]
-            [
-              AuJeringar
-              [ .CARISMA 200 .TIPOJERINGA LETAL .DOSIS 5 ]
-            ]
-            [ AuDisfraz [ .CARISMA 200 ] ]
-            [ AuGarfio [ .CARISMA 200 .ESPIADES NO ] ]
-            [ AuInsignia [ .CARISMA 200 .USOS 8 ] ]
-            [ AuEsposas [ .CARISMA 200 ] ]
-            [ AuQuieto [ .CARISMA 200 ] ]
-            [ AuCogeTabacoDeMuerto [ .CARISMA 200 ] ]
-            [ AuTabaco [ .CARISMA 200 ] ]
-            [ AutomarControlAleman [ .CARISMA 200 ] ]
-        [ AuEsposas [ .CARISMA 200 ] ]
-            [ AuCachiporra [ .CARISMA 200 ] ]
-          ]
-          .SEHUNDE 1
-          .CONTENEDOR 1
-          .XYZ [ 162 3634 0 ]
-          .NOAGACHA 0
-        ]
-      ]
+      
     ]
     [
       .CLASS MACRO

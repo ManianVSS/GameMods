@@ -903,7 +903,7 @@
               [
                 .CARISMA 200
                 .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
-                .MUNMIRILLA 10
+                .MUNMIRILLA 15
                 .MUNFUSIL 10
                 .PIEDRAS 50
                 .GRANADAS 5

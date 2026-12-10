@@ -1917,7 +1917,7 @@
             .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
             .ARMAS [ PISTOLA PIEDRA MIRILLA GRANADA ARPON ]
             .GRANADAS 5
-            .MUNMIRILLA 10
+            .MUNMIRILLA 15
             .MUNFUSIL 10
             .PIEDRAS 50
           ]
